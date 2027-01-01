@@ -1,0 +1,7 @@
+language,arm,clean,eligible,flips,from_seen,from_missed,preserved_mover,preserved_physical,joint
+en,swap,191,190,0,0,0,190,192,0
+en,same,191,190,0,0,0,190,192,0
+en,random,191,190,0,0,0,189,192,0
+fr,swap,178,164,1,1,0,187,192,1
+fr,same,178,164,0,0,0,187,192,0
+fr,random,178,164,1,1,0,184,192,1

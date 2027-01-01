@@ -1,0 +1,517 @@
+{
+  "en_1": {
+    "named": {
+      "difference": -0.0625,
+      "ci95": [
+        -0.11458333333333333,
+        -0.020833333333333332
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 1,
+        "regressed": 7
+      }
+    },
+    "hint": {
+      "difference": -0.020833333333333332,
+      "ci95": [
+        -0.125,
+        0.08333333333333333
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 7,
+        "regressed": 9
+      }
+    },
+    "both": {
+      "difference": -0.03125,
+      "ci95": [
+        -0.13541666666666666,
+        0.07291666666666667
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 7,
+        "regressed": 10
+      }
+    },
+    "interaction": {
+      "difference": 0.052083333333333336,
+      "ci95": [
+        -0.010416666666666666,
+        0.11458333333333333
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 384,
+        "unseen_correct": 125,
+        "unseen_destination": 163,
+        "unseen_third_box": 96
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 96,
+        "unseen_correct": 34,
+        "unseen_destination": 35,
+        "unseen_third_box": 27
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 13,
+        "unseen_destination": 22,
+        "unseen_third_box": 13
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 21,
+        "unseen_destination": 13,
+        "unseen_third_box": 14
+      }
+    }
+  },
+  "en_2": {
+    "named": {
+      "difference": -0.0625,
+      "ci95": [
+        -0.15625,
+        0.03125
+      ],
+      "seen": {
+        "repaired": 2,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 4,
+        "regressed": 12
+      }
+    },
+    "hint": {
+      "difference": -0.052083333333333336,
+      "ci95": [
+        -0.1875,
+        0.07291666666666667
+      ],
+      "seen": {
+        "repaired": 5,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 10,
+        "regressed": 20
+      }
+    },
+    "both": {
+      "difference": -0.15625,
+      "ci95": [
+        -0.3020833333333333,
+        -0.020833333333333332
+      ],
+      "seen": {
+        "repaired": 5,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 9,
+        "regressed": 29
+      }
+    },
+    "interaction": {
+      "difference": -0.041666666666666664,
+      "ci95": [
+        -0.14583333333333334,
+        0.0625
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 376,
+        "unseen_correct": 242,
+        "unseen_destination": 115,
+        "unseen_third_box": 27
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 91,
+        "unseen_correct": 70,
+        "unseen_destination": 15,
+        "unseen_third_box": 11
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 31,
+        "unseen_destination": 11,
+        "unseen_third_box": 6
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 43,
+        "unseen_correct": 39,
+        "unseen_destination": 4,
+        "unseen_third_box": 5
+      }
+    }
+  },
+  "fr_1": {
+    "named": {
+      "difference": -0.20833333333333334,
+      "ci95": [
+        -0.2916666666666667,
+        -0.13541666666666666
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 0,
+        "regressed": 20
+      }
+    },
+    "hint": {
+      "difference": 0.16666666666666666,
+      "ci95": [
+        0.09375,
+        0.23958333333333334
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 17,
+        "regressed": 1
+      }
+    },
+    "both": {
+      "difference": 0.0,
+      "ci95": [
+        -0.09375,
+        0.09375
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 8,
+        "regressed": 8
+      }
+    },
+    "interaction": {
+      "difference": 0.041666666666666664,
+      "ci95": [
+        -0.041666666666666664,
+        0.125
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 384,
+        "unseen_correct": 140,
+        "unseen_destination": 203,
+        "unseen_third_box": 41
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 96,
+        "unseen_correct": 36,
+        "unseen_destination": 50,
+        "unseen_third_box": 10
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 11,
+        "unseen_destination": 34,
+        "unseen_third_box": 3
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 25,
+        "unseen_destination": 16,
+        "unseen_third_box": 7
+      }
+    }
+  },
+  "fr_2": {
+    "named": {
+      "difference": -0.13541666666666666,
+      "ci95": [
+        -0.21875,
+        -0.041666666666666664
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 3,
+        "regressed": 16
+      }
+    },
+    "hint": {
+      "difference": 0.0,
+      "ci95": [
+        -0.09375,
+        0.10416666666666667
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 1
+      },
+      "unseen": {
+        "repaired": 11,
+        "regressed": 11
+      }
+    },
+    "both": {
+      "difference": 0.08333333333333333,
+      "ci95": [
+        -0.03125,
+        0.19791666666666666
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 17,
+        "regressed": 9
+      }
+    },
+    "interaction": {
+      "difference": 0.21875,
+      "ci95": [
+        0.10416666666666667,
+        0.3333333333333333
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 383,
+        "unseen_correct": 163,
+        "unseen_destination": 212,
+        "unseen_third_box": 9
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 96,
+        "unseen_correct": 42,
+        "unseen_destination": 52,
+        "unseen_third_box": 2
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 13,
+        "unseen_destination": 35,
+        "unseen_third_box": 0
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 29,
+        "unseen_destination": 17,
+        "unseen_third_box": 2
+      }
+    }
+  },
+  "zh_1": {
+    "named": {
+      "difference": 0.03125,
+      "ci95": [
+        -0.03125,
+        0.10416666666666667
+      ],
+      "seen": {
+        "repaired": 1,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 6,
+        "regressed": 3
+      }
+    },
+    "hint": {
+      "difference": -0.010416666666666666,
+      "ci95": [
+        -0.11458333333333333,
+        0.08333333333333333
+      ],
+      "seen": {
+        "repaired": 1,
+        "regressed": 1
+      },
+      "unseen": {
+        "repaired": 7,
+        "regressed": 8
+      }
+    },
+    "both": {
+      "difference": -0.041666666666666664,
+      "ci95": [
+        -0.15625,
+        0.06276041666666288
+      ],
+      "seen": {
+        "repaired": 1,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 7,
+        "regressed": 11
+      }
+    },
+    "interaction": {
+      "difference": -0.0625,
+      "ci95": [
+        -0.14583333333333334,
+        0.020833333333333332
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 382,
+        "unseen_correct": 90,
+        "unseen_destination": 274,
+        "unseen_third_box": 20
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 95,
+        "unseen_correct": 23,
+        "unseen_destination": 69,
+        "unseen_third_box": 4
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 47,
+        "unseen_correct": 11,
+        "unseen_destination": 36,
+        "unseen_third_box": 1
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 12,
+        "unseen_destination": 33,
+        "unseen_third_box": 3
+      }
+    }
+  },
+  "zh_2": {
+    "named": {
+      "difference": 0.125,
+      "ci95": [
+        0.041666666666666664,
+        0.21875
+      ],
+      "seen": {
+        "repaired": 0,
+        "regressed": 1
+      },
+      "unseen": {
+        "repaired": 15,
+        "regressed": 2
+      }
+    },
+    "hint": {
+      "difference": -0.13541666666666666,
+      "ci95": [
+        -0.2708333333333333,
+        0.0
+      ],
+      "seen": {
+        "repaired": 2,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 7,
+        "regressed": 22
+      }
+    },
+    "both": {
+      "difference": -0.15625,
+      "ci95": [
+        -0.2916666666666667,
+        -0.010416666666666666
+      ],
+      "seen": {
+        "repaired": 2,
+        "regressed": 0
+      },
+      "unseen": {
+        "repaired": 9,
+        "regressed": 26
+      }
+    },
+    "interaction": {
+      "difference": -0.14583333333333334,
+      "ci95": [
+        -0.25,
+        -0.052083333333333336
+      ]
+    },
+    "errors": {
+      "all": {
+        "n": 384,
+        "seen_correct": 379,
+        "unseen_correct": 169,
+        "unseen_destination": 207,
+        "unseen_third_box": 8
+      },
+      "original": {
+        "n": 96,
+        "seen_correct": 94,
+        "unseen_correct": 47,
+        "unseen_destination": 46,
+        "unseen_third_box": 3
+      },
+      "other_seen": {
+        "n": 48,
+        "seen_correct": 48,
+        "unseen_correct": 16,
+        "unseen_destination": 29,
+        "unseen_third_box": 3
+      },
+      "other_unseen": {
+        "n": 48,
+        "seen_correct": 46,
+        "unseen_correct": 31,
+        "unseen_destination": 17,
+        "unseen_third_box": 0
+      }
+    }
+  },
+  "interference": {
+    "worlds": 48,
+    "pairs": 288,
+    "difference": 0.21527777777777776,
+    "ci95": [
+      0.16319444444444445,
+      0.2708333333333333
+    ],
+    "right_to_wrong": 71,
+    "wrong_to_right": 9
+  }
+}

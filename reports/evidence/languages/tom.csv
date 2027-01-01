@@ -1,0 +1,15 @@
+language,condition,query,n,correct,top_correct,mean_outside,mean_tokens
+en,tom,current,50,48,48,0.0,104.42
+en,tom,initial,50,50,50,0.0,104.44
+en,tom,percepts,40,40,40,0.0,124.35
+en,tom,search_1,50,45,45,1.1022641587699056e-07,115.8
+en,tom,search_2,50,50,50,0.0,115.96
+en,tom,second_order_1,50,42,42,1.1235617581206725e-07,118.88
+en,tom,second_order_2,50,47,47,2.970458666817777e-08,118.8
+zh,tom,current,50,50,50,1.5020369971141533e-07,113.56
+zh,tom,initial,50,50,50,0.0,113.56
+zh,tom,percepts,40,40,40,0.0,124.525
+zh,tom,search_1,50,28,28,3.140309092901639e-05,125.04
+zh,tom,search_2,50,50,50,1.5907678521109859e-07,125.22
+zh,tom,second_order_1,50,50,50,6.726572221449345e-08,128.02
+zh,tom,second_order_2,50,42,42,2.932752836852126e-05,128.14

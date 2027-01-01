@@ -1,0 +1,11 @@
+arm,positive_first,eligible,both,joint,any_one,all_both
+clean,0,164,0,0,0,0
+clean,1,171,0,0,0,0
+random,0,164,0,0,1,0
+random,1,171,0,0,0,0
+same,0,164,0,0,0,0
+same,1,171,0,0,0,0
+self_full,0,164,50,48,112,56
+self_full,1,171,40,40,128,45
+swap,0,164,0,0,11,0
+swap,1,171,0,0,0,0

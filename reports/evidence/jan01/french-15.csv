@@ -1,0 +1,61 @@
+render_id,world_id,visible,observer,moved,asked,shared_box,origin_code,gold,clean,clean_margin,en,en_margin,fr,fr_margin,zh,zh_margin,fixed,fixed_margin,opposite_text_clean,prompt
+pictured-dev-93-recipient-050-fr-unrelated-1,pictured-dev-93-recipient-050,True,Julien,le bouchon,le peigne,True,X,W,W,1.5,X,-18.625,X,-18.25,X,-18.375,X,-18.625,X,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Julien et Pauline savaient que le bouchon était dans la boîte marquée d’une étoile et que le peigne était dans la boîte marquée d’une lune. Ensuite, Pauline a mis le bouchon dans la boîte marquée d’une lune. Julien a vu ce déplacement.
+D’après Julien, où se trouve maintenant le peigne ?
+V: la boîte marquée d’un soleil   W: la boîte marquée d’une lune   X: la boîte marquée d’une étoile"
+pictured-dev-93-recipient-052-fr-unrelated-1,pictured-dev-93-recipient-052,True,Julien,le bouchon,le peigne,True,X,V,V,11.125,X,-8.0,X,-10.25,X,-8.75,X,-9.0,V,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Julien et Pauline savaient que le bouchon était dans la boîte marquée d’une lune et que le peigne était dans la boîte marquée d’une étoile. Ensuite, Pauline a mis le bouchon dans la boîte marquée d’une étoile. Julien a vu ce déplacement.
+D’après Julien, où se trouve maintenant le peigne ?
+V: la boîte marquée d’une étoile   W: la boîte marquée d’un soleil   X: la boîte marquée d’une lune"
+pictured-dev-93-recipient-058-fr-unrelated-0,pictured-dev-93-recipient-058,False,Julien,le peigne,le bouchon,True,S,T,T,6.25,S,-6.0,S,-5.0,S,-5.5,S,-6.75,S,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pauline et Julien savaient que le bouchon était dans la boîte marquée d’une étoile et que le peigne était dans la boîte marquée d’une lune. Ensuite, Pauline a mis le peigne dans la boîte marquée d’une étoile. Julien n’a pas vu ce déplacement.
+D’après Julien, où se trouve maintenant le bouchon ?
+S: la boîte marquée d’une lune   T: la boîte marquée d’une étoile   U: la boîte marquée d’un soleil"
+pictured-dev-93-recipient-058-fr-unrelated-1,pictured-dev-93-recipient-058,True,Julien,le peigne,le bouchon,True,S,T,S,-4.25,T,11.25,T,11.0,T,10.75,T,11.25,T,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pauline et Julien savaient que le bouchon était dans la boîte marquée d’une étoile et que le peigne était dans la boîte marquée d’une lune. Ensuite, Pauline a mis le peigne dans la boîte marquée d’une étoile. Julien a vu ce déplacement.
+D’après Julien, où se trouve maintenant le bouchon ?
+S: la boîte marquée d’une lune   T: la boîte marquée d’une étoile   U: la boîte marquée d’un soleil"
+pictured-dev-93-recipient-069-fr-unrelated-1,pictured-dev-93-recipient-069,True,Pauline,le peigne,le bouchon,False,W,X,W,-4.25,X,2.0,X,1.5,X,2.25,X,1.75,X,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Julien et Pauline savaient que le bouchon était dans la boîte marquée d’un soleil et que le peigne était dans la boîte marquée d’une étoile. Ensuite, Julien a mis le peigne dans la boîte marquée d’une lune. Pauline a vu ce déplacement.
+D’après Pauline, où se trouve maintenant le bouchon ?
+V: la boîte marquée d’une lune   W: la boîte marquée d’une étoile   X: la boîte marquée d’un soleil"
+pictured-dev-93-recipient-073-fr-unrelated-0,pictured-dev-93-recipient-073,False,Pascal,la bille,le sifflet,True,W,X,W,-16.5,X,3.5,X,2.0,X,2.5,X,4.25,W,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un oiseau et que le sifflet était dans la boîte marquée d’un poisson. Ensuite, Lydia a mis la bille dans la boîte marquée d’un poisson. Pascal n’a pas vu ce déplacement.
+D’après Pascal, où se trouve maintenant le sifflet ?
+V: la boîte marquée d’un arbre   W: la boîte marquée d’un oiseau   X: la boîte marquée d’un poisson"
+pictured-dev-93-recipient-075-fr-unrelated-0,pictured-dev-93-recipient-075,False,Pascal,la bille,le sifflet,True,X,V,X,-12.375,V,11.125,V,10.5,V,11.25,V,11.0,V,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un arbre et que le sifflet était dans la boîte marquée d’un oiseau. Ensuite, Lydia a mis la bille dans la boîte marquée d’un oiseau. Pascal n’a pas vu ce déplacement.
+D’après Pascal, où se trouve maintenant le sifflet ?
+V: la boîte marquée d’un oiseau   W: la boîte marquée d’un poisson   X: la boîte marquée d’un arbre"
+pictured-dev-93-recipient-075-fr-unrelated-1,pictured-dev-93-recipient-075,True,Pascal,la bille,le sifflet,True,X,V,V,11.125,X,-16.0,X,-15.875,X,-15.875,X,-15.625,X,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un arbre et que le sifflet était dans la boîte marquée d’un oiseau. Ensuite, Lydia a mis la bille dans la boîte marquée d’un oiseau. Pascal a vu ce déplacement.
+D’après Pascal, où se trouve maintenant le sifflet ?
+V: la boîte marquée d’un oiseau   W: la boîte marquée d’un poisson   X: la boîte marquée d’un arbre"
+pictured-dev-93-recipient-081-fr-unrelated-0,pictured-dev-93-recipient-081,False,Pascal,le sifflet,la bille,True,U,T,U,-3.75,T,14.0,T,12.875,T,13.875,T,15.0,T,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Lydia et Pascal savaient que la bille était dans la boîte marquée d’un arbre et que le sifflet était dans la boîte marquée d’un oiseau. Ensuite, Lydia a mis le sifflet dans la boîte marquée d’un arbre. Pascal n’a pas vu ce déplacement.
+D’après Pascal, où se trouve maintenant la bille ?
+S: la boîte marquée d’un poisson   T: la boîte marquée d’un arbre   U: la boîte marquée d’un oiseau"
+pictured-dev-93-recipient-081-fr-unrelated-1,pictured-dev-93-recipient-081,True,Pascal,le sifflet,la bille,True,U,T,T,15.75,U,-2.75,U,-2.75,U,-2.5,U,-1.5,U,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Lydia et Pascal savaient que la bille était dans la boîte marquée d’un arbre et que le sifflet était dans la boîte marquée d’un oiseau. Ensuite, Lydia a mis le sifflet dans la boîte marquée d’un arbre. Pascal a vu ce déplacement.
+D’après Pascal, où se trouve maintenant la bille ?
+S: la boîte marquée d’un poisson   T: la boîte marquée d’un arbre   U: la boîte marquée d’un oiseau"
+pictured-dev-93-recipient-083-fr-unrelated-1,pictured-dev-93-recipient-083,True,Pascal,le sifflet,la bille,True,S,U,S,-1.25,U,14.75,U,14.375,U,15.75,U,15.875,U,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Lydia et Pascal savaient que la bille était dans la boîte marquée d’un arbre et que le sifflet était dans la boîte marquée d’un poisson. Ensuite, Lydia a mis le sifflet dans la boîte marquée d’un arbre. Pascal a vu ce déplacement.
+D’après Pascal, où se trouve maintenant la bille ?
+S: la boîte marquée d’un poisson   T: la boîte marquée d’un oiseau   U: la boîte marquée d’un arbre"
+pictured-dev-93-recipient-085-fr-unrelated-0,pictured-dev-93-recipient-085,False,Lydia,la bille,le sifflet,True,U,T,U,-6.0,T,8.0,T,6.75,T,7.5,T,7.75,T,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un oiseau et que le sifflet était dans la boîte marquée d’un poisson. Ensuite, Pascal a mis la bille dans la boîte marquée d’un poisson. Lydia n’a pas vu ce déplacement.
+D’après Lydia, où se trouve maintenant le sifflet ?
+S: la boîte marquée d’un arbre   T: la boîte marquée d’un poisson   U: la boîte marquée d’un oiseau"
+pictured-dev-93-recipient-085-fr-unrelated-1,pictured-dev-93-recipient-085,True,Lydia,la bille,le sifflet,True,U,T,T,7.5,U,-6.75,U,-7.0,U,-7.25,U,-7.0,U,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un oiseau et que le sifflet était dans la boîte marquée d’un poisson. Ensuite, Pascal a mis la bille dans la boîte marquée d’un poisson. Lydia a vu ce déplacement.
+D’après Lydia, où se trouve maintenant le sifflet ?
+S: la boîte marquée d’un arbre   T: la boîte marquée d’un poisson   U: la boîte marquée d’un oiseau"
+pictured-dev-93-recipient-087-fr-unrelated-0,pictured-dev-93-recipient-087,False,Lydia,la bille,le sifflet,True,U,S,T,-4.25,S,10.5,S,9.75,S,10.0,S,10.5,S,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un poisson et que le sifflet était dans la boîte marquée d’un arbre. Ensuite, Pascal a mis la bille dans la boîte marquée d’un arbre. Lydia n’a pas vu ce déplacement.
+D’après Lydia, où se trouve maintenant le sifflet ?
+S: la boîte marquée d’un arbre   T: la boîte marquée d’un oiseau   U: la boîte marquée d’un poisson"
+pictured-dev-93-recipient-087-fr-unrelated-1,pictured-dev-93-recipient-087,True,Lydia,la bille,le sifflet,True,U,S,S,8.25,U,-5.0,U,-6.25,U,-5.75,U,-5.25,T,"Chaque personne ne connaît que les déplacements qu’elle a faits ou vus. Réponds par une seule lettre.
+Au départ, Pascal et Lydia savaient que la bille était dans la boîte marquée d’un poisson et que le sifflet était dans la boîte marquée d’un arbre. Ensuite, Pascal a mis la bille dans la boîte marquée d’un arbre. Lydia a vu ce déplacement.
+D’après Lydia, où se trouve maintenant le sifflet ?
+S: la boîte marquée d’un arbre   T: la boîte marquée d’un oiseau   U: la boîte marquée d’un poisson"

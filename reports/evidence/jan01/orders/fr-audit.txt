@@ -1,0 +1,26 @@
+fr donor pairs 75 /96
+order arm original_both original_correct cf_both cf_strict eligible cf_eligible joint_eligible obs_ties control_changes without_ties control_ties lost repaired physical_stable mover_stable
+0 clean 77 173 0 17 142 0 0 0 0 0 1 0 0 192 192
+0 common 0 16 79 175 142 133 116 0 23 21 1 8 14 192 189
+0 local 0 18 77 173 142 133 117 0 24 23 0 9 14 192 190
+0 same 77 173 0 16 142 0 0 1 1 0 1 0 1 192 192
+0 random 77 173 0 17 142 1 1 0 2 1 1 1 1 192 191
+0 reverse 76 172 0 18 142 2 2 0 1 1 1 0 1 192 192
+first failed ['unrelated_stable'] counts {'source': 'fr', 'target': 'fr', 'observer_clean': 86, 'physical_clean': 96, 'clean_pairs': 38, 'eligible': 68, 'wins': 64, 'add': 32, 'remove': 32, 'unrelated_stable': 83, 'physical_stable': 96, 'mover_stable': 95, 'same_stable': 95, 'donor_copy': 0, 'lead': 63, 'sham_lower': 0.84375}
+second failed ['unrelated_stable'] counts {'source': 'fr', 'target': 'fr', 'observer_clean': 87, 'physical_clean': 96, 'clean_pairs': 39, 'eligible': 74, 'wins': 69, 'add': 35, 'remove': 34, 'unrelated_stable': 85, 'physical_stable': 96, 'mover_stable': 95, 'same_stable': 96, 'donor_copy': 0, 'lead': 68, 'sham_lower': 0.8333333333333334}
+1 clean 73 169 0 17 136 0 0 0 0 0 0 0 0 192 192
+1 common 0 15 73 169 136 121 103 0 20 20 1 9 9 192 192
+1 local 0 19 69 165 136 119 101 1 21 19 2 9 8 192 192
+2 clean 77 173 0 16 139 0 0 0 0 0 3 0 0 192 192
+2 common 0 20 72 168 139 124 103 1 29 27 2 12 19 192 187
+2 local 0 25 67 163 139 121 98 0 30 27 2 11 19 192 187
+3 clean 72 168 0 17 136 0 0 0 0 0 1 0 0 192 192
+3 common 0 19 68 164 136 121 93 1 33 32 0 14 19 189 186
+3 local 0 21 67 163 136 120 98 0 25 22 3 9 15 189 186
+4 clean 75 171 0 14 134 0 0 1 0 0 1 0 0 192 192
+4 common 0 16 76 172 134 118 101 0 20 20 0 8 11 192 189
+4 local 0 17 77 173 134 120 103 0 19 18 1 8 11 192 187
+5 clean 79 175 0 14 140 0 0 0 0 0 0 0 0 192 192
+5 common 0 15 77 173 140 127 101 0 28 26 2 11 13 192 187
+5 local 0 19 72 168 140 124 101 1 26 26 0 10 14 191 188
+Verified 16128 predictions and 192 donor answers. Each order has 96 changed pairs and 192 directed attempts per arm.

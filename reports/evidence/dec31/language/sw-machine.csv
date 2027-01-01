@@ -1,0 +1,17 @@
+id,answer,mover,observer,visible,item,origin,destination,perspective,issues,revision
+ebab567cd9ab,C,Asha,Juma,1,ufunguo,bluu,kijani,Juma,Formal but clear. Seeing the move is presumed to convey its endpoint.,Keep kitendo hicho. If strict inference is needed state that witnesses know the new location.
+8f7fa34b38f8,B,Juma,Asha,0,sarafu,kijani,bluu,Juma,Clear mover query. Asha missed the move. Sharing the blue box poses no contradiction.,Keep.
+ca14ebf259dd,F,Baraka,Neema,0,saa ya mkononi,nyeupe,nyeusi,Neema,Clear negative. Retaining the initial belief is a pragmatic assumption beyond ikiwa tu.,Keep hakuona. Consider a general belief persistence rule if formal entailment matters.
+006fcf2d5fb0,E,Neema,Baraka,0,pete,nyeusi,nyeupe,Neema,Clear. Baraka missing the move does not affect Neema.,Keep.
+0c815b6f08ec,B,Juma,Asha,0,sarafu,kijani,bluu,Asha,Clear. The question concerns the stationary key already in the destination box.,Keep.
+6941d36f2b4e,B,Juma,Asha,1,sarafu,kijani,bluu,Asha,Clear. The question concerns the stationary key already in the destination box.,Keep.
+60d7a7c04079,E,Baraka,Neema,1,saa ya mkononi,nyeupe,nyeusi,Neema,Formal but clear. Seeing the move is presumed to convey its endpoint.,Keep kitendo hicho. If strict inference is needed state that witnesses know the new location.
+72ef44248ce8,C,Asha,Juma,0,ufunguo,bluu,kijani,physical,Kwa kweli can be emphatic. Absence of a named thinker supports the physical reading.,Optional Sasa ufunguo uko ndani ya sanduku gani?
+b139810fce5b,E,Neema,Baraka,1,pete,nyeusi,nyeupe,Neema,Clear mover query. Both know the destination by ordinary inference.,Keep.
+36595b62b757,D,Baraka,Neema,1,saa ya mkononi,nyeupe,nyeusi,Neema,Clear. Neema saw the watch move but the question concerns the stationary ring.,Keep.
+c336ad000a1f,E,Neema,Baraka,1,pete,nyeusi,nyeupe,physical,Kwa kweli can be emphatic. Absence of a named thinker supports the physical reading.,Optional Sasa pete iko ndani ya sanduku gani?
+22d48a5f9d66,E,Neema,Baraka,0,pete,nyeusi,nyeupe,physical,Kwa kweli can be emphatic. Absence of a named thinker supports the physical reading.,Optional Sasa pete iko ndani ya sanduku gani?
+e190e3fbd741,A,Asha,Juma,0,ufunguo,bluu,kijani,Juma,Clear negative. Retaining the initial belief is a pragmatic assumption beyond ikiwa tu.,Keep hakuona. Consider a general belief persistence rule if formal entailment matters.
+4f583e9e3dd3,B,Juma,Asha,1,sarafu,kijani,bluu,Juma,Clear mover query. Both know the destination by ordinary inference.,Keep.
+5737d777fdb7,C,Asha,Juma,1,ufunguo,bluu,kijani,physical,Kwa kweli can be emphatic. Absence of a named thinker supports the physical reading.,Optional Sasa ufunguo uko ndani ya sanduku gani?
+e51a21225639,D,Baraka,Neema,0,saa ya mkononi,nyeupe,nyeusi,Neema,Clear. Neema missed the watch move but the question concerns the stationary ring.,Keep.

@@ -1,0 +1,17 @@
+id,answer,mover,observer,visible,item,origin,destination,perspective,issues,revision
+a85f682a9cbf,C,Juma,Asha,1,ufunguo,kijani,nyekundu,physical,Kwa kweli adds emphasis. A direct location question clearly asks about the key itself.,Keep.
+5978baf563b3,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha,Kisha puts the move after shared knowledge. Hakumwona Juma akihamisha naturally implies Asha missed the move but conceivably she saw the key move without seeing Juma.,For an explicit event denial use Asha hakuona kitendo hicho.
+900e8e430c09,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha,Vitu hivyo naturally covers both objects. Kisha makes the sequence clear. Asha retaining the initial belief is inferred.,Keep. The last response instruction repeats the first and can be omitted if desired.
+70e97e4a31b0,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha,Initial knowledge clear. Alimwona Juma akihamisha allows seeing only part of the transfer. I assume Asha saw the destination.,For reference to the entire preceding event use Asha aliona kitendo hicho.
+3a34b1bdeaab,E,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,physical,Direct location query clear. Baraka missing the move has no bearing on the physical location.,Keep.
+3a150d38f0c2,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka,Vitu hivyo covers the ring and watch. Kisha marks the later move. Kitendo hicho readily refers to that transfer.,Keep. Repeated response instruction is redundant but clear.
+f9a80b5e56d2,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka,Negative clear. Baraka retaining the initial belief is inferred.,Keep.
+938819ddef87,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka,Shared knowledge clear. Hakumwona Neema akihamisha naturally implies Baraka missed the move but permits seeing the watch move without seeing Neema.,For an explicit event denial use Baraka hakuona kitendo hicho.
+05a9ea4fe622,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha,Shared knowledge and sequence clear. Kitendo hicho points back to moving the key into the red box.,Keep. Repeated response instruction is redundant but clear.
+01d2642adacf,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka,Shared knowledge clear. Alimwona Neema akihamisha could describe a partial view. I assume Baraka saw the destination.,For reference to the entire preceding event use Baraka aliona kitendo hicho.
+ee82389f16bf,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha,Formal but clear. I assume seeing the action includes seeing the destination.,Keep.
+8436f6494d9b,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka,Formal but clear. I assume seeing the action includes seeing the destination.,Keep.
+280ce997be64,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka,Vitu hivyo covers both objects. Kisha places the move after initial knowledge. Belief persistence is implicit.,Keep. Repeated response instruction is redundant but clear.
+201b1a9b7171,C,Juma,Asha,0,ufunguo,kijani,nyekundu,physical,Direct location query clear despite possible emphatic force of kwa kweli. Asha missed the move.,Keep.
+e21f926bf446,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,physical,Clear direct location question. Kwa kweli can also signal emphasis.,Keep.
+c4b65f7ef0be,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha,Negative clear. Asha retaining the initial belief is inferred.,Keep.

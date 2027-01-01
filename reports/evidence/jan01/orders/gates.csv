@@ -1,0 +1,7 @@
+source,target,split,pairs,clean_pairs,observer_clean,physical_clean,eligible,wins,joint,add_n,remove_n,add,remove,same_stable,donor_copy,reverse,random,lead,sham_lower,observer_stable,unrelated_stable,physical_stable,mover_stable,failed
+en,en,1,48,43,91,96,86,81,71,41,45,41,40,95,0,0,0,81,0.8888888888888888,9,86,96,96,unrelated_stable
+en,en,2,48,45,93,96,82,80,75,40,42,40,40,96,0,0,0,80,0.935064935064935,7,89,96,96,
+fr,fr,1,48,38,86,96,68,64,54,32,36,32,32,95,0,1,1,63,0.84375,18,83,96,95,unrelated_stable
+fr,fr,2,48,39,87,96,74,69,63,35,39,35,34,96,0,1,0,68,0.8333333333333334,17,85,96,95,unrelated_stable
+zh,zh,1,48,44,92,96,86,82,80,41,45,41,41,96,0,0,1,81,0.8764044943820225,8,92,96,96,
+zh,zh,2,48,43,91,96,89,83,78,42,47,42,41,96,0,0,0,83,0.872093023255814,11,89,96,96,

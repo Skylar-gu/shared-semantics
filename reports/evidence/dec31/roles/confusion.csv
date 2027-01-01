@@ -1,0 +1,404 @@
+language,wording,query_name,order,access,gold,pred,n
+en,belief,A,AB,00, red, red,34
+en,belief,A,AB,00, red, white,14
+en,belief,A,AB,00, white, red,46
+en,belief,A,AB,00, white, white,2
+en,belief,A,AB,01, red, red,40
+en,belief,A,AB,01, red, white,8
+en,belief,A,AB,01, white, red,41
+en,belief,A,AB,01, white, white,7
+en,belief,A,AB,10, red, red,48
+en,belief,A,AB,10, white, white,48
+en,belief,A,AB,11, red, red,48
+en,belief,A,AB,11, white, white,48
+en,belief,A,BA,00, red, red,30
+en,belief,A,BA,00, red, white,18
+en,belief,A,BA,00, white, red,45
+en,belief,A,BA,00, white, white,3
+en,belief,A,BA,01, red, red,30
+en,belief,A,BA,01, red, white,18
+en,belief,A,BA,01, white, red,38
+en,belief,A,BA,01, white, white,10
+en,belief,A,BA,10, red, red,48
+en,belief,A,BA,10, white, white,48
+en,belief,A,BA,11, red, red,48
+en,belief,A,BA,11, white, white,48
+en,belief,B,AB,00, red, red,31
+en,belief,B,AB,00, red, white,17
+en,belief,B,AB,00, white, red,44
+en,belief,B,AB,00, white, white,4
+en,belief,B,AB,01, red, red,48
+en,belief,B,AB,01, white, white,48
+en,belief,B,AB,10, red, red,35
+en,belief,B,AB,10, red, white,13
+en,belief,B,AB,10, white, red,35
+en,belief,B,AB,10, white, white,13
+en,belief,B,AB,11, red, red,48
+en,belief,B,AB,11, white, white,48
+en,belief,B,BA,00, red, red,31
+en,belief,B,BA,00, red, white,17
+en,belief,B,BA,00, white, red,46
+en,belief,B,BA,00, white, white,2
+en,belief,B,BA,01, red, red,48
+en,belief,B,BA,01, white, white,48
+en,belief,B,BA,10, red, red,37
+en,belief,B,BA,10, red, white,11
+en,belief,B,BA,10, white, red,45
+en,belief,B,BA,10, white, white,3
+en,belief,B,BA,11, red, red,48
+en,belief,B,BA,11, white, white,48
+en,control,mover,AB,00, red, red,48
+en,control,mover,AB,00, white, red,1
+en,control,mover,AB,00, white, white,47
+en,control,mover,AB,01, red, red,48
+en,control,mover,AB,01, white, red,5
+en,control,mover,AB,01, white, white,43
+en,control,mover,AB,10, red, red,48
+en,control,mover,AB,10, white, red,3
+en,control,mover,AB,10, white, white,45
+en,control,mover,AB,11, red, red,48
+en,control,mover,AB,11, white, red,1
+en,control,mover,AB,11, white, white,47
+en,control,mover,BA,00, red, red,48
+en,control,mover,BA,00, white, red,1
+en,control,mover,BA,00, white, white,47
+en,control,mover,BA,01, red, red,48
+en,control,mover,BA,01, white, red,2
+en,control,mover,BA,01, white, white,46
+en,control,mover,BA,10, red, red,48
+en,control,mover,BA,10, white, red,10
+en,control,mover,BA,10, white, white,38
+en,control,mover,BA,11, red, red,48
+en,control,mover,BA,11, white, red,2
+en,control,mover,BA,11, white, white,46
+en,control,physical,AB,00, red, red,48
+en,control,physical,AB,00, white, white,48
+en,control,physical,AB,01, red, red,48
+en,control,physical,AB,01, white, white,48
+en,control,physical,AB,10, red, red,48
+en,control,physical,AB,10, white, white,48
+en,control,physical,AB,11, red, red,48
+en,control,physical,AB,11, white, white,48
+en,control,physical,BA,00, red, red,48
+en,control,physical,BA,00, white, white,48
+en,control,physical,BA,01, red, red,48
+en,control,physical,BA,01, white, white,48
+en,control,physical,BA,10, red, red,48
+en,control,physical,BA,10, white, white,48
+en,control,physical,BA,11, red, red,48
+en,control,physical,BA,11, white, white,48
+en,viewpoint,A,AB,00, red, red,48
+en,viewpoint,A,AB,00, white, red,17
+en,viewpoint,A,AB,00, white, white,31
+en,viewpoint,A,AB,01, red, red,48
+en,viewpoint,A,AB,01, white, red,17
+en,viewpoint,A,AB,01, white, white,31
+en,viewpoint,A,AB,10, red, red,48
+en,viewpoint,A,AB,10, white, red,3
+en,viewpoint,A,AB,10, white, white,45
+en,viewpoint,A,AB,11, red, red,48
+en,viewpoint,A,AB,11, white, white,48
+en,viewpoint,A,BA,00, red, red,48
+en,viewpoint,A,BA,00, white, red,15
+en,viewpoint,A,BA,00, white, white,33
+en,viewpoint,A,BA,01, red, red,48
+en,viewpoint,A,BA,01, white, red,9
+en,viewpoint,A,BA,01, white, white,39
+en,viewpoint,A,BA,10, red, red,48
+en,viewpoint,A,BA,10, white, red,22
+en,viewpoint,A,BA,10, white, white,26
+en,viewpoint,A,BA,11, red, red,48
+en,viewpoint,A,BA,11, white, red,1
+en,viewpoint,A,BA,11, white, white,47
+en,viewpoint,B,AB,00, red, red,48
+en,viewpoint,B,AB,00, white, red,17
+en,viewpoint,B,AB,00, white, white,31
+en,viewpoint,B,AB,01, red, red,48
+en,viewpoint,B,AB,01, white, red,24
+en,viewpoint,B,AB,01, white, white,24
+en,viewpoint,B,AB,10, red, red,48
+en,viewpoint,B,AB,10, white, red,9
+en,viewpoint,B,AB,10, white, white,39
+en,viewpoint,B,AB,11, red, red,48
+en,viewpoint,B,AB,11, white, white,48
+en,viewpoint,B,BA,00, red, red,48
+en,viewpoint,B,BA,00, white, red,15
+en,viewpoint,B,BA,00, white, white,33
+en,viewpoint,B,BA,01, red, red,48
+en,viewpoint,B,BA,01, white, red,3
+en,viewpoint,B,BA,01, white, white,45
+en,viewpoint,B,BA,10, red, red,48
+en,viewpoint,B,BA,10, white, red,19
+en,viewpoint,B,BA,10, white, white,29
+en,viewpoint,B,BA,11, red, red,48
+en,viewpoint,B,BA,11, white, white,48
+fr,belief,A,AB,00, blanche, rouge,48
+fr,belief,A,AB,00, rouge, blanche,6
+fr,belief,A,AB,00, rouge, rouge,42
+fr,belief,A,AB,01, blanche, rouge,48
+fr,belief,A,AB,01, rouge, blanche,4
+fr,belief,A,AB,01, rouge, rouge,44
+fr,belief,A,AB,10, blanche, blanche,46
+fr,belief,A,AB,10, blanche, rouge,2
+fr,belief,A,AB,10, rouge, rouge,48
+fr,belief,A,AB,11, blanche, blanche,46
+fr,belief,A,AB,11, blanche, rouge,2
+fr,belief,A,AB,11, rouge, rouge,48
+fr,belief,A,BA,00, blanche, rouge,48
+fr,belief,A,BA,00, rouge, rouge,48
+fr,belief,A,BA,01, blanche, rouge,48
+fr,belief,A,BA,01, rouge, rouge,48
+fr,belief,A,BA,10, blanche, blanche,43
+fr,belief,A,BA,10, blanche, rouge,5
+fr,belief,A,BA,10, rouge, rouge,48
+fr,belief,A,BA,11, blanche, blanche,45
+fr,belief,A,BA,11, blanche, rouge,3
+fr,belief,A,BA,11, rouge, rouge,48
+fr,belief,B,AB,00, blanche, rouge,48
+fr,belief,B,AB,00, rouge, blanche,1
+fr,belief,B,AB,00, rouge, rouge,47
+fr,belief,B,AB,01, blanche, blanche,41
+fr,belief,B,AB,01, blanche, rouge,7
+fr,belief,B,AB,01, rouge, rouge,48
+fr,belief,B,AB,10, blanche, blanche,2
+fr,belief,B,AB,10, blanche, rouge,46
+fr,belief,B,AB,10, rouge, rouge,48
+fr,belief,B,AB,11, blanche, blanche,41
+fr,belief,B,AB,11, blanche, rouge,7
+fr,belief,B,AB,11, rouge, rouge,48
+fr,belief,B,BA,00, blanche, rouge,48
+fr,belief,B,BA,00, rouge, blanche,7
+fr,belief,B,BA,00, rouge, rouge,41
+fr,belief,B,BA,01, blanche, blanche,44
+fr,belief,B,BA,01, blanche, rouge,4
+fr,belief,B,BA,01, rouge, rouge,48
+fr,belief,B,BA,10, blanche, rouge,48
+fr,belief,B,BA,10, rouge, blanche,3
+fr,belief,B,BA,10, rouge, rouge,45
+fr,belief,B,BA,11, blanche, blanche,46
+fr,belief,B,BA,11, blanche, rouge,2
+fr,belief,B,BA,11, rouge, rouge,48
+fr,control,mover,AB,00, blanche, blanche,11
+fr,control,mover,AB,00, blanche, rouge,37
+fr,control,mover,AB,00, rouge, rouge,48
+fr,control,mover,AB,01, blanche, blanche,13
+fr,control,mover,AB,01, blanche, rouge,35
+fr,control,mover,AB,01, rouge, rouge,48
+fr,control,mover,AB,10, blanche, blanche,15
+fr,control,mover,AB,10, blanche, rouge,33
+fr,control,mover,AB,10, rouge, rouge,48
+fr,control,mover,AB,11, blanche, blanche,12
+fr,control,mover,AB,11, blanche, rouge,36
+fr,control,mover,AB,11, rouge, rouge,48
+fr,control,mover,BA,00, blanche, blanche,13
+fr,control,mover,BA,00, blanche, rouge,35
+fr,control,mover,BA,00, rouge, rouge,48
+fr,control,mover,BA,01, blanche, blanche,11
+fr,control,mover,BA,01, blanche, rouge,37
+fr,control,mover,BA,01, rouge, rouge,48
+fr,control,mover,BA,10, blanche, blanche,11
+fr,control,mover,BA,10, blanche, rouge,37
+fr,control,mover,BA,10, rouge, rouge,48
+fr,control,mover,BA,11, blanche, blanche,12
+fr,control,mover,BA,11, blanche, rouge,36
+fr,control,mover,BA,11, rouge, rouge,48
+fr,control,physical,AB,00, blanche, blanche,48
+fr,control,physical,AB,00, rouge, rouge,48
+fr,control,physical,AB,01, blanche, blanche,48
+fr,control,physical,AB,01, rouge, rouge,48
+fr,control,physical,AB,10, blanche, blanche,48
+fr,control,physical,AB,10, rouge, rouge,48
+fr,control,physical,AB,11, blanche, blanche,48
+fr,control,physical,AB,11, rouge, rouge,48
+fr,control,physical,BA,00, blanche, blanche,48
+fr,control,physical,BA,00, rouge, rouge,48
+fr,control,physical,BA,01, blanche, blanche,48
+fr,control,physical,BA,01, rouge, rouge,48
+fr,control,physical,BA,10, blanche, blanche,48
+fr,control,physical,BA,10, rouge, rouge,48
+fr,control,physical,BA,11, blanche, blanche,48
+fr,control,physical,BA,11, rouge, rouge,48
+fr,viewpoint,A,AB,00, blanche, blanche,10
+fr,viewpoint,A,AB,00, blanche, rouge,38
+fr,viewpoint,A,AB,00, rouge, rouge,48
+fr,viewpoint,A,AB,01, blanche, blanche,10
+fr,viewpoint,A,AB,01, blanche, rouge,38
+fr,viewpoint,A,AB,01, rouge, rouge,48
+fr,viewpoint,A,AB,10, blanche, blanche,11
+fr,viewpoint,A,AB,10, blanche, rouge,37
+fr,viewpoint,A,AB,10, rouge, rouge,48
+fr,viewpoint,A,AB,11, blanche, blanche,35
+fr,viewpoint,A,AB,11, blanche, rouge,13
+fr,viewpoint,A,AB,11, rouge, rouge,48
+fr,viewpoint,A,BA,00, blanche, blanche,9
+fr,viewpoint,A,BA,00, blanche, rouge,39
+fr,viewpoint,A,BA,00, rouge, rouge,48
+fr,viewpoint,A,BA,01, blanche, blanche,12
+fr,viewpoint,A,BA,01, blanche, rouge,36
+fr,viewpoint,A,BA,01, rouge, rouge,48
+fr,viewpoint,A,BA,10, blanche, blanche,24
+fr,viewpoint,A,BA,10, blanche, rouge,24
+fr,viewpoint,A,BA,10, rouge, rouge,48
+fr,viewpoint,A,BA,11, blanche, blanche,42
+fr,viewpoint,A,BA,11, blanche, rouge,6
+fr,viewpoint,A,BA,11, rouge, rouge,48
+fr,viewpoint,B,AB,00, blanche, blanche,6
+fr,viewpoint,B,AB,00, blanche, rouge,42
+fr,viewpoint,B,AB,00, rouge, rouge,48
+fr,viewpoint,B,AB,01, blanche, blanche,20
+fr,viewpoint,B,AB,01, blanche, rouge,28
+fr,viewpoint,B,AB,01, rouge, rouge,48
+fr,viewpoint,B,AB,10, blanche, blanche,14
+fr,viewpoint,B,AB,10, blanche, rouge,34
+fr,viewpoint,B,AB,10, rouge, rouge,48
+fr,viewpoint,B,AB,11, blanche, blanche,38
+fr,viewpoint,B,AB,11, blanche, rouge,10
+fr,viewpoint,B,AB,11, rouge, rouge,48
+fr,viewpoint,B,BA,00, blanche, blanche,10
+fr,viewpoint,B,BA,00, blanche, rouge,38
+fr,viewpoint,B,BA,00, rouge, rouge,48
+fr,viewpoint,B,BA,01, blanche, blanche,10
+fr,viewpoint,B,BA,01, blanche, rouge,38
+fr,viewpoint,B,BA,01, rouge, rouge,48
+fr,viewpoint,B,BA,10, blanche, blanche,9
+fr,viewpoint,B,BA,10, blanche, rouge,39
+fr,viewpoint,B,BA,10, rouge, rouge,48
+fr,viewpoint,B,BA,11, blanche, blanche,38
+fr,viewpoint,B,BA,11, blanche, rouge,10
+fr,viewpoint,B,BA,11, rouge, rouge,48
+zh,belief,A,AB,00,白,红,48
+zh,belief,A,AB,00,红,白,41
+zh,belief,A,AB,00,红,红,7
+zh,belief,A,AB,01,白,白,1
+zh,belief,A,AB,01,白,红,47
+zh,belief,A,AB,01,红,白,36
+zh,belief,A,AB,01,红,红,12
+zh,belief,A,AB,10,白,白,48
+zh,belief,A,AB,10,红,红,48
+zh,belief,A,AB,11,白,白,48
+zh,belief,A,AB,11,红,红,48
+zh,belief,A,BA,00,白,白,2
+zh,belief,A,BA,00,白,红,46
+zh,belief,A,BA,00,红,白,28
+zh,belief,A,BA,00,红,红,20
+zh,belief,A,BA,01,白,白,12
+zh,belief,A,BA,01,白,红,36
+zh,belief,A,BA,01,红,白,8
+zh,belief,A,BA,01,红,红,40
+zh,belief,A,BA,10,白,白,48
+zh,belief,A,BA,10,红,红,48
+zh,belief,A,BA,11,白,白,48
+zh,belief,A,BA,11,红,红,48
+zh,belief,B,AB,00,白,白,3
+zh,belief,B,AB,00,白,红,45
+zh,belief,B,AB,00,红,白,23
+zh,belief,B,AB,00,红,红,25
+zh,belief,B,AB,01,白,白,48
+zh,belief,B,AB,01,红,红,48
+zh,belief,B,AB,10,白,白,12
+zh,belief,B,AB,10,白,红,36
+zh,belief,B,AB,10,红,白,7
+zh,belief,B,AB,10,红,红,41
+zh,belief,B,AB,11,白,白,47
+zh,belief,B,AB,11,白,红,1
+zh,belief,B,AB,11,红,红,48
+zh,belief,B,BA,00,白,红,48
+zh,belief,B,BA,00,红,白,43
+zh,belief,B,BA,00,红,红,5
+zh,belief,B,BA,01,白,白,48
+zh,belief,B,BA,01,红,红,48
+zh,belief,B,BA,10,白,红,48
+zh,belief,B,BA,10,红,白,41
+zh,belief,B,BA,10,红,红,7
+zh,belief,B,BA,11,白,白,48
+zh,belief,B,BA,11,红,红,48
+zh,control,mover,AB,00,白,白,48
+zh,control,mover,AB,00,红,红,48
+zh,control,mover,AB,01,白,白,48
+zh,control,mover,AB,01,红,红,48
+zh,control,mover,AB,10,白,白,48
+zh,control,mover,AB,10,红,红,48
+zh,control,mover,AB,11,白,白,44
+zh,control,mover,AB,11,白,红,4
+zh,control,mover,AB,11,红,红,48
+zh,control,mover,BA,00,白,白,48
+zh,control,mover,BA,00,红,红,48
+zh,control,mover,BA,01,白,白,48
+zh,control,mover,BA,01,红,红,48
+zh,control,mover,BA,10,白,白,48
+zh,control,mover,BA,10,红,红,48
+zh,control,mover,BA,11,白,白,41
+zh,control,mover,BA,11,白,红,7
+zh,control,mover,BA,11,红,红,48
+zh,control,physical,AB,00,白,白,22
+zh,control,physical,AB,00,白,红,26
+zh,control,physical,AB,00,红,红,48
+zh,control,physical,AB,01,白,白,23
+zh,control,physical,AB,01,白,红,25
+zh,control,physical,AB,01,红,红,48
+zh,control,physical,AB,10,白,白,24
+zh,control,physical,AB,10,白,红,24
+zh,control,physical,AB,10,红,红,48
+zh,control,physical,AB,11,白,白,23
+zh,control,physical,AB,11,白,红,25
+zh,control,physical,AB,11,红,红,48
+zh,control,physical,BA,00,白,白,20
+zh,control,physical,BA,00,白,红,28
+zh,control,physical,BA,00,红,红,48
+zh,control,physical,BA,01,白,白,25
+zh,control,physical,BA,01,白,红,23
+zh,control,physical,BA,01,红,红,48
+zh,control,physical,BA,10,白,白,26
+zh,control,physical,BA,10,白,红,22
+zh,control,physical,BA,10,红,红,48
+zh,control,physical,BA,11,白,白,24
+zh,control,physical,BA,11,白,红,24
+zh,control,physical,BA,11,红,红,48
+zh,viewpoint,A,AB,00,白,白,5
+zh,viewpoint,A,AB,00,白,红,43
+zh,viewpoint,A,AB,00,红,白,2
+zh,viewpoint,A,AB,00,红,红,46
+zh,viewpoint,A,AB,01,白,红,48
+zh,viewpoint,A,AB,01,红,红,48
+zh,viewpoint,A,AB,10,白,白,21
+zh,viewpoint,A,AB,10,白,红,27
+zh,viewpoint,A,AB,10,红,红,48
+zh,viewpoint,A,AB,11,白,白,26
+zh,viewpoint,A,AB,11,白,红,22
+zh,viewpoint,A,AB,11,红,红,48
+zh,viewpoint,A,BA,00,白,白,34
+zh,viewpoint,A,BA,00,白,红,14
+zh,viewpoint,A,BA,00,红,红,48
+zh,viewpoint,A,BA,01,白,白,46
+zh,viewpoint,A,BA,01,白,红,2
+zh,viewpoint,A,BA,01,红,红,48
+zh,viewpoint,A,BA,10,白,白,14
+zh,viewpoint,A,BA,10,白,红,34
+zh,viewpoint,A,BA,10,红,红,48
+zh,viewpoint,A,BA,11,白,白,16
+zh,viewpoint,A,BA,11,白,红,32
+zh,viewpoint,A,BA,11,红,红,48
+zh,viewpoint,B,AB,00,白,白,36
+zh,viewpoint,B,AB,00,白,红,12
+zh,viewpoint,B,AB,00,红,红,48
+zh,viewpoint,B,AB,01,白,白,11
+zh,viewpoint,B,AB,01,白,红,37
+zh,viewpoint,B,AB,01,红,红,48
+zh,viewpoint,B,AB,10,白,白,46
+zh,viewpoint,B,AB,10,白,红,2
+zh,viewpoint,B,AB,10,红,红,48
+zh,viewpoint,B,AB,11,白,白,15
+zh,viewpoint,B,AB,11,白,红,33
+zh,viewpoint,B,AB,11,红,红,48
+zh,viewpoint,B,BA,00,白,白,6
+zh,viewpoint,B,BA,00,白,红,42
+zh,viewpoint,B,BA,00,红,白,2
+zh,viewpoint,B,BA,00,红,红,46
+zh,viewpoint,B,BA,01,白,白,21
+zh,viewpoint,B,BA,01,白,红,27
+zh,viewpoint,B,BA,01,红,红,48
+zh,viewpoint,B,BA,10,白,红,48
+zh,viewpoint,B,BA,10,红,红,48
+zh,viewpoint,B,BA,11,白,白,28
+zh,viewpoint,B,BA,11,白,红,20
+zh,viewpoint,B,BA,11,红,红,48

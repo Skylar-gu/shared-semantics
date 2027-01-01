@@ -1,0 +1,107 @@
+{
+  "tokens": 1108032,
+  "seconds": 160.0425698836334,
+  "allocated": 30163906560,
+  "reserved": 32419872768,
+  "within": [
+    {
+      "language": "en",
+      "clusters": 28,
+      "donor_top_matches": 0,
+      "changed": 112,
+      "unconditional_success": 104,
+      "specificity_by_query": {
+        "mover": 112,
+        "physical": 112,
+        "unrelated": 100
+      },
+      "eligible": 96,
+      "success": 90,
+      "iia_ci": [
+        0.8791208791208791,
+        0.9803921568627451
+      ],
+      "lift_vs_noise_ci": [
+        0.8791208791208791,
+        0.9803921568627451
+      ],
+      "specificity_ci": [
+        0.9404761904761905,
+        0.9851190476190477
+      ],
+      "preserved": 324,
+      "controls": 336,
+      "sham_hits": {
+        "clause_random": 0,
+        "reverse": 0,
+        "identity": 0
+      }
+    },
+    {
+      "language": "fr",
+      "clusters": 28,
+      "donor_top_matches": 0,
+      "changed": 112,
+      "unconditional_success": 110,
+      "specificity_by_query": {
+        "mover": 112,
+        "physical": 112,
+        "unrelated": 97
+      },
+      "eligible": 100,
+      "success": 98,
+      "iia_ci": [
+        0.945054945054945,
+        1.0
+      ],
+      "lift_vs_noise_ci": [
+        0.945054945054945,
+        1.0
+      ],
+      "specificity_ci": [
+        0.9315476190476191,
+        0.9791666666666666
+      ],
+      "preserved": 321,
+      "controls": 336,
+      "sham_hits": {
+        "clause_random": 0,
+        "reverse": 1,
+        "identity": 0
+      }
+    },
+    {
+      "language": "zh",
+      "clusters": 28,
+      "donor_top_matches": 0,
+      "changed": 112,
+      "unconditional_success": 107,
+      "specificity_by_query": {
+        "mover": 112,
+        "physical": 112,
+        "unrelated": 86
+      },
+      "eligible": 99,
+      "success": 95,
+      "iia_ci": [
+        0.9120879120879121,
+        0.9908256880733946
+      ],
+      "lift_vs_noise_ci": [
+        0.9120879120879121,
+        0.9908256880733946
+      ],
+      "specificity_ci": [
+        0.8838541666666666,
+        0.9583333333333334
+      ],
+      "preserved": 310,
+      "controls": 336,
+      "sham_hits": {
+        "clause_random": 0,
+        "reverse": 0,
+        "identity": 0
+      }
+    }
+  ]
+}

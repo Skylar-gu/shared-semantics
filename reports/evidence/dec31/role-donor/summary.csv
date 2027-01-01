@@ -1,0 +1,6 @@
+arm,histories,directed,changed_pairs_per_witness,donor_valid_pairs,eligible,both,joint,all_both,all_joint,clean_pairs_both,paired_eligible,paired_both,norm,A_stable,A_correct,A_clean_pairs,A_eligible,A_win,A_joint,A_all,A_ties,A_add,A_add_n,A_remove,A_remove_n,B_stable,B_correct,B_clean_pairs,B_eligible,B_win,B_joint,B_all,B_ties,B_add,B_add_n,B_remove,B_remove_n,physical_stable,physical_correct,mover_stable,mover_correct
+clean,96,384,192,174,335,0,0,0,0,180,326,0,0.0,384,374,182,339,0,0,6,0,0,168,0,171,384,380,188,344,0,0,2,0,0,171,0,173,384,384,384,369
+swap,96,384,192,174,335,0,0,0,0,180,326,0,56.43448335801562,374,371,182,339,6,6,10,0,6,168,0,171,373,371,188,344,5,5,9,4,5,171,0,173,384,384,379,370
+same,96,384,192,174,335,0,0,0,0,180,326,0,30.90782474943747,379,379,182,339,0,0,4,0,0,168,0,171,384,380,188,344,0,0,4,0,0,171,0,173,384,384,380,371
+random,96,384,192,174,335,0,0,0,0,180,326,0,56.41337628973027,380,377,182,339,1,1,7,0,1,168,0,171,381,377,188,344,0,0,3,3,0,171,0,173,384,384,377,374
+self_full,96,384,192,174,335,90,88,101,99,180,326,90,239.1073972682158,139,121,182,339,210,207,240,21,97,168,113,171,137,128,188,344,213,208,239,16,105,171,108,173,384,384,378,369

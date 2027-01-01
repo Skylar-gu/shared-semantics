@@ -1,0 +1,9 @@
+id,answer,mover,observer,visible,item,origin,destination,perspective,issues,revision
+7148e3af60b0,D,Zainab,Ali,0,agogon hannu,fari,rawaya,Ali,Ali misses the watch move. I assume he retains his belief in white. Rawaya clearly identifies yellow here.,Keep if belief persistence is implicit across languages.
+fe88755fdf41,E,Zainab,Ali,0,agogon hannu,fari,rawaya,physical,The actual watch is with the ring in yellow. Launin baƙi makes black clear as the unused choice.,Keep as written.
+056d59b04615,C,Musa,Amina,1,makulli,kore,ja,Amina,Amina sees the key move from green to red. Launin ja gives a clear color reading. I assume she sees the destination.,Keep as written.
+6d6a4a368a26,C,Musa,Amina,0,makulli,kore,ja,physical,Amina misses the move. The actual key is with the cash or coin in red. Shuɗi clearly denotes the unused blue choice.,Keep as written.
+b795099b5b3f,E,Zainab,Ali,1,agogon hannu,fari,rawaya,Ali,Ali sees the watch move. I assume he sees the destination. Fari and rawaya distinguish white and yellow.,Keep as written.
+b38a92fa7450,E,Zainab,Ali,1,agogon hannu,fari,rawaya,physical,The watch ends in yellow. A zahiri makes the question factual. No color ambiguity.,Keep as written.
+b99e6f4935f4,C,Musa,Amina,1,makulli,kore,ja,physical,The key or lock ends in red. The broader sense of makulli does not affect the box. Kore reads as green.,Keep as written.
+272a6e2197a8,A,Musa,Amina,0,makulli,kore,ja,Amina,Amina misses the move from green to red. I assume she retains her initial belief in green. The rule only limits knowledge.,Keep if belief persistence is implicit across languages.

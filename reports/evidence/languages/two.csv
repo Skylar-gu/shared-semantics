@@ -1,0 +1,6 @@
+language,condition,query,n,correct,top_correct,mean_outside,mean_tokens,pairs,both,seen,unseen
+zh,equal,observer,384,264,264,1.9146826741045972e-07,129.875,192,72,189,75
+zh,opaque,observer,384,273,273,1.4194779237333583e-05,152.875,192,81,190,83
+zh,original,observer,384,265,265,2.951123884376595e-07,128.875,192,73,189,76
+zh,search,observer,384,259,259,2.550543683367314e-07,131.875,192,67,184,75
+zh,think,observer,384,259,259,2.2586501392229027e-07,129.875,192,67,190,69

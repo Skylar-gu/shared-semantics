@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "inputs": {
+    "manifest.json": "09948ebcdc8f646ec3d58903516af1f896cfd21dfefaef6def49aefa7249acfc",
+    "status.json": "207681892b93eb3a6ad3c146edc75251a788d52cf6999cfdbcc50bfb3b590b5f",
+    "interventions.parquet": "efc4bbf4549014fa6a94a1d6e3d5503339d53332eb1865c4f6b46ec4f8fbc548",
+    "donor-en-clean.json": "1dc5e01350ac8aba4fef5de1a59ee214930b62c1d79e23490ba3bf59b0cd9f38",
+    "donor-fr-clean.json": "20c56a2ef3da3803197abbc99e04ff3391c263b0e28d257b5bf46d4cddc2e1da",
+    "donor-zh-clean.json": "5ee1ac64c242fc36efb4c3191056ba5573d6ebcdfd91bc31781a5929629ea20e"
+  },
+  "script": "132663c684000ba7dc322582a046c053239d5bf953490b0813091ae78e5a8dba",
+  "pooled": "descriptive only",
+  "split": "indices 0-47 local qualification only, 48-95 local validation and transfer",
+  "bootstrap_draws": 5000,
+  "qualified": 0
+}

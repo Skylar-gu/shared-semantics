@@ -1,0 +1,16 @@
+language,layer,arm,n,all_queries,joint_selective,observer_grid,observer_seen_only,visibility_physical_hits,visibility_physical_preserved,visibility_mover_hits,visibility_mover_preserved,visibility_unrelated_hits,visibility_unrelated_preserved,visibility_observer_hits,visibility_observer_preserved,destination_physical_hits,destination_physical_preserved,destination_mover_hits,destination_mover_preserved,destination_unrelated_hits,destination_unrelated_preserved,destination_observer_hits,destination_observer_preserved,joint_physical_hits,joint_physical_preserved,joint_mover_hits,joint_mover_preserved,joint_unrelated_hits,joint_unrelated_preserved,joint_observer_hits,joint_observer_preserved,destination_seen0,joint_initially_seen0,destination_seen1,joint_initially_seen1
+en,4,measured,48,26,33,42,43,48,48,48,48,42,43,47,1,48,0,48,0,43,34,45,19,48,0,48,0,40,33,48,2,21,24,24,24
+en,4,sham,48,0,0,0,0,48,48,48,48,42,43,47,1,0,48,0,48,40,47,22,48,0,48,0,48,40,41,24,1,22,0,0,24
+en,12,measured,48,27,33,42,43,48,48,48,48,42,43,47,1,48,0,48,0,44,35,45,19,48,0,48,0,42,33,48,2,21,24,24,24
+en,12,sham,48,0,0,0,1,48,48,48,48,42,43,47,1,0,48,0,48,42,43,22,48,0,48,0,48,40,41,24,0,22,0,0,24
+en,20,measured,48,0,4,5,10,48,48,48,48,42,43,47,1,17,31,3,39,42,38,21,39,20,28,4,39,46,41,26,6,19,6,2,20
+fr,4,measured,48,25,28,44,44,48,48,48,48,40,46,47,0,48,0,48,0,39,31,47,21,48,0,48,0,36,28,48,2,23,24,24,24
+fr,4,sham,48,0,0,1,1,48,48,48,48,40,46,47,0,1,47,1,47,41,47,20,46,1,47,0,47,41,43,24,0,20,1,0,23
+fr,12,measured,48,23,28,41,41,48,48,48,48,40,46,47,0,48,0,48,0,38,30,46,20,48,0,48,0,37,29,46,4,22,24,24,22
+fr,12,sham,48,0,0,0,0,48,48,48,48,40,46,47,0,0,48,0,48,40,46,20,46,0,48,0,48,42,44,23,0,20,0,0,23
+fr,20,measured,48,6,9,13,19,48,48,48,48,40,46,47,0,21,25,18,30,43,35,27,37,18,28,16,32,44,36,32,4,20,11,7,21
+zh,4,measured,48,10,24,25,34,48,48,48,48,37,43,33,16,48,0,48,0,36,31,46,23,48,0,48,0,38,33,36,10,22,16,24,20
+zh,4,sham,48,0,0,0,2,48,48,48,48,37,43,33,16,0,48,0,48,40,46,22,47,0,48,0,48,38,42,17,16,22,1,0,16
+zh,12,measured,48,11,22,25,33,48,48,48,48,37,43,33,16,48,0,48,0,34,29,46,23,48,0,48,0,34,29,35,9,22,17,24,18
+zh,12,sham,48,0,0,0,2,48,48,48,48,37,43,33,16,0,48,0,48,39,45,19,46,0,48,0,48,38,40,17,14,19,1,0,16
+zh,20,measured,48,3,11,9,19,48,48,48,48,37,43,33,16,31,17,27,19,28,26,30,33,32,16,28,18,27,25,28,10,19,10,11,18

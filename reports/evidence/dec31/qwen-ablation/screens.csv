@@ -1,0 +1,7 @@
+language,arm,clean_pairs,pairs,competent,loss_lo,recovery_lo,worst_stable,control_denominator,screen
+en,erase,55,56,True,0.4774774774774775,0.4774774774774775,105,112,True
+en,shuffle,55,56,True,0.43243243243243246,0.43243243243243246,102,112,True
+fr,erase,54,56,True,0.0,0.0,109,112,False
+fr,shuffle,54,56,True,0.2702702702702703,0.2545454545454545,109,112,True
+zh,erase,53,56,True,0.0,0.0,112,112,False
+zh,shuffle,53,56,True,0.3486238532110092,0.3486238532110092,105,112,True

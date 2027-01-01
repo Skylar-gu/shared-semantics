@@ -1,0 +1,176 @@
+{
+  "sha256": {
+    "pilot.json": "0acb07f1434c78a1ba33e02905231d83578cf965adea802eda3ab157d6b7f3ff",
+    "pilot2.json": "a9bb43e4bf8b8e748184072b03e3cb17d1678343080063c96a022417ed17c788"
+  },
+  "counts": {
+    "1_after_en": {
+      "all": 96,
+      "correct": 96,
+      "changed": 96,
+      "changed_correct": 96,
+      "physical_correct": 190,
+      "observer_correct": 192,
+      "seen_gave_unseen_gold": 0,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_after_fr": {
+      "all": 96,
+      "correct": 95,
+      "changed": 96,
+      "changed_correct": 95,
+      "physical_correct": 188,
+      "observer_correct": 191,
+      "seen_gave_unseen_gold": 0,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_after_zh": {
+      "all": 96,
+      "correct": 77,
+      "changed": 96,
+      "changed_correct": 77,
+      "physical_correct": 192,
+      "observer_correct": 173,
+      "seen_gave_unseen_gold": 0,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_bare_colour_zh": {
+      "all": 96,
+      "correct": 76,
+      "changed": 96,
+      "changed_correct": 76,
+      "physical_correct": 192,
+      "observer_correct": 172,
+      "seen_gave_unseen_gold": 0,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_scene_en": {
+      "all": 96,
+      "correct": 1,
+      "changed": 96,
+      "changed_correct": 1,
+      "physical_correct": 192,
+      "observer_correct": 97,
+      "seen_gave_unseen_gold": 95,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_scene_fr": {
+      "all": 96,
+      "correct": 12,
+      "changed": 96,
+      "changed_correct": 12,
+      "physical_correct": 187,
+      "observer_correct": 107,
+      "seen_gave_unseen_gold": 81,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "1_scene_zh": {
+      "all": 96,
+      "correct": 10,
+      "changed": 96,
+      "changed_correct": 10,
+      "physical_correct": 192,
+      "observer_correct": 97,
+      "seen_gave_unseen_gold": 76,
+      "switch_seen": 0,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 0
+    },
+    "2_after_en": {
+      "all": 96,
+      "correct": 29,
+      "changed": 85,
+      "changed_correct": 21,
+      "physical_correct": 173,
+      "observer_correct": 124,
+      "seen_gave_unseen_gold": 59,
+      "switch_seen": 55,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 55
+    },
+    "2_after_fr": {
+      "all": 96,
+      "correct": 56,
+      "changed": 85,
+      "changed_correct": 48,
+      "physical_correct": 162,
+      "observer_correct": 152,
+      "seen_gave_unseen_gold": 31,
+      "switch_seen": 55,
+      "switch_seen_correct": 24,
+      "switch_seen_first_destination": 31
+    },
+    "2_after_zh": {
+      "all": 96,
+      "correct": 33,
+      "changed": 85,
+      "changed_correct": 24,
+      "physical_correct": 179,
+      "observer_correct": 125,
+      "seen_gave_unseen_gold": 46,
+      "switch_seen": 55,
+      "switch_seen_correct": 10,
+      "switch_seen_first_destination": 45
+    },
+    "2_bare_colour_zh": {
+      "all": 96,
+      "correct": 34,
+      "changed": 85,
+      "changed_correct": 25,
+      "physical_correct": 179,
+      "observer_correct": 126,
+      "seen_gave_unseen_gold": 44,
+      "switch_seen": 55,
+      "switch_seen_correct": 11,
+      "switch_seen_first_destination": 44
+    },
+    "2_scene_en": {
+      "all": 96,
+      "correct": 11,
+      "changed": 85,
+      "changed_correct": 2,
+      "physical_correct": 141,
+      "observer_correct": 93,
+      "seen_gave_unseen_gold": 70,
+      "switch_seen": 55,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 55
+    },
+    "2_scene_fr": {
+      "all": 96,
+      "correct": 5,
+      "changed": 85,
+      "changed_correct": 0,
+      "physical_correct": 127,
+      "observer_correct": 87,
+      "seen_gave_unseen_gold": 68,
+      "switch_seen": 55,
+      "switch_seen_correct": 0,
+      "switch_seen_first_destination": 55
+    },
+    "2_scene_zh": {
+      "all": 96,
+      "correct": 5,
+      "changed": 85,
+      "changed_correct": 1,
+      "physical_correct": 181,
+      "observer_correct": 90,
+      "seen_gave_unseen_gold": 60,
+      "switch_seen": 55,
+      "switch_seen_correct": 1,
+      "switch_seen_first_destination": 53
+    }
+  }
+}

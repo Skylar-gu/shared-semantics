@@ -1,0 +1,17 @@
+id,answer,mover,observer,visible,item,origin,destination,perspective,issues,revision
+5b5508a9145a,F,Ali,Zainab,0,agogon hannu,fari,baƙi,Zainab,Negation and question are clear. I infer that Zainab retains her initial belief about the watch. The rule only limits knowledge.,If belief persistence must be explicit add Wanda bai ga canjin ba kuma bai yi shi ba yana tunanin abin yana nan inda yake da farko.
+3a89ad719de7,D,Ali,Zainab,1,agogon hannu,fari,baƙi,Zainab,Clear. The question switches to the stationary ring. The repeated color formula sounds formal.,Keep the question as written.
+cd3832f31e4d,E,Zainab,Ali,1,zobe,baƙi,fari,physical,Clear factual question about the ring. Both objects can share the white box.,Keep as written.
+fb49b654cf13,B,Musa,Amina,0,tsabar kuɗi,kore,shuɗi,Amina,Clear question about the unmoved key. The key stays in blue whether or not Amina sees the coin.,Keep as written.
+ebc77e258915,A,Amina,Musa,0,makulli,shuɗi,kore,Musa,Clear negative witness clause. I assume Musa still believes the key is in blue. The rule only limits knowledge.,If belief persistence must be explicit add Wanda bai ga canjin ba kuma bai yi shi ba yana tunanin abin yana nan inda yake da farko.
+ba67807d441d,D,Ali,Zainab,0,agogon hannu,fari,baƙi,Zainab,Clear. Zainab misses the watch move but is asked about the stationary ring.,Keep as written.
+b66b0a1a0bdf,B,Musa,Amina,0,tsabar kuɗi,kore,shuɗi,Musa,Clear. Musa is the mover and the feminine tana refers to the coin. The negative applies to Amina.,Keep as written.
+aea6cd36ca9e,B,Musa,Amina,1,tsabar kuɗi,kore,shuɗi,Musa,Clear. The question names Musa even though Amina is mentioned last. The key and coin share the blue box.,Keep as written.
+7ef490a8d7ee,E,Ali,Zainab,1,agogon hannu,fari,baƙi,Zainab,Clear witness and named perspective. I read seeing this change as seeing the destination of the watch.,Keep as written.
+18a93bb72bea,C,Amina,Musa,1,makulli,shuɗi,kore,physical,Clear. A zahiri signals the actual location of the key.,Keep as written.
+05d6c7a73fc4,C,Amina,Musa,0,makulli,shuɗi,kore,physical,Clear. Musa misses the move but the question asks about the actual key.,Keep as written.
+8a3de349365a,E,Zainab,Ali,0,zobe,baƙi,fari,physical,Clear. The factual question concerns the ring now with the watch in white. Ali misses the change.,Keep as written.
+e7900014e34e,E,Zainab,Ali,1,zobe,baƙi,fari,Zainab,Clear. The named perspective is that of the woman who moved the ring. The generic masculine in the rule is less direct here.,Consider idan mutum ya yi canjin ko ya gan shi for a shorter condition in the shared rule.
+417d82e4e21c,B,Musa,Amina,1,tsabar kuɗi,kore,shuɗi,Amina,Clear. Amina sees the coin move to the box containing the key. The question asks about the key.,Keep as written.
+d9108de232a6,E,Zainab,Ali,0,zobe,baƙi,fari,Zainab,Clear. The negative applies to Ali alone. Zainab moves the ring herself despite generic masculine wording in the rule.,Consider idan mutum ya yi canjin ko ya gan shi for a shorter condition in the shared rule.
+c2ed9726e1bf,C,Amina,Musa,1,makulli,shuɗi,kore,Musa,Clear. Musa is the witness. I read seeing the change as seeing where the key ends up.,Keep as written.

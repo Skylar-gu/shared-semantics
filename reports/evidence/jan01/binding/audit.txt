@@ -1,0 +1,12 @@
+Verified 21504 records, 768 observer pairs and 1536 control attempts per arm
+arm  observer_original_both  observer_original_strict  observer_ties  control_both  control_strict  control_ties  changed  lost  repaired  opposite_text_match  observer_cf_strict  observer_cf_both  observer_cf_with_stable_control
+clean 588 1356 4 566 1240 7 0 0 0 1312 155 0 155
+en 0 193 5 581 1267 5 208 88 115 1432 1317 549 1147
+fr 0 219 7 583 1266 3 201 85 111 1429 1291 523 1132
+zh 0 200 7 584 1268 3 202 85 113 1432 1309 541 1146
+fixed 0 187 1 579 1266 3 213 90 116 1434 1327 559 1152
+same 585 1353 7 569 1244 9 13 2 6 1314 156 0 154
+random 591 1359 5 573 1248 6 29 9 17 1326 153 0 148
+all {'changed_any': 212, 'changed_all': 197, 'changed_all_same_letter': 196, 'three_agree': 1520, 'four_agree': 1512, 'changed_all_four_same_letter': 195}
+empty {'changed_any': 44, 'changed_all': 40, 'changed_all_same_letter': 39, 'three_agree': 763, 'four_agree': 760, 'changed_all_four_same_letter': 38}
+shared {'changed_any': 168, 'changed_all': 157, 'changed_all_same_letter': 157, 'three_agree': 757, 'four_agree': 752, 'changed_all_four_same_letter': 157}

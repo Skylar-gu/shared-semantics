@@ -1,0 +1,6168 @@
+{
+  "eval": {
+    "en": {
+      "clean_correct": 106,
+      "clean_pairs": 50,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.8214285714285714,
+                  0.9464285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8839285714285714,
+                "sum": 99,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9642857142857143,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 86,
+                "rate": 0.9883720930232558,
+                "sum": 85,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.010101010101010102,
+                  0.0851063829787234
+                ],
+                "clusters": 28,
+                "n": 95,
+                "rate": 0.042105263157894736,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9066666666666666,
+                  0.9887640449438202
+                ],
+                "clusters": 27,
+                "n": 85,
+                "rate": 0.9529411764705882,
+                "sum": 81,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 10,
+              "stability": {
+                "ci95": [
+                  0.8214285714285714,
+                  0.9553571428571429
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8928571428571429,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.21428571428571427,
+                  0.7692307692307693
+                ],
+                "clusters": 12,
+                "n": 17,
+                "rate": 0.47058823529411764,
+                "sum": 8,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.875,
+                0.9732142857142857
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9285714285714286,
+              "sum": 104,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.8765432098765432,
+                0.9807692307692307
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.9375,
+              "sum": 90,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.7727272727272727,
+                0.9615384615384616
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.88,
+              "sum": 44,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 1.0,
+              "sum": 46,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "mean": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.8125,
+                  0.9464285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8839285714285714,
+                "sum": 99,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 86,
+                "rate": 1.0,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.07142857142857142
+                ],
+                "clusters": 28,
+                "n": 95,
+                "rate": 0.031578947368421054,
+                "sum": 3,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.922077922077922,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 85,
+                "rate": 0.9647058823529412,
+                "sum": 82,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 10,
+              "stability": {
+                "ci95": [
+                  0.8482142857142857,
+                  0.9642857142857143
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9107142857142857,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.1875,
+                  0.7272727272727273
+                ],
+                "clusters": 12,
+                "n": 17,
+                "rate": 0.4117647058823529,
+                "sum": 7,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.875,
+                0.9732142857142857
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9285714285714286,
+              "sum": 104,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.8765432098765432,
+                0.9807692307692307
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.9375,
+              "sum": 90,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.7727272727272727,
+                0.9615384615384616
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.88,
+              "sum": 44,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 1.0,
+              "sum": 46,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7946428571428571,
+                  0.9285714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8660714285714286,
+                "sum": 97,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 86,
+                "rate": 1.0,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 95,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 85,
+                "rate": 1.0,
+                "sum": 85,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 2,
+              "stability": {
+                "ci95": [
+                  0.9553571428571429,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9821428571428571,
+                "sum": 110,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.2777777777777778
+                ],
+                "clusters": 12,
+                "n": 17,
+                "rate": 0.11764705882352941,
+                "sum": 2,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.026785714285714284
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.008928571428571428,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "reverse": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7678571428571429,
+                  0.9196428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8482142857142857,
+                "sum": 95,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 86,
+                "rate": 1.0,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.053763440860215055
+                ],
+                "clusters": 28,
+                "n": 95,
+                "rate": 0.021052631578947368,
+                "sum": 2,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9397590361445783,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 85,
+                "rate": 0.9764705882352941,
+                "sum": 83,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 4,
+              "stability": {
+                "ci95": [
+                  0.9285714285714286,
+                  0.9910714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9642857142857143,
+                "sum": 108,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.26666666666666666
+                ],
+                "clusters": 12,
+                "n": 17,
+                "rate": 0.11764705882352941,
+                "sum": 2,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.8214285714285714,
+                  0.9464285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8839285714285714,
+                "sum": 99,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 86,
+                "rate": 1.0,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.033707865168539325
+                ],
+                "clusters": 28,
+                "n": 95,
+                "rate": 0.010526315789473684,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9620253164556962,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 85,
+                "rate": 0.9882352941176471,
+                "sum": 84,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 5,
+              "stability": {
+                "ci95": [
+                  0.8928571428571429,
+                  0.9821428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9464285714285714,
+                "sum": 106,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.10526315789473684,
+                  0.5
+                ],
+                "clusters": 12,
+                "n": 17,
+                "rate": 0.29411764705882354,
+                "sum": 5,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9553571428571429,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9821428571428571,
+              "sum": 110,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.9473684210526315,
+                1.0
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.9791666666666666,
+              "sum": 94,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 1.0,
+              "sum": 50,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.8913043478260869,
+                1.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 0.9565217391304348,
+              "sum": 44,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    },
+    "fr": {
+      "clean_correct": 108,
+      "clean_pairs": 52,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.6964285714285714,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7857142857142857,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9605263157894737,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.9875,
+                "sum": 79,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.041666666666666664,
+                  0.15055326331582874
+                ],
+                "clusters": 28,
+                "n": 89,
+                "rate": 0.0898876404494382,
+                "sum": 8,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.8532962962962963,
+                  0.9666666666666667
+                ],
+                "clusters": 28,
+                "n": 84,
+                "rate": 0.9166666666666666,
+                "sum": 77,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 14,
+              "stability": {
+                "ci95": [
+                  0.7857142857142857,
+                  0.9375
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8660714285714286,
+                "sum": 97,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.12903225806451613,
+                  0.5333333333333333
+                ],
+                "clusters": 15,
+                "n": 23,
+                "rate": 0.30434782608695654,
+                "sum": 7,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9553571428571429,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9821428571428571,
+              "sum": 110,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.945054945054945,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.98,
+              "sum": 98,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8979591836734694,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.9615384615384616,
+              "sum": 50,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "mean": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.6964285714285714,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7857142857142857,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9605263157894737,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.9875,
+                "sum": 79,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.041666666666666664,
+                  0.15055326331582874
+                ],
+                "clusters": 28,
+                "n": 89,
+                "rate": 0.0898876404494382,
+                "sum": 8,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.8532962962962963,
+                  0.9666666666666667
+                ],
+                "clusters": 28,
+                "n": 84,
+                "rate": 0.9166666666666666,
+                "sum": 77,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 14,
+              "stability": {
+                "ci95": [
+                  0.7857142857142857,
+                  0.9375
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8660714285714286,
+                "sum": 97,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.12903225806451613,
+                  0.5333333333333333
+                ],
+                "clusters": 15,
+                "n": 23,
+                "rate": 0.30434782608695654,
+                "sum": 7,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9553571428571429,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9821428571428571,
+              "sum": 110,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.945054945054945,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.98,
+              "sum": 98,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8979591836734694,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.9615384615384616,
+              "sum": 50,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7053571428571429,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7946428571428571,
+                "sum": 89,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9583333333333334,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.9875,
+                "sum": 79,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.036585365853658534
+                ],
+                "clusters": 28,
+                "n": 89,
+                "rate": 0.011235955056179775,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9615259740259741,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 84,
+                "rate": 0.9880952380952381,
+                "sum": 83,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 1,
+              "stability": {
+                "ci95": [
+                  0.9553571428571429,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9821428571428571,
+                "sum": 110,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.15
+                ],
+                "clusters": 15,
+                "n": 23,
+                "rate": 0.043478260869565216,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.026785714285714284
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.008928571428571428,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "reverse": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.6785714285714286,
+                  0.8839285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7857142857142857,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9583333333333334,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.9875,
+                "sum": 79,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.011235955056179775,
+                  0.10975609756097561
+                ],
+                "clusters": 28,
+                "n": 89,
+                "rate": 0.056179775280898875,
+                "sum": 5,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9,
+                  0.989010989010989
+                ],
+                "clusters": 28,
+                "n": 84,
+                "rate": 0.9523809523809523,
+                "sum": 80,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 8,
+              "stability": {
+                "ci95": [
+                  0.8660714285714286,
+                  0.9642857142857143
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9196428571428571,
+                "sum": 103,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.038461538461538464,
+                  0.375
+                ],
+                "clusters": 15,
+                "n": 23,
+                "rate": 0.17391304347826086,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7053571428571429,
+                  0.9017857142857143
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8125,
+                "sum": 91,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9358974358974359,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.975,
+                "sum": 78,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.07794031810885717
+                ],
+                "clusters": 28,
+                "n": 89,
+                "rate": 0.033707865168539325,
+                "sum": 3,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9156626506024096,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 84,
+                "rate": 0.9642857142857143,
+                "sum": 81,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 6,
+              "stability": {
+                "ci95": [
+                  0.8839285714285714,
+                  0.9642857142857143
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9285714285714286,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.058823529411764705,
+                  0.4444444444444444
+                ],
+                "clusters": 15,
+                "n": 23,
+                "rate": 0.21739130434782608,
+                "sum": 5,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9732142857142857,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9910714285714286,
+              "sum": 111,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.9670048701298701,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.99,
+              "sum": 99,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.9387436224489797,
+                1.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.9807692307692307,
+              "sum": 51,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    },
+    "zh": {
+      "clean_correct": 107,
+      "clean_pairs": 51,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7232142857142857,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8035714285714286,
+                "sum": 90,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9375,
+                  1.0
+                ],
+                "clusters": 24,
+                "n": 78,
+                "rate": 0.9743589743589743,
+                "sum": 76,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.08163265306122448,
+                  0.24390243902439024
+                ],
+                "clusters": 28,
+                "n": 92,
+                "rate": 0.15217391304347827,
+                "sum": 14,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.7468354430379747,
+                  0.9186046511627907
+                ],
+                "clusters": 27,
+                "n": 83,
+                "rate": 0.8433734939759037,
+                "sum": 70,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 23,
+              "stability": {
+                "ci95": [
+                  0.6517857142857143,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7678571428571429,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.35294117647058826,
+                  0.8421052631578947
+                ],
+                "clusters": 13,
+                "n": 20,
+                "rate": 0.6,
+                "sum": 12,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9196428571428571,
+                0.9910714285714286
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9553571428571429,
+              "sum": 107,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.9113853727144866,
+                0.9908256880733946
+              ],
+              "clusters": 27,
+              "n": 99,
+              "rate": 0.9595959595959596,
+              "sum": 95,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8333333333333334,
+                0.9818181818181818
+              ],
+              "clusters": 27,
+              "n": 51,
+              "rate": 0.9215686274509803,
+              "sum": 47,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "mean": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7232142857142857,
+                  0.8660714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7946428571428571,
+                "sum": 89,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9166666666666666,
+                  1.0
+                ],
+                "clusters": 24,
+                "n": 78,
+                "rate": 0.9615384615384616,
+                "sum": 75,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.08602150537634409,
+                  0.23333333333333334
+                ],
+                "clusters": 28,
+                "n": 92,
+                "rate": 0.15217391304347827,
+                "sum": 14,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.7710843373493976,
+                  0.9240506329113924
+                ],
+                "clusters": 27,
+                "n": 83,
+                "rate": 0.8554216867469879,
+                "sum": 71,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 22,
+              "stability": {
+                "ci95": [
+                  0.6607142857142857,
+                  0.875
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7767857142857143,
+                "sum": 87,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.2777777777777778,
+                  0.8181818181818182
+                ],
+                "clusters": 13,
+                "n": 20,
+                "rate": 0.55,
+                "sum": 11,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9196428571428571,
+                0.9910714285714286
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9553571428571429,
+              "sum": 107,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.9113853727144866,
+                0.9908256880733946
+              ],
+              "clusters": 27,
+              "n": 99,
+              "rate": 0.9595959595959596,
+              "sum": 95,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8333333333333334,
+                0.9818181818181818
+              ],
+              "clusters": 27,
+              "n": 51,
+              "rate": 0.9215686274509803,
+              "sum": 47,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7232142857142857,
+                  0.8839285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8035714285714286,
+                "sum": 90,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9375,
+                  1.0
+                ],
+                "clusters": 24,
+                "n": 78,
+                "rate": 0.9743589743589743,
+                "sum": 76,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.07058823529411765
+                ],
+                "clusters": 28,
+                "n": 92,
+                "rate": 0.03260869565217391,
+                "sum": 3,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9397590361445783,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 83,
+                "rate": 0.9759036144578314,
+                "sum": 81,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 1,
+              "stability": {
+                "ci95": [
+                  0.9285714285714286,
+                  0.9910714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9642857142857143,
+                "sum": 108,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.15789473684210525
+                ],
+                "clusters": 13,
+                "n": 20,
+                "rate": 0.05,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.08035714285714286
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.03571428571428571,
+              "sum": 4,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 99,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 51,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "reverse": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.6785714285714286,
+                  0.8482142857142857
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7678571428571429,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.8837209302325582,
+                  0.9848484848484849
+                ],
+                "clusters": 24,
+                "n": 78,
+                "rate": 0.9358974358974359,
+                "sum": 73,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.05555555555555555,
+                  0.16853932584269662
+                ],
+                "clusters": 28,
+                "n": 92,
+                "rate": 0.10869565217391304,
+                "sum": 10,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.8433734939759037,
+                  0.956989247311828
+                ],
+                "clusters": 27,
+                "n": 83,
+                "rate": 0.9036144578313253,
+                "sum": 75,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 9,
+              "stability": {
+                "ci95": [
+                  0.8214285714285714,
+                  0.9285714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.875,
+                "sum": 98,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.05263157894736842,
+                  0.36363636363636365
+                ],
+                "clusters": 13,
+                "n": 20,
+                "rate": 0.2,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.008928571428571428,
+                0.07142857142857142
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.03571428571428571,
+              "sum": 4,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.03225806451612903
+              ],
+              "clusters": 27,
+              "n": 99,
+              "rate": 0.010101010101010102,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 51,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.06818181818181818
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.020833333333333332,
+              "sum": 1,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 102,
+                "rate": 1.0,
+                "sum": 102,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.5982142857142857,
+                  0.7946428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.6964285714285714,
+                "sum": 78,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.8181541019955655,
+                  0.9659090909090909
+                ],
+                "clusters": 24,
+                "n": 78,
+                "rate": 0.8974358974358975,
+                "sum": 70,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.08888888888888889,
+                  0.24719403165398085
+                ],
+                "clusters": 28,
+                "n": 92,
+                "rate": 0.16304347826086957,
+                "sum": 15,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.7564102564102564,
+                  0.9176470588235294
+                ],
+                "clusters": 27,
+                "n": 83,
+                "rate": 0.8433734939759037,
+                "sum": 70,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 8,
+              "stability": {
+                "ci95": [
+                  0.7857142857142857,
+                  0.9196428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8571428571428571,
+                "sum": 96,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.15789473684210525
+                ],
+                "clusters": 13,
+                "n": 20,
+                "rate": 0.05,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.8660714285714286,
+                0.9642857142857143
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9196428571428571,
+              "sum": 103,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.8762886597938144,
+                0.9722222222222222
+              ],
+              "clusters": 27,
+              "n": 99,
+              "rate": 0.9292929292929293,
+              "sum": 92,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.7647058823529411,
+                0.9444444444444444
+              ],
+              "clusters": 27,
+              "n": 51,
+              "rate": 0.8627450980392157,
+              "sum": 44,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    }
+  },
+  "paraphrase": {
+    "en": {
+      "clean_correct": 108,
+      "clean_pairs": 52,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.8392857142857143,
+                  0.9553571428571429
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9017857142857143,
+                "sum": 101,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 88,
+                "rate": 1.0,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.01,
+                  0.08421052631578947
+                ],
+                "clusters": 28,
+                "n": 96,
+                "rate": 0.041666666666666664,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9101123595505618,
+                  0.9893617021276596
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 0.9555555555555556,
+                "sum": 86,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 11,
+              "stability": {
+                "ci95": [
+                  0.8125,
+                  0.9464285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8839285714285714,
+                "sum": 99,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.3199545454545455,
+                  0.8461538461538461
+                ],
+                "clusters": 12,
+                "n": 16,
+                "rate": 0.5625,
+                "sum": 9,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.8928571428571429,
+                0.9821428571428571
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9464285714285714,
+              "sum": 106,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.8977272727272727,
+                0.9908256880733946
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.95,
+              "sum": 95,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8125,
+                0.9818181818181818
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.9038461538461539,
+              "sum": 47,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 1.0,
+              "sum": 48,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7946428571428571,
+                  0.9285714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8660714285714286,
+                "sum": 97,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 88,
+                "rate": 1.0,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 96,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 1.0,
+                "sum": 90,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 1,
+              "stability": {
+                "ci95": [
+                  0.9732142857142857,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9910714285714286,
+                "sum": 111,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.23076923076923078
+                ],
+                "clusters": 12,
+                "n": 16,
+                "rate": 0.0625,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.026785714285714284
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.008928571428571428,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.03296703296703297
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.01,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.07142857142857142
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.020833333333333332,
+              "sum": 1,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7767857142857143,
+                  0.9285714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8571428571428571,
+                "sum": 96,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 88,
+                "rate": 1.0,
+                "sum": 88,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.03333333333333333
+                ],
+                "clusters": 28,
+                "n": 96,
+                "rate": 0.010416666666666666,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9642857142857143,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 0.9888888888888889,
+                "sum": 89,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 2,
+              "stability": {
+                "ci95": [
+                  0.9553571428571429,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9821428571428571,
+                "sum": 110,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.2222222222222222
+                ],
+                "clusters": 12,
+                "n": 16,
+                "rate": 0.0625,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.125,
+                0.22321428571428573
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.17857142857142858,
+              "sum": 20,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.14,
+                0.23711340206185566
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.19,
+              "sum": 19,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.18867924528301888,
+                0.39622641509433965
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.28846153846153844,
+              "sum": 15,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.02,
+                0.16666666666666666
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.08333333333333333,
+              "sum": 4,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    },
+    "fr": {
+      "clean_correct": 108,
+      "clean_pairs": 52,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7232142857142857,
+                  0.9196428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8303571428571429,
+                "sum": 93,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 84,
+                "rate": 1.0,
+                "sum": 84,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.037037037037037035
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 0.011111111111111112,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9605263157894737,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 85,
+                "rate": 0.9882352941176471,
+                "sum": 84,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 5,
+              "stability": {
+                "ci95": [
+                  0.9196428571428571,
+                  0.9910714285714286
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9553571428571429,
+                "sum": 107,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.038461538461538464,
+                  0.4117647058823529
+                ],
+                "clusters": 13,
+                "n": 22,
+                "rate": 0.18181818181818182,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.8033482142857143,
+                0.9107142857142857
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.8571428571428571,
+              "sum": 96,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.7802197802197802,
+                0.91
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.85,
+              "sum": 85,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.7445823483057525,
+                0.9285714285714286
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.8461538461538461,
+              "sum": 44,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.74,
+                0.9565217391304348
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.8541666666666666,
+              "sum": 41,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7142857142857143,
+                  0.8839285714285714
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8035714285714286,
+                "sum": 90,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 84,
+                "rate": 1.0,
+                "sum": 84,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 85,
+                "rate": 1.0,
+                "sum": 85,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 13,
+                "n": 22,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.0,
+                0.026785714285714284
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.008928571428571428,
+              "sum": 1,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 104,
+                "rate": 1.0,
+                "sum": 104,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.6875,
+                  0.8928571428571429
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.7946428571428571,
+                "sum": 89,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9605263157894737,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 84,
+                "rate": 0.9880952380952381,
+                "sum": 83,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.060240963855421686
+                ],
+                "clusters": 28,
+                "n": 90,
+                "rate": 0.022222222222222223,
+                "sum": 2,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9367088607594937,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 85,
+                "rate": 0.9764705882352941,
+                "sum": 83,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 2,
+              "stability": {
+                "ci95": [
+                  0.9375,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9732142857142857,
+                "sum": 109,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.16666666666666666
+                ],
+                "clusters": 13,
+                "n": 22,
+                "rate": 0.045454545454545456,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.7142857142857143,
+                0.8482142857142857
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.7857142857142857,
+              "sum": 88,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.7127659574468085,
+                0.8584905660377359
+              ],
+              "clusters": 28,
+              "n": 100,
+              "rate": 0.79,
+              "sum": 79,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.5882033248081842,
+                0.8269230769230769
+              ],
+              "clusters": 28,
+              "n": 52,
+              "rate": 0.7115384615384616,
+              "sum": 37,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.7608695652173914,
+                0.9761904761904762
+              ],
+              "clusters": 24,
+              "n": 48,
+              "rate": 0.875,
+              "sum": 42,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    },
+    "zh": {
+      "clean_correct": 106,
+      "clean_pairs": 50,
+      "conditions": {
+        "full": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7589285714285714,
+                  0.9107142857142857
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8392857142857143,
+                "sum": 94,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9375,
+                  1.0
+                ],
+                "clusters": 25,
+                "n": 82,
+                "rate": 0.975609756097561,
+                "sum": 80,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.030303030303030304,
+                  0.17045454545454544
+                ],
+                "clusters": 28,
+                "n": 91,
+                "rate": 0.08791208791208792,
+                "sum": 8,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.8082191780821918,
+                  0.9662921348314607
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.9,
+                "sum": 72,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 14,
+              "stability": {
+                "ci95": [
+                  0.7232142857142857,
+                  0.9196428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8303571428571429,
+                "sum": 93,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.3125,
+                  0.75
+                ],
+                "clusters": 12,
+                "n": 21,
+                "rate": 0.5238095238095238,
+                "sum": 11,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.9107142857142857,
+                0.9821428571428571
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.9464285714285714,
+              "sum": 106,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.9080459770114943,
+                0.9905660377358491
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.9583333333333334,
+              "sum": 92,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.8297872340425532,
+                0.9814814814814815
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.92,
+              "sum": 46,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 1.0,
+              "sum": 46,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "random": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7321428571428571,
+                  0.9017857142857143
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8214285714285714,
+                "sum": 92,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 25,
+                "n": 82,
+                "rate": 1.0,
+                "sum": 82,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 91,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 1.0,
+                "sum": 80,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 1,
+              "stability": {
+                "ci95": [
+                  0.9732142857142857,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9910714285714286,
+                "sum": 111,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.0,
+                  0.17865259740259623
+                ],
+                "clusters": 12,
+                "n": 21,
+                "rate": 0.047619047619047616,
+                "sum": 1,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.008928571428571428,
+                0.08928571428571429
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.044642857142857144,
+              "sum": 5,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 0.0,
+              "sum": 0,
+              "valid_draws": 5000
+            }
+          }
+        },
+        "trained": {
+          "controls": {
+            "mover": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "physical": {
+              "accuracy": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.0,
+                "sum": 0,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 100,
+                "rate": 1.0,
+                "sum": 100,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 0,
+              "stability": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 1.0,
+                "sum": 112,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": null,
+                "clusters": 0,
+                "n": 0,
+                "rate": null,
+                "sum": 0,
+                "valid_draws": 0
+              },
+              "wrong_to_other_wrong": 0
+            },
+            "unrelated": {
+              "accuracy": {
+                "ci95": [
+                  0.7410714285714286,
+                  0.9107142857142857
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.8303571428571429,
+                "sum": 93,
+                "valid_draws": 5000
+              },
+              "both_correct_preserved": {
+                "ci95": [
+                  0.9393939393939394,
+                  1.0
+                ],
+                "clusters": 25,
+                "n": 82,
+                "rate": 0.975609756097561,
+                "sum": 80,
+                "valid_draws": 5000
+              },
+              "correct_to_wrong": {
+                "ci95": [
+                  0.0,
+                  0.05434782608695652
+                ],
+                "clusters": 28,
+                "n": 91,
+                "rate": 0.02197802197802198,
+                "sum": 2,
+                "valid_draws": 5000
+              },
+              "eligible_stability": {
+                "ci95": [
+                  0.9390243902439024,
+                  1.0
+                ],
+                "clusters": 27,
+                "n": 80,
+                "rate": 0.975,
+                "sum": 78,
+                "valid_draws": 5000
+              },
+              "natural_flip_matches": 3,
+              "stability": {
+                "ci95": [
+                  0.9017857142857143,
+                  0.9821428571428571
+                ],
+                "clusters": 28,
+                "n": 112,
+                "rate": 0.9464285714285714,
+                "sum": 106,
+                "valid_draws": 5000
+              },
+              "wrong_to_correct": {
+                "ci95": [
+                  0.041666666666666664,
+                  0.42105263157894735
+                ],
+                "clusters": 12,
+                "n": 21,
+                "rate": 0.19047619047619047,
+                "sum": 4,
+                "valid_draws": 5000
+              },
+              "wrong_to_other_wrong": 0
+            }
+          },
+          "donor_copies": 0,
+          "target": {
+            "all": {
+              "ci95": [
+                0.19642857142857142,
+                0.3482142857142857
+              ],
+              "clusters": 28,
+              "n": 112,
+              "rate": 0.2767857142857143,
+              "sum": 31,
+              "valid_draws": 5000
+            },
+            "eligible": {
+              "ci95": [
+                0.16129032258064516,
+                0.3163265306122449
+              ],
+              "clusters": 27,
+              "n": 96,
+              "rate": 0.23958333333333334,
+              "sum": 23,
+              "valid_draws": 5000
+            },
+            "seen_to_unseen": {
+              "ci95": [
+                0.04,
+                0.20833333333333334
+              ],
+              "clusters": 27,
+              "n": 50,
+              "rate": 0.12,
+              "sum": 6,
+              "valid_draws": 5000
+            },
+            "unseen_to_seen": {
+              "ci95": [
+                0.225,
+                0.5238095238095238
+              ],
+              "clusters": 23,
+              "n": 46,
+              "rate": 0.3695652173913043,
+              "sum": 17,
+              "valid_draws": 5000
+            }
+          }
+        }
+      },
+      "worlds": 56
+    }
+  }
+}

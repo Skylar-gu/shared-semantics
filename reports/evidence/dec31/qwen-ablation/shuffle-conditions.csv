@@ -1,0 +1,7 @@
+language,condition,n,eligible,lost,correct
+en,different,56,56,52,4
+en,same,56,55,0,55
+fr,different,56,56,34,22
+fr,same,56,54,0,54
+zh,different,56,55,44,11
+zh,same,56,54,0,54

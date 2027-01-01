@@ -1,0 +1,11 @@
+split,source,target,criterion,value,required,threshold,shortfall
+qualification,en,en,unrelated_stable,81,>=,87,6
+validation,en,en,unrelated_stable,82,>=,87,5
+qualification,fr,fr,unrelated_stable,76,>=,87,11
+validation,fr,fr,unrelated_stable,81,>=,87,6
+qualification,zh,zh,wins,46,>=,53,7
+validation,zh,zh,wins,44,>=,56,12
+validation,en,fr,unrelated_stable,81,>=,87,6
+validation,fr,en,unrelated_stable,82,>=,87,5
+validation,zh,en,unrelated_stable,82,>=,87,5
+validation,zh,fr,unrelated_stable,81,>=,87,6

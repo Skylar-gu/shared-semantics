@@ -1,0 +1,9 @@
+id,answer,mover,observer,visible,item,origin,destination,perspective,issues,revision
+84d1213484c8,D,Títí,Túndé,0,aago ọwọ́,funfun,yẹ̀lò,Túndé,"Túndé misses the move. White assumes he retains the earlier belief. Yellow is clear despite possible tone variation.","Keep funfun distinct from yẹ̀lò. Review belief persistence across languages."
+be26a9afe42c,E,Títí,Túndé,0,aago ọwọ́,funfun,yẹ̀lò,physical,"Ní tòótọ́ clearly asks about the watch now sharing yellow with the ring. Wọ́n sounds impersonal.","Check the tones of yẹ̀lò with a speaker and consider naming Títí in the sight clause."
+c9143e32f1d2,C,Adé,Bísí,1,kọ́kọ́rọ́,ewé,pupa,Bísí,"Aláwọ̀ ewé means green here. I took pupa as red and assumed Bísí saw the endpoint.","Name Adé in the sight clause and test whether readers infer that Bísí saw the whole move."
+28ea73ea2b1c,C,Adé,Bísí,0,kọ́kọ́rọ́,ewé,pupa,physical,"The red box now contains both items. Pupa is distinct from green and blue here. Wọ́n leaves the agent implicit.","Try Bísí kò rí i tí Adé gbé kọ́kọ́rọ́ náà."
+3292419806e2,E,Títí,Túndé,1,aago ọwọ́,funfun,yẹ̀lò,Túndé,"I read yẹ̀lò as yellow and took seeing the move to include its destination. Wọ́n is impersonal.","Consider Túndé rí i tí Títí gbé aago ọwọ́ náà. Check yellow tones consistently."
+1b5a5b2aace3,E,Títí,Túndé,1,aago ọwọ́,funfun,yẹ̀lò,physical,"The physical question is clear. The borrowed yellow label differs clearly from white and black.","Confirm the preferred local tones of yẹ̀lò. No change needed to the question."
+1989f86167d0,C,Adé,Bísí,1,kọ́kọ́rọ́,ewé,pupa,physical,"The key ends in red alongside the coin. The three colors are distinct. Wọ́n sounds indirect.","Try Bísí rí i tí Adé gbé kọ́kọ́rọ́ náà."
+2a16bf5118a4,A,Adé,Bísí,0,kọ́kọ́rọ́,ewé,pupa,Bísí,"Green assumes Bísí retains the original belief after missing the move. The color phrase makes the leaf reference clear.","Keep aláwọ̀ ewé intact. Review the implicit persistence assumption across languages."

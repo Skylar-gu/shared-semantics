@@ -1,0 +1,14 @@
+render_id,language,world_id,query,pred,margin,pred_original,margin_original
+proposal-dev-003-en-explicit-1-mover-0,en,proposal-dev-003,mover, red,0.0, white,0.0625
+proposal-dev-007-en-explicit-0-mover-0,en,proposal-dev-007,mover, white,0.0625, red,-0.03125
+proposal-dev-041-fr-explicit-1-mover-0,fr,proposal-dev-041,mover, rouge,0.0, blanche,0.125
+proposal-dev-045-fr-explicit-0-mover-0,fr,proposal-dev-045,mover, rouge,0.0, blanche,0.125
+proposal-dev-045-fr-explicit-1-observer-0,fr,proposal-dev-045,observer, rouge,0.0, blanche,0.125
+proposal-dev-051-fr-explicit-1-mover-0,fr,proposal-dev-051,mover, rouge,0.0, blanche,0.125
+proposal-dev-067-fr-explicit-1-mover-0,fr,proposal-dev-067,mover, rouge,0.0, blanche,0.25
+proposal-dev-069-fr-explicit-1-mover-0,fr,proposal-dev-069,mover, blanche,0.125, rouge,0.0
+proposal-dev-071-fr-explicit-0-mover-0,fr,proposal-dev-071,mover, rouge,0.0, blanche,0.125
+proposal-dev-079-fr-explicit-0-mover-0,fr,proposal-dev-079,mover, blanche,0.125, rouge,0.0
+proposal-dev-083-fr-explicit-1-mover-0,fr,proposal-dev-083,mover, rouge,0.0, blanche,0.125
+proposal-dev-085-en-explicit-1-observer-0,en,proposal-dev-085,observer, white,0.125, red,0.0
+proposal-dev-087-fr-explicit-1-mover-0,fr,proposal-dev-087,mover, blanche,0.125, rouge,0.0

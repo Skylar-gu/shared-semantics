@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+results/*
+!/results/.gitkeep
+*.safetensors
+*.pt
+runs/
+data/

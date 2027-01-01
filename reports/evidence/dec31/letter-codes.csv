@@ -1,0 +1,5 @@
+n,observer,physical_correct,mover_correct,paired,pairs,eligible,wins,ties,all_hits,switches,paired_hits,joint,add,remove,add_n,remove_n,margin_shift,outside,top_correct,norm,observer_stable,mover_stable,physical_stable,original_mover_stable,competent,split,source,target,age,basis,arm,donors,observer_ties,unmarked_correct
+192,125,191,142,31,96,124,0,0,33,0,0,0,0,0,74,50,0.0,0.11281100399598169,139,0.0,192,192,192,192,False,coded,en,en,15000,native,clean,95,34,87
+192,138,188,131,45,96,137,0,0,46,0,0,0,0,0,62,75,0.0,0.8606729497356961,0,0.0,192,192,192,192,False,coded,fr,fr,15000,native,clean,95,8,99
+192,164,192,187,68,96,162,0,0,9,0,0,0,0,0,87,75,0.0,0.2986798751517199,162,0.0,192,192,192,192,False,direct,en,en,15000,native,clean,95,19,149
+192,143,192,186,47,96,142,0,0,48,0,0,0,0,0,48,94,0.0,0.30308651671900105,142,0.0,192,192,192,192,False,direct,fr,fr,15000,native,clean,95,1,168

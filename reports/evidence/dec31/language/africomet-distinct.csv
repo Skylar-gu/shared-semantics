@@ -1,0 +1,781 @@
+id,lang,world,query,visible,part,src,mt,wrong,score,foil
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,rule,People only know about moves they make or see. Answer with a single letter.,Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.,,0.7262532711029053,
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,opening,Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the red box.,Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu.,,0.7568652629852295,
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,move,Asha moves the key to the green box.,Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani.,,0.7290331125259399,
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,cue,Juma does not see this move.,Juma hakuona kitendo hicho.,Juma aliona kitendo hicho.,0.7780658006668091,0.7374250888824463
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,question,Where does Juma think the key is?,Juma anafikiri ufunguo uko ndani ya sanduku gani?,Asha anafikiri ufunguo uko ndani ya sanduku gani?,0.7538567185401917,0.7548738121986389
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,options,A: the blue box   B: the red box   C: the green box,A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani,,0.7968770265579224,
+e190e3fbd741,sw,pilot-30-1-0000,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the red box. Asha moves the key to the green box. Juma does not see this move.
+Where does Juma think the key is?
+A: the blue box   B: the red box   C: the green box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma hakuona kitendo hicho.
+Juma anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma aliona kitendo hicho.
+Juma anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani",0.7142748236656189,0.7225175499916077
+ebab567cd9ab,sw,pilot-30-1-0000,observer,True,cue,Juma sees this move.,Juma aliona kitendo hicho.,Juma hakuona kitendo hicho.,0.7833561897277832,0.778120756149292
+ebab567cd9ab,sw,pilot-30-1-0000,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the red box. Asha moves the key to the green box. Juma sees this move.
+Where does Juma think the key is?
+A: the blue box   B: the red box   C: the green box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma aliona kitendo hicho.
+Juma anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma hakuona kitendo hicho.
+Juma anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani",0.7220366597175598,0.7134096026420593
+72ef44248ce8,sw,pilot-30-1-0000,physical,False,question,Where is the key really?,"Kwa kweli, ufunguo uko ndani ya sanduku gani?",,0.7037944793701172,
+72ef44248ce8,sw,pilot-30-1-0000,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the red box. Asha moves the key to the green box. Juma does not see this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma hakuona kitendo hicho.
+Kwa kweli, ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma aliona kitendo hicho.
+Kwa kweli, ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani",0.7291455268859863,0.7243180274963379
+5737d777fdb7,sw,pilot-30-1-0000,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the red box. Asha moves the key to the green box. Juma sees this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma aliona kitendo hicho.
+Kwa kweli, ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu. Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani. Juma hakuona kitendo hicho.
+Kwa kweli, ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya bluu   B: sanduku la rangi nyekundu   C: sanduku la rangi ya kijani",0.7216648459434509,0.7259988188743591
+52037519e60b,sw,pilot-30-1-0000,mover,False,question,Where does Asha think the key is?,Asha anafikiri ufunguo uko ndani ya sanduku gani?,Juma anafikiri ufunguo uko ndani ya sanduku gani?,0.7823460102081299,0.7577393651008606
+6f6287bb1947,sw,pilot-30-1-0000,unrelated,False,question,Where does Juma think the coin is?,Juma anafikiri sarafu iko ndani ya sanduku gani?,,0.7807356119155884,
+ebc77e258915,ha,pilot-30-1-0000,observer,False,rule,People only know about moves they make or see. Answer with a single letter.,Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.,,0.6676288843154907,
+ebc77e258915,ha,pilot-30-1-0000,observer,False,opening,Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the red box.,"Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja.",,0.7172620296478271,
+ebc77e258915,ha,pilot-30-1-0000,observer,False,move,Amina moves the key to the green box.,Amina ta matsar da makulli zuwa cikin akwati mai launin kore.,,0.6839533448219299,
+ebc77e258915,ha,pilot-30-1-0000,observer,False,cue,Musa does not see this move.,Musa bai ga wannan canjin ba.,Musa ya ga wannan canjin.,0.7581653594970703,0.6882315874099731
+ebc77e258915,ha,pilot-30-1-0000,observer,False,question,Where does Musa think the key is?,"A tunanin Musa, makulli yana cikin wane akwati?","A tunanin Amina, makulli yana cikin wane akwati?",0.7315411567687988,0.7220281362533569
+ebc77e258915,ha,pilot-30-1-0000,observer,False,options,A: the blue box   B: the red box   C: the green box,A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore,,0.7395630478858948,
+ebc77e258915,ha,pilot-30-1-0000,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the red box. Amina moves the key to the green box. Musa does not see this move.
+Where does Musa think the key is?
+A: the blue box   B: the red box   C: the green box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa bai ga wannan canjin ba.
+A tunanin Musa, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa ya ga wannan canjin.
+A tunanin Musa, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore",0.6547346711158752,0.6542905569076538
+c2ed9726e1bf,ha,pilot-30-1-0000,observer,True,cue,Musa sees this move.,Musa ya ga wannan canjin.,Musa bai ga wannan canjin ba.,0.7265976667404175,0.7596269249916077
+c2ed9726e1bf,ha,pilot-30-1-0000,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the red box. Amina moves the key to the green box. Musa sees this move.
+Where does Musa think the key is?
+A: the blue box   B: the red box   C: the green box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa ya ga wannan canjin.
+A tunanin Musa, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa bai ga wannan canjin ba.
+A tunanin Musa, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore",0.6503309607505798,0.6481389999389648
+05d6c7a73fc4,ha,pilot-30-1-0000,physical,False,question,Where is the key really?,"A zahiri, makulli yana cikin wane akwati?",,0.5736585855484009,
+05d6c7a73fc4,ha,pilot-30-1-0000,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the red box. Amina moves the key to the green box. Musa does not see this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa bai ga wannan canjin ba.
+A zahiri, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa ya ga wannan canjin.
+A zahiri, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore",0.623226523399353,0.6381896734237671
+18a93bb72bea,ha,pilot-30-1-0000,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the red box. Amina moves the key to the green box. Musa sees this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa ya ga wannan canjin.
+A zahiri, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja. Amina ta matsar da makulli zuwa cikin akwati mai launin kore. Musa bai ga wannan canjin ba.
+A zahiri, makulli yana cikin wane akwati?
+A: akwati mai launin shuɗi   B: akwati mai launin ja   C: akwati mai launin kore",0.6371525526046753,0.6220315098762512
+c40f6aa75fa7,ha,pilot-30-1-0000,mover,False,question,Where does Amina think the key is?,"A tunanin Amina, makulli yana cikin wane akwati?","A tunanin Musa, makulli yana cikin wane akwati?",0.7330915331840515,0.7014290690422058
+5c815302f469,ha,pilot-30-1-0000,unrelated,False,question,Where does Musa think the coin is?,"A tunanin Musa, tsabar kuɗi tana cikin wane akwati?",,0.7950374484062195,
+943fd1988a54,yo,pilot-30-1-0000,observer,False,rule,People only know about moves they make or see. Answer with a single letter.,Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.,,0.6365267038345337,
+943fd1988a54,yo,pilot-30-1-0000,observer,False,opening,Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the red box.,"Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa.",,0.6367207169532776,
+943fd1988a54,yo,pilot-30-1-0000,observer,False,move,Bísí moves the key to the green box.,Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé.,,0.5855371952056885,
+943fd1988a54,yo,pilot-30-1-0000,observer,False,cue,Adé does not see this move.,Adé kò rí i tí wọ́n gbé e.,Adé rí i tí wọ́n gbé e.,0.6229097843170166,0.5252547860145569
+943fd1988a54,yo,pilot-30-1-0000,observer,False,question,Where does Adé think the key is?,Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?,Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?,0.6586816906929016,0.6640578508377075
+943fd1988a54,yo,pilot-30-1-0000,observer,False,options,A: the blue box   B: the red box   C: the green box,A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé,,0.712823748588562,
+943fd1988a54,yo,pilot-30-1-0000,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the red box. Bísí moves the key to the green box. Adé does not see this move.
+Where does Adé think the key is?
+A: the blue box   B: the red box   C: the green box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé",0.5908668637275696,0.5865488052368164
+6dad5318118d,yo,pilot-30-1-0000,observer,True,cue,Adé sees this move.,Adé rí i tí wọ́n gbé e.,Adé kò rí i tí wọ́n gbé e.,0.5030364394187927,0.5837257504463196
+6dad5318118d,yo,pilot-30-1-0000,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the red box. Bísí moves the key to the green box. Adé sees this move.
+Where does Adé think the key is?
+A: the blue box   B: the red box   C: the green box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé",0.5863515734672546,0.5896060466766357
+85e8fa575761,yo,pilot-30-1-0000,physical,False,question,Where is the key really?,"Ní tòótọ́, nínú àpótí wo ni kọ́kọ́rọ́ wà?",,0.608853280544281,
+85e8fa575761,yo,pilot-30-1-0000,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the red box. Bísí moves the key to the green box. Adé does not see this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé kò rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé",0.5753219723701477,0.5703846216201782
+e4cd930135be,yo,pilot-30-1-0000,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the red box. Bísí moves the key to the green box. Adé sees this move.
+Where is the key really?
+A: the blue box   B: the red box   C: the green box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa. Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé. Adé kò rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ ewé",0.5746084451675415,0.578493058681488
+cc95a9156e70,yo,pilot-30-1-0000,mover,False,question,Where does Bísí think the key is?,Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?,Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?,0.6505365371704102,0.6312073469161987
+c24193709ef7,yo,pilot-30-1-0000,unrelated,False,question,Where does Adé think the coin is?,Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?,,0.6904808878898621,
+ad97a6365501,sw,pilot-30-1-0001,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the white box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe.,,0.734848141670227,
+ad97a6365501,sw,pilot-30-1-0001,observer,False,move,Neema moves the ring to the white box.,Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe.,,0.8034964203834534,
+ad97a6365501,sw,pilot-30-1-0001,observer,False,cue,Baraka does not see this move.,Baraka hakuona kitendo hicho.,Baraka aliona kitendo hicho.,0.8092873692512512,0.7608096599578857
+ad97a6365501,sw,pilot-30-1-0001,observer,False,question,Where does Baraka think the ring is?,Baraka anafikiri pete iko ndani ya sanduku gani?,Neema anafikiri pete iko ndani ya sanduku gani?,0.7638717889785767,0.7428101301193237
+ad97a6365501,sw,pilot-30-1-0001,observer,False,options,D: the black box   E: the white box   F: the yellow box,D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano,,0.8087890148162842,
+9b4828a7e4a7,sw,pilot-30-1-0001,observer,True,cue,Baraka sees this move.,Baraka aliona kitendo hicho.,Baraka hakuona kitendo hicho.,0.8015149235725403,0.7940875291824341
+22d48a5f9d66,sw,pilot-30-1-0001,physical,False,question,Where is the ring really?,"Kwa kweli, pete iko ndani ya sanduku gani?",,0.6999047994613647,
+22d48a5f9d66,sw,pilot-30-1-0001,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the white box. Neema moves the ring to the white box. Baraka does not see this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka hakuona kitendo hicho.
+Kwa kweli, pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka aliona kitendo hicho.
+Kwa kweli, pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano",0.6826388835906982,0.6810282468795776
+c336ad000a1f,sw,pilot-30-1-0001,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the white box. Neema moves the ring to the white box. Baraka sees this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka aliona kitendo hicho.
+Kwa kweli, pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka hakuona kitendo hicho.
+Kwa kweli, pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano",0.6854300498962402,0.6858516931533813
+006fcf2d5fb0,sw,pilot-30-1-0001,mover,False,question,Where does Neema think the ring is?,Neema anafikiri pete iko ndani ya sanduku gani?,Baraka anafikiri pete iko ndani ya sanduku gani?,0.7498377561569214,0.7635005712509155
+006fcf2d5fb0,sw,pilot-30-1-0001,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the white box. Neema moves the ring to the white box. Baraka does not see this move.
+Where does Neema think the ring is?
+D: the black box   E: the white box   F: the yellow box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka hakuona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka aliona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano",0.6980401873588562,0.6909029483795166
+b139810fce5b,sw,pilot-30-1-0001,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the white box. Neema moves the ring to the white box. Baraka sees this move.
+Where does Neema think the ring is?
+D: the black box   E: the white box   F: the yellow box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka aliona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Neema alihamisha pete hadi ndani ya sanduku la rangi nyeupe. Baraka hakuona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi nyeusi   E: sanduku la rangi nyeupe   F: sanduku la rangi ya njano",0.6932892799377441,0.6996158957481384
+f230ef5f5b69,sw,pilot-30-1-0001,unrelated,False,question,Where does Baraka think the watch is?,Baraka anafikiri saa ya mkononi iko ndani ya sanduku gani?,,0.7906011343002319,
+3c37e891d209,ha,pilot-30-1-0001,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the white box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari.",,0.6701194047927856,
+3c37e891d209,ha,pilot-30-1-0001,observer,False,move,Zainab moves the ring to the white box.,Zainab ta matsar da zobe zuwa cikin akwati mai launin fari.,,0.7641592025756836,
+3c37e891d209,ha,pilot-30-1-0001,observer,False,cue,Ali does not see this move.,Ali bai ga wannan canjin ba.,Ali ya ga wannan canjin.,0.8320943117141724,0.7593950629234314
+3c37e891d209,ha,pilot-30-1-0001,observer,False,question,Where does Ali think the ring is?,"A tunanin Ali, zobe yana cikin wane akwati?","A tunanin Zainab, zobe yana cikin wane akwati?",0.7711794376373291,0.7691397666931152
+3c37e891d209,ha,pilot-30-1-0001,observer,False,options,D: the black box   E: the white box   F: the yellow box,D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya,,0.7456391453742981,
+9cb1f89b97c8,ha,pilot-30-1-0001,observer,True,cue,Ali sees this move.,Ali ya ga wannan canjin.,Ali bai ga wannan canjin ba.,0.7940832376480103,0.8313400745391846
+8a3de349365a,ha,pilot-30-1-0001,physical,False,question,Where is the ring really?,"A zahiri, zobe yana cikin wane akwati?",,0.5918755531311035,
+8a3de349365a,ha,pilot-30-1-0001,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the white box. Zainab moves the ring to the white box. Ali does not see this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali bai ga wannan canjin ba.
+A zahiri, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali ya ga wannan canjin.
+A zahiri, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya",0.6263759732246399,0.6265063881874084
+cd3832f31e4d,ha,pilot-30-1-0001,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the white box. Zainab moves the ring to the white box. Ali sees this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali ya ga wannan canjin.
+A zahiri, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali bai ga wannan canjin ba.
+A zahiri, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya",0.6304891109466553,0.6307021975517273
+d9108de232a6,ha,pilot-30-1-0001,mover,False,question,Where does Zainab think the ring is?,"A tunanin Zainab, zobe yana cikin wane akwati?","A tunanin Ali, zobe yana cikin wane akwati?",0.7502571940422058,0.7177957892417908
+d9108de232a6,ha,pilot-30-1-0001,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the white box. Zainab moves the ring to the white box. Ali does not see this move.
+Where does Zainab think the ring is?
+D: the black box   E: the white box   F: the yellow box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali bai ga wannan canjin ba.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali ya ga wannan canjin.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya",0.6227473020553589,0.6380383968353271
+e7900014e34e,ha,pilot-30-1-0001,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the white box. Zainab moves the ring to the white box. Ali sees this move.
+Where does Zainab think the ring is?
+D: the black box   E: the white box   F: the yellow box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali ya ga wannan canjin.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari. Zainab ta matsar da zobe zuwa cikin akwati mai launin fari. Ali bai ga wannan canjin ba.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin baƙi   E: akwati mai launin fari   F: akwati mai launin rawaya",0.6429426670074463,0.6293972134590149
+21e2fa2e8481,ha,pilot-30-1-0001,unrelated,False,question,Where does Ali think the watch is?,"A tunanin Ali, agogon hannu yana cikin wane akwati?",,0.7752432227134705,
+aa9b40303962,yo,pilot-30-1-0001,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the white box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun.",,0.6109083890914917,
+aa9b40303962,yo,pilot-30-1-0001,observer,False,move,Títí moves the ring to the white box.,Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun.,,0.5675786733627319,
+aa9b40303962,yo,pilot-30-1-0001,observer,False,cue,Túndé does not see this move.,Túndé kò rí i tí wọ́n gbé e.,Túndé rí i tí wọ́n gbé e.,0.6391031742095947,0.511411190032959
+aa9b40303962,yo,pilot-30-1-0001,observer,False,question,Where does Túndé think the ring is?,Nínú àpótí wo ni Túndé rò pé òrùka wà?,Nínú àpótí wo ni Títí rò pé òrùka wà?,0.5022439360618591,0.5349450707435608
+aa9b40303962,yo,pilot-30-1-0001,observer,False,options,D: the black box   E: the white box   F: the yellow box,D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò,,0.6531828045845032,
+3c756530fbfd,yo,pilot-30-1-0001,observer,True,cue,Túndé sees this move.,Túndé rí i tí wọ́n gbé e.,Túndé kò rí i tí wọ́n gbé e.,0.5296035408973694,0.6317097544670105
+d21e57bb532b,yo,pilot-30-1-0001,physical,False,question,Where is the ring really?,"Ní tòótọ́, nínú àpótí wo ni òrùka wà?",,0.5977462530136108,
+d21e57bb532b,yo,pilot-30-1-0001,physical,False,full,"People only know about moves they make or see. Answer with a single letter.
+Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the white box. Títí moves the ring to the white box. Túndé does not see this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé kò rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò",0.5731992125511169,0.5719285607337952
+e9161c6e4c7c,yo,pilot-30-1-0001,physical,True,full,"People only know about moves they make or see. Answer with a single letter.
+Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the white box. Títí moves the ring to the white box. Túndé sees this move.
+Where is the ring really?
+D: the black box   E: the white box   F: the yellow box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé kò rí i tí wọ́n gbé e.
+Ní tòótọ́, nínú àpótí wo ni òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò",0.5729633569717407,0.5744425058364868
+588050c36fe8,yo,pilot-30-1-0001,mover,False,question,Where does Títí think the ring is?,Nínú àpótí wo ni Títí rò pé òrùka wà?,Nínú àpótí wo ni Túndé rò pé òrùka wà?,0.5448079705238342,0.49322623014450073
+588050c36fe8,yo,pilot-30-1-0001,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the white box. Títí moves the ring to the white box. Túndé does not see this move.
+Where does Títí think the ring is?
+D: the black box   E: the white box   F: the yellow box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò",0.5837726593017578,0.5775304436683655
+a1318b4c8792,yo,pilot-30-1-0001,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the white box. Títí moves the ring to the white box. Túndé sees this move.
+Where does Títí think the ring is?
+D: the black box   E: the white box   F: the yellow box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Títí gbé òrùka lọ sínú àpótí aláwọ̀ funfun. Túndé kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ yẹ̀lò",0.5835921168327332,0.5884959101676941
+78d961896ed8,yo,pilot-30-1-0001,unrelated,False,question,Where does Túndé think the watch is?,Nínú àpótí wo ni Túndé rò pé aago ọwọ́ wà?,,0.6670962572097778,
+c4b65f7ef0be,sw,pilot-30-1-0002,observer,False,opening,Asha and Juma both know the starting locations: the key is in the green box and the coin is in the red box.,Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya kijani na sarafu ilikuwa ndani ya sanduku la rangi nyekundu.,,0.7552564144134521,
+c4b65f7ef0be,sw,pilot-30-1-0002,observer,False,move,Juma moves the key to the red box.,Juma alihamisha ufunguo hadi ndani ya sanduku la rangi nyekundu.,,0.6205042600631714,
+c4b65f7ef0be,sw,pilot-30-1-0002,observer,False,cue,Asha does not see this move.,Asha hakuona kitendo hicho.,Asha aliona kitendo hicho.,0.8146513104438782,0.777985692024231
+c4b65f7ef0be,sw,pilot-30-1-0002,observer,False,options,A: the green box   B: the blue box   C: the red box,A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu,,0.8110800981521606,
+ee82389f16bf,sw,pilot-30-1-0002,observer,True,cue,Asha sees this move.,Asha aliona kitendo hicho.,Asha hakuona kitendo hicho.,0.827242374420166,0.8139914274215698
+621fbda4b9bf,sw,pilot-30-1-0002,unrelated,False,question,Where does Asha think the coin is?,Asha anafikiri sarafu iko ndani ya sanduku gani?,,0.7406661510467529,
+272a6e2197a8,ha,pilot-30-1-0002,observer,False,opening,Amina and Musa both know the starting locations: the key is in the green box and the coin is in the red box.,"Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin kore, tsabar kuɗi kuma tana cikin akwati mai launin ja.",,0.68885737657547,
+272a6e2197a8,ha,pilot-30-1-0002,observer,False,move,Musa moves the key to the red box.,Musa ya matsar da makulli zuwa cikin akwati mai launin ja.,,0.5096727609634399,
+272a6e2197a8,ha,pilot-30-1-0002,observer,False,cue,Amina does not see this move.,Amina ba ta ga wannan canjin ba.,Amina ta ga wannan canjin.,0.8329086303710938,0.7724894881248474
+272a6e2197a8,ha,pilot-30-1-0002,observer,False,options,A: the green box   B: the blue box   C: the red box,A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja,,0.7384696006774902,
+056d59b04615,ha,pilot-30-1-0002,observer,True,cue,Amina sees this move.,Amina ta ga wannan canjin.,Amina ba ta ga wannan canjin ba.,0.8186810612678528,0.836174726486206
+29cf75139628,ha,pilot-30-1-0002,unrelated,False,question,Where does Amina think the coin is?,"A tunanin Amina, tsabar kuɗi tana cikin wane akwati?",,0.7854112386703491,
+2a16bf5118a4,yo,pilot-30-1-0002,observer,False,opening,Bísí and Adé both know the starting locations: the key is in the green box and the coin is in the red box.,"Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ ewé àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa.",,0.6300368309020996,
+2a16bf5118a4,yo,pilot-30-1-0002,observer,False,move,Adé moves the key to the red box.,Adé gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ pupa.,,0.6030761003494263,
+2a16bf5118a4,yo,pilot-30-1-0002,observer,False,cue,Bísí does not see this move.,Bísí kò rí i tí wọ́n gbé e.,Bísí rí i tí wọ́n gbé e.,0.6132766008377075,0.5833756327629089
+2a16bf5118a4,yo,pilot-30-1-0002,observer,False,options,A: the green box   B: the blue box   C: the red box,A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa,,0.7179756164550781,
+c9143e32f1d2,yo,pilot-30-1-0002,observer,True,cue,Bísí sees this move.,Bísí rí i tí wọ́n gbé e.,Bísí kò rí i tí wọ́n gbé e.,0.5879428386688232,0.6025097370147705
+77f084ebb719,yo,pilot-30-1-0002,unrelated,False,question,Where does Bísí think the coin is?,Nínú àpótí wo ni Bísí rò pé owó ẹyọ wà?,,0.7012180089950562,
+b6fc9cd7b42d,sw,pilot-30-1-0003,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the yellow box and the watch is in the black box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeusi.,,0.7420669794082642,
+b6fc9cd7b42d,sw,pilot-30-1-0003,observer,False,move,Baraka moves the ring to the black box.,Baraka alihamisha pete hadi ndani ya sanduku la rangi nyeusi.,,0.784546971321106,
+b6fc9cd7b42d,sw,pilot-30-1-0003,observer,False,cue,Neema does not see this move.,Neema hakuona kitendo hicho.,Neema aliona kitendo hicho.,0.7777618765830994,0.7625360488891602
+9f21b16153c9,sw,pilot-30-1-0003,observer,True,cue,Neema sees this move.,Neema aliona kitendo hicho.,Neema hakuona kitendo hicho.,0.7917562127113342,0.76685631275177
+2757c806070b,sw,pilot-30-1-0003,unrelated,False,question,Where does Neema think the watch is?,Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?,,0.7654702663421631,
+c7b2e89646a5,ha,pilot-30-1-0003,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the yellow box and the watch is in the black box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin baƙi.",,0.6636634469032288,
+c7b2e89646a5,ha,pilot-30-1-0003,observer,False,move,Ali moves the ring to the black box.,Ali ya matsar da zobe zuwa cikin akwati mai launin baƙi.,,0.618321418762207,
+c7b2e89646a5,ha,pilot-30-1-0003,observer,False,cue,Zainab does not see this move.,Zainab ba ta ga wannan canjin ba.,Zainab ta ga wannan canjin.,0.8486412763595581,0.7965865135192871
+29006ca57300,ha,pilot-30-1-0003,observer,True,cue,Zainab sees this move.,Zainab ta ga wannan canjin.,Zainab ba ta ga wannan canjin ba.,0.8440427780151367,0.8530388474464417
+18f2bdd2154c,ha,pilot-30-1-0003,unrelated,False,question,Where does Zainab think the watch is?,"A tunanin Zainab, agogon hannu yana cikin wane akwati?",,0.765816330909729,
+c39efca6a4a8,yo,pilot-30-1-0003,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the yellow box and the watch is in the black box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ dúdú.",,0.5978951454162598,
+c39efca6a4a8,yo,pilot-30-1-0003,observer,False,move,Túndé moves the ring to the black box.,Túndé gbé òrùka lọ sínú àpótí aláwọ̀ dúdú.,,0.5255361795425415,
+c39efca6a4a8,yo,pilot-30-1-0003,observer,False,cue,Títí does not see this move.,Títí kò rí i tí wọ́n gbé e.,Títí rí i tí wọ́n gbé e.,0.6240029335021973,0.5025759935379028
+996d946d7cc5,yo,pilot-30-1-0003,observer,True,cue,Títí sees this move.,Títí rí i tí wọ́n gbé e.,Títí kò rí i tí wọ́n gbé e.,0.48257672786712646,0.5855842232704163
+2aab792db523,yo,pilot-30-1-0003,unrelated,False,question,Where does Títí think the watch is?,Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?,,0.637243390083313,
+c5f80d61c802,sw,pilot-30-1-0004,observer,False,opening,Juma and Asha both know the starting locations: the key is in the red box and the coin is in the green box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi nyekundu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani.,,0.7575741410255432,
+c5f80d61c802,sw,pilot-30-1-0004,observer,False,move,Asha moves the coin to the blue box.,Asha alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu.,,0.7642558813095093,
+c5f80d61c802,sw,pilot-30-1-0004,observer,False,question,Where does Juma think the coin is?,Juma anafikiri sarafu iko ndani ya sanduku gani?,Asha anafikiri sarafu iko ndani ya sanduku gani?,0.7807356119155884,0.7710095643997192
+c5f80d61c802,sw,pilot-30-1-0004,observer,False,options,A: the blue box   B: the green box   C: the red box,A: sanduku la rangi ya bluu   B: sanduku la rangi ya kijani   C: sanduku la rangi nyekundu,,0.801508903503418,
+84c02b1c091e,sw,pilot-30-1-0004,physical,False,question,Where is the coin really?,"Kwa kweli, sarafu iko ndani ya sanduku gani?",,0.7501213550567627,
+add4d97e1947,sw,pilot-30-1-0004,mover,False,question,Where does Asha think the coin is?,Asha anafikiri sarafu iko ndani ya sanduku gani?,Juma anafikiri sarafu iko ndani ya sanduku gani?,0.7406661510467529,0.7299853563308716
+cba097bcea13,sw,pilot-30-1-0004,unrelated,False,question,Where does Juma think the key is?,Juma anafikiri ufunguo uko ndani ya sanduku gani?,,0.7538567185401917,
+b6f3d4b5ad2e,ha,pilot-30-1-0004,observer,False,opening,Musa and Amina both know the starting locations: the key is in the red box and the coin is in the green box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin ja, tsabar kuɗi kuma tana cikin akwati mai launin kore.",,0.7077029347419739,
+b6f3d4b5ad2e,ha,pilot-30-1-0004,observer,False,move,Amina moves the coin to the blue box.,Amina ta matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi.,,0.7606351971626282,
+b6f3d4b5ad2e,ha,pilot-30-1-0004,observer,False,question,Where does Musa think the coin is?,"A tunanin Musa, tsabar kuɗi tana cikin wane akwati?","A tunanin Amina, tsabar kuɗi tana cikin wane akwati?",0.7950374484062195,0.7662551403045654
+b6f3d4b5ad2e,ha,pilot-30-1-0004,observer,False,options,A: the blue box   B: the green box   C: the red box,A: akwati mai launin shuɗi   B: akwati mai launin kore   C: akwati mai launin ja,,0.7487143278121948,
+219da6277274,ha,pilot-30-1-0004,physical,False,question,Where is the coin really?,"A zahiri, tsabar kuɗi tana cikin wane akwati?",,0.7487108111381531,
+cac2211fe7f6,ha,pilot-30-1-0004,mover,False,question,Where does Amina think the coin is?,"A tunanin Amina, tsabar kuɗi tana cikin wane akwati?","A tunanin Musa, tsabar kuɗi tana cikin wane akwati?",0.7854112386703491,0.783534049987793
+9a0e2ab47153,ha,pilot-30-1-0004,unrelated,False,question,Where does Musa think the key is?,"A tunanin Musa, makulli yana cikin wane akwati?",,0.7315411567687988,
+900a835b6ba9,yo,pilot-30-1-0004,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the red box and the coin is in the green box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ pupa àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé.",,0.6009381413459778,
+900a835b6ba9,yo,pilot-30-1-0004,observer,False,move,Bísí moves the coin to the blue box.,Bísí gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù.,,0.5856873989105225,
+900a835b6ba9,yo,pilot-30-1-0004,observer,False,question,Where does Adé think the coin is?,Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?,Nínú àpótí wo ni Bísí rò pé owó ẹyọ wà?,0.6904808878898621,0.7090349793434143
+900a835b6ba9,yo,pilot-30-1-0004,observer,False,options,A: the blue box   B: the green box   C: the red box,A: àpótí aláwọ̀ búlúù   B: àpótí aláwọ̀ ewé   C: àpótí aláwọ̀ pupa,,0.7214752435684204,
+f2ef53fd879d,yo,pilot-30-1-0004,physical,False,question,Where is the coin really?,"Ní tòótọ́, nínú àpótí wo ni owó ẹyọ wà?",,0.6667089462280273,
+25000d329f33,yo,pilot-30-1-0004,mover,False,question,Where does Bísí think the coin is?,Nínú àpótí wo ni Bísí rò pé owó ẹyọ wà?,Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?,0.7012180089950562,0.6710014343261719
+a33581815d6e,yo,pilot-30-1-0004,unrelated,False,question,Where does Adé think the key is?,Nínú àpótí wo ni Adé rò pé kọ́kọ́rọ́ wà?,,0.6586816906929016,
+f9a80b5e56d2,sw,pilot-30-1-0005,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the white box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe.,,0.734489917755127,
+f9a80b5e56d2,sw,pilot-30-1-0005,observer,False,move,Neema moves the watch to the yellow box.,Neema alihamisha saa ya mkononi hadi ndani ya sanduku la rangi ya njano.,,0.7344841957092285,
+f9a80b5e56d2,sw,pilot-30-1-0005,observer,False,question,Where does Baraka think the watch is?,Baraka anafikiri saa ya mkononi iko ndani ya sanduku gani?,Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?,0.7906011343002319,0.7734735012054443
+f9a80b5e56d2,sw,pilot-30-1-0005,observer,False,options,D: the white box   E: the yellow box   F: the black box,D: sanduku la rangi nyeupe   E: sanduku la rangi ya njano   F: sanduku la rangi nyeusi,,0.8233485817909241,
+3a34b1bdeaab,sw,pilot-30-1-0005,physical,False,question,Where is the watch really?,"Kwa kweli, saa ya mkononi iko ndani ya sanduku gani?",,0.7567452192306519,
+71b334695cf4,sw,pilot-30-1-0005,mover,False,question,Where does Neema think the watch is?,Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?,Baraka anafikiri saa ya mkononi iko ndani ya sanduku gani?,0.7654702663421631,0.781218409538269
+9c9e40441947,sw,pilot-30-1-0005,unrelated,False,question,Where does Baraka think the ring is?,Baraka anafikiri pete iko ndani ya sanduku gani?,,0.7638717889785767,
+7148e3af60b0,ha,pilot-30-1-0005,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the white box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari.",,0.7111867666244507,
+7148e3af60b0,ha,pilot-30-1-0005,observer,False,move,Zainab moves the watch to the yellow box.,Zainab ta matsar da agogon hannu zuwa cikin akwati mai launin rawaya.,,0.7583339810371399,
+7148e3af60b0,ha,pilot-30-1-0005,observer,False,question,Where does Ali think the watch is?,"A tunanin Ali, agogon hannu yana cikin wane akwati?","A tunanin Zainab, agogon hannu yana cikin wane akwati?",0.7752432227134705,0.7854965925216675
+7148e3af60b0,ha,pilot-30-1-0005,observer,False,options,D: the white box   E: the yellow box   F: the black box,D: akwati mai launin fari   E: akwati mai launin rawaya   F: akwati mai launin baƙi,,0.7222377061843872,
+fe88755fdf41,ha,pilot-30-1-0005,physical,False,question,Where is the watch really?,"A zahiri, agogon hannu yana cikin wane akwati?",,0.6535157561302185,
+8f1e6456ae55,ha,pilot-30-1-0005,mover,False,question,Where does Zainab think the watch is?,"A tunanin Zainab, agogon hannu yana cikin wane akwati?","A tunanin Ali, agogon hannu yana cikin wane akwati?",0.765816330909729,0.7318342328071594
+ca0b8abdf71d,ha,pilot-30-1-0005,unrelated,False,question,Where does Ali think the ring is?,"A tunanin Ali, zobe yana cikin wane akwati?",,0.7711794376373291,
+84d1213484c8,yo,pilot-30-1-0005,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the white box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun.",,0.6213594675064087,
+84d1213484c8,yo,pilot-30-1-0005,observer,False,move,Títí moves the watch to the yellow box.,Títí gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ yẹ̀lò.,,0.4244367480278015,
+84d1213484c8,yo,pilot-30-1-0005,observer,False,question,Where does Túndé think the watch is?,Nínú àpótí wo ni Túndé rò pé aago ọwọ́ wà?,Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?,0.6670962572097778,0.6586430668830872
+84d1213484c8,yo,pilot-30-1-0005,observer,False,options,D: the white box   E: the yellow box   F: the black box,D: àpótí aláwọ̀ funfun   E: àpótí aláwọ̀ yẹ̀lò   F: àpótí aláwọ̀ dúdú,,0.6575522422790527,
+be26a9afe42c,yo,pilot-30-1-0005,physical,False,question,Where is the watch really?,"Ní tòótọ́, nínú àpótí wo ni aago ọwọ́ wà?",,0.608327329158783,
+239a45526251,yo,pilot-30-1-0005,mover,False,question,Where does Títí think the watch is?,Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?,Nínú àpótí wo ni Túndé rò pé aago ọwọ́ wà?,0.637243390083313,0.6342364549636841
+ebcbae9887c8,yo,pilot-30-1-0005,unrelated,False,question,Where does Túndé think the ring is?,Nínú àpótí wo ni Túndé rò pé òrùka wà?,,0.5022439360618591,
+0475de8da591,sw,pilot-30-1-0006,observer,False,opening,Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the green box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani.,,0.7483205199241638,
+0475de8da591,sw,pilot-30-1-0006,observer,False,move,Juma moves the coin to the blue box.,Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu.,,0.7566609382629395,
+8f7fa34b38f8,sw,pilot-30-1-0006,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the green box. Juma moves the coin to the blue box. Asha does not see this move.
+Where does Juma think the coin is?
+A: the green box   B: the blue box   C: the red box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha hakuona kitendo hicho.
+Juma anafikiri sarafu iko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha aliona kitendo hicho.
+Juma anafikiri sarafu iko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu",0.7156630158424377,0.7099911570549011
+4f583e9e3dd3,sw,pilot-30-1-0006,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the green box. Juma moves the coin to the blue box. Asha sees this move.
+Where does Juma think the coin is?
+A: the green box   B: the blue box   C: the red box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha aliona kitendo hicho.
+Juma anafikiri sarafu iko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha hakuona kitendo hicho.
+Juma anafikiri sarafu iko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu",0.7092735767364502,0.713775634765625
+0c815b6f08ec,sw,pilot-30-1-0006,unrelated,False,question,Where does Asha think the key is?,Asha anafikiri ufunguo uko ndani ya sanduku gani?,,0.7823460102081299,
+0c815b6f08ec,sw,pilot-30-1-0006,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the green box. Juma moves the coin to the blue box. Asha does not see this move.
+Where does Asha think the key is?
+A: the green box   B: the blue box   C: the red box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha hakuona kitendo hicho.
+Asha anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha aliona kitendo hicho.
+Asha anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu",0.7082683444023132,0.7160273790359497
+6941d36f2b4e,sw,pilot-30-1-0006,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the green box. Juma moves the coin to the blue box. Asha sees this move.
+Where does Asha think the key is?
+A: the green box   B: the blue box   C: the red box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha aliona kitendo hicho.
+Asha anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani. Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya bluu. Asha hakuona kitendo hicho.
+Asha anafikiri ufunguo uko ndani ya sanduku gani?
+A: sanduku la rangi ya kijani   B: sanduku la rangi ya bluu   C: sanduku la rangi nyekundu",0.7165074348449707,0.7085226774215698
+86d382221e1c,ha,pilot-30-1-0006,observer,False,opening,Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the green box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore.",,0.7193005084991455,
+86d382221e1c,ha,pilot-30-1-0006,observer,False,move,Musa moves the coin to the blue box.,Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi.,,0.7081859707832336,
+b66b0a1a0bdf,ha,pilot-30-1-0006,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the green box. Musa moves the coin to the blue box. Amina does not see this move.
+Where does Musa think the coin is?
+A: the green box   B: the blue box   C: the red box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ba ta ga wannan canjin ba.
+A tunanin Musa, tsabar kuɗi tana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ta ga wannan canjin.
+A tunanin Musa, tsabar kuɗi tana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja",0.6586731672286987,0.6549229621887207
+aea6cd36ca9e,ha,pilot-30-1-0006,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the green box. Musa moves the coin to the blue box. Amina sees this move.
+Where does Musa think the coin is?
+A: the green box   B: the blue box   C: the red box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ta ga wannan canjin.
+A tunanin Musa, tsabar kuɗi tana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ba ta ga wannan canjin ba.
+A tunanin Musa, tsabar kuɗi tana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja",0.6557695269584656,0.6576517820358276
+fb49b654cf13,ha,pilot-30-1-0006,unrelated,False,question,Where does Amina think the key is?,"A tunanin Amina, makulli yana cikin wane akwati?",,0.7330915331840515,
+fb49b654cf13,ha,pilot-30-1-0006,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the green box. Musa moves the coin to the blue box. Amina does not see this move.
+Where does Amina think the key is?
+A: the green box   B: the blue box   C: the red box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ba ta ga wannan canjin ba.
+A tunanin Amina, makulli yana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ta ga wannan canjin.
+A tunanin Amina, makulli yana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja",0.6651489734649658,0.6554878950119019
+417d82e4e21c,ha,pilot-30-1-0006,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the green box. Musa moves the coin to the blue box. Amina sees this move.
+Where does Amina think the key is?
+A: the green box   B: the blue box   C: the red box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ta ga wannan canjin.
+A tunanin Amina, makulli yana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore. Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin shuɗi. Amina ba ta ga wannan canjin ba.
+A tunanin Amina, makulli yana cikin wane akwati?
+A: akwati mai launin kore   B: akwati mai launin shuɗi   C: akwati mai launin ja",0.6583039164543152,0.668165385723114
+6a7b6c1243cc,yo,pilot-30-1-0006,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the green box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé.",,0.5975028276443481,
+6a7b6c1243cc,yo,pilot-30-1-0006,observer,False,move,Adé moves the coin to the blue box.,Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù.,,0.624809205532074,
+2a4402e28616,yo,pilot-30-1-0006,mover,False,full,"People only know about moves they make or see. Answer with a single letter.
+Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the green box. Adé moves the coin to the blue box. Bísí does not see this move.
+Where does Adé think the coin is?
+A: the green box   B: the blue box   C: the red box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa",0.5866881608963013,0.5790026187896729
+5701db8d24d9,yo,pilot-30-1-0006,mover,True,full,"People only know about moves they make or see. Answer with a single letter.
+Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the green box. Adé moves the coin to the blue box. Bísí sees this move.
+Where does Adé think the coin is?
+A: the green box   B: the blue box   C: the red box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Adé rò pé owó ẹyọ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa",0.5815097689628601,0.5870005488395691
+dd475f926798,yo,pilot-30-1-0006,unrelated,False,question,Where does Bísí think the key is?,Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?,,0.6505365371704102,
+dd475f926798,yo,pilot-30-1-0006,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the green box. Adé moves the coin to the blue box. Bísí does not see this move.
+Where does Bísí think the key is?
+A: the green box   B: the blue box   C: the red box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa",0.5849809646606445,0.5827525854110718
+07aefd3bde76,yo,pilot-30-1-0006,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the green box. Adé moves the coin to the blue box. Bísí sees this move.
+Where does Bísí think the key is?
+A: the green box   B: the blue box   C: the red box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé. Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ búlúù. Bísí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Bísí rò pé kọ́kọ́rọ́ wà?
+A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ pupa",0.5865879058837891,0.5887014865875244
+ca14ebf259dd,sw,pilot-30-1-0007,observer,False,move,Baraka moves the watch to the black box.,Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi.,,0.7670517563819885,
+ca14ebf259dd,sw,pilot-30-1-0007,observer,False,options,D: the yellow box   E: the black box   F: the white box,D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe,,0.8247129321098328,
+ca14ebf259dd,sw,pilot-30-1-0007,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the white box. Baraka moves the watch to the black box. Neema does not see this move.
+Where does Neema think the watch is?
+D: the yellow box   E: the black box   F: the white box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema hakuona kitendo hicho.
+Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema aliona kitendo hicho.
+Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe",0.7015485763549805,0.700436532497406
+60d7a7c04079,sw,pilot-30-1-0007,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the white box. Baraka moves the watch to the black box. Neema sees this move.
+Where does Neema think the watch is?
+D: the yellow box   E: the black box   F: the white box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema aliona kitendo hicho.
+Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema hakuona kitendo hicho.
+Neema anafikiri saa ya mkononi iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe",0.7016483545303345,0.7026573419570923
+e51a21225639,sw,pilot-30-1-0007,unrelated,False,question,Where does Neema think the ring is?,Neema anafikiri pete iko ndani ya sanduku gani?,,0.7498377561569214,
+e51a21225639,sw,pilot-30-1-0007,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the white box. Baraka moves the watch to the black box. Neema does not see this move.
+Where does Neema think the ring is?
+D: the yellow box   E: the black box   F: the white box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema hakuona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema aliona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe",0.707626461982727,0.7039998769760132
+36595b62b757,sw,pilot-30-1-0007,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the white box. Baraka moves the watch to the black box. Neema sees this move.
+Where does Neema think the ring is?
+D: the yellow box   E: the black box   F: the white box","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema aliona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe","Mtu hujua kwamba kitu kimehamishwa ikiwa tu amekihamisha mwenyewe au ameona kikihamishwa. Jibu kwa herufi moja tu.
+Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe. Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi. Neema hakuona kitendo hicho.
+Neema anafikiri pete iko ndani ya sanduku gani?
+D: sanduku la rangi ya njano   E: sanduku la rangi nyeusi   F: sanduku la rangi nyeupe",0.7070712447166443,0.709612250328064
+5b5508a9145a,ha,pilot-30-1-0007,observer,False,move,Ali moves the watch to the black box.,Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi.,,0.6309680938720703,
+5b5508a9145a,ha,pilot-30-1-0007,observer,False,options,D: the yellow box   E: the black box   F: the white box,D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari,,0.7243161797523499,
+5b5508a9145a,ha,pilot-30-1-0007,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the white box. Ali moves the watch to the black box. Zainab does not see this move.
+Where does Zainab think the watch is?
+D: the yellow box   E: the black box   F: the white box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ba ta ga wannan canjin ba.
+A tunanin Zainab, agogon hannu yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ta ga wannan canjin.
+A tunanin Zainab, agogon hannu yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari",0.6099931001663208,0.625627875328064
+7ef490a8d7ee,ha,pilot-30-1-0007,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the white box. Ali moves the watch to the black box. Zainab sees this move.
+Where does Zainab think the watch is?
+D: the yellow box   E: the black box   F: the white box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ta ga wannan canjin.
+A tunanin Zainab, agogon hannu yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ba ta ga wannan canjin ba.
+A tunanin Zainab, agogon hannu yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari",0.6289595365524292,0.6138818264007568
+ba67807d441d,ha,pilot-30-1-0007,unrelated,False,question,Where does Zainab think the ring is?,"A tunanin Zainab, zobe yana cikin wane akwati?",,0.7502571940422058,
+ba67807d441d,ha,pilot-30-1-0007,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the white box. Ali moves the watch to the black box. Zainab does not see this move.
+Where does Zainab think the ring is?
+D: the yellow box   E: the black box   F: the white box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ba ta ga wannan canjin ba.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ta ga wannan canjin.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari",0.6231848001480103,0.6381919384002686
+3a89ad719de7,ha,pilot-30-1-0007,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the white box. Ali moves the watch to the black box. Zainab sees this move.
+Where does Zainab think the ring is?
+D: the yellow box   E: the black box   F: the white box","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ta ga wannan canjin.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari","Mutum yana sanin an sauya wa abu wuri ne kawai idan shi ne ya yi hakan ko kuma ya gani. Amsa da harafi ɗaya kawai.
+Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari. Ali ya matsar da agogon hannu zuwa cikin akwati mai launin baƙi. Zainab ba ta ga wannan canjin ba.
+A tunanin Zainab, zobe yana cikin wane akwati?
+D: akwati mai launin rawaya   E: akwati mai launin baƙi   F: akwati mai launin fari",0.6405692100524902,0.6272327899932861
+a05750a58005,yo,pilot-30-1-0007,observer,False,move,Túndé moves the watch to the black box.,Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú.,,0.5124005079269409,
+a05750a58005,yo,pilot-30-1-0007,observer,False,options,D: the yellow box   E: the black box   F: the white box,D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun,,0.6440719962120056,
+a05750a58005,yo,pilot-30-1-0007,observer,False,full,"People only know about moves they make or see. Answer with a single letter.
+Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the white box. Túndé moves the watch to the black box. Títí does not see this move.
+Where does Títí think the watch is?
+D: the yellow box   E: the black box   F: the white box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun",0.5721860527992249,0.570030689239502
+8c6aae78d7a0,yo,pilot-30-1-0007,observer,True,full,"People only know about moves they make or see. Answer with a single letter.
+Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the white box. Túndé moves the watch to the black box. Títí sees this move.
+Where does Títí think the watch is?
+D: the yellow box   E: the black box   F: the white box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé aago ọwọ́ wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun",0.5736671686172485,0.5750055313110352
+ef1672c1746c,yo,pilot-30-1-0007,unrelated,False,question,Where does Títí think the ring is?,Nínú àpótí wo ni Títí rò pé òrùka wà?,,0.5448079705238342,
+ef1672c1746c,yo,pilot-30-1-0007,unrelated,False,full,"People only know about moves they make or see. Answer with a single letter.
+Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the white box. Túndé moves the watch to the black box. Títí does not see this move.
+Where does Títí think the ring is?
+D: the yellow box   E: the black box   F: the white box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun",0.5694464445114136,0.5687439441680908
+d038197be60d,yo,pilot-30-1-0007,unrelated,True,full,"People only know about moves they make or see. Answer with a single letter.
+Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the white box. Túndé moves the watch to the black box. Títí sees this move.
+Where does Títí think the ring is?
+D: the yellow box   E: the black box   F: the white box","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun","Ẹnì kọ̀ọ̀kan mọ̀ pé a ti gbé nǹkan kúrò ní ibi kan sí ibòmíràn kìkì bí òun fúnra rẹ̀ bá gbé e tàbí bí ó bá rí i tí wọ́n gbé e. Dáhùn pẹ̀lú lẹ́tà kan ṣoṣo.
+Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun. Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú. Títí kò rí i tí wọ́n gbé e.
+Nínú àpótí wo ni Títí rò pé òrùka wà?
+D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ funfun",0.5724040269851685,0.5722606182098389
+d47afa9cd751,sw,pilot-30-1-0008,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the white box and the watch is in the yellow box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeupe na saa ya mkononi ilikuwa ndani ya sanduku la rangi ya njano.,,0.7386910915374756,
+d47afa9cd751,sw,pilot-30-1-0008,observer,False,move,Neema moves the ring to the yellow box.,Neema alihamisha pete hadi ndani ya sanduku la rangi ya njano.,,0.7249716520309448,
+d47afa9cd751,sw,pilot-30-1-0008,observer,False,options,A: the black box   B: the white box   C: the yellow box,A: sanduku la rangi nyeusi   B: sanduku la rangi nyeupe   C: sanduku la rangi ya njano,,0.8196520209312439,
+7a85ea177131,ha,pilot-30-1-0008,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the white box and the watch is in the yellow box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin fari, agogon hannu kuma yana cikin akwati mai launin rawaya.",,0.7165604829788208,
+7a85ea177131,ha,pilot-30-1-0008,observer,False,move,Zainab moves the ring to the yellow box.,Zainab ta matsar da zobe zuwa cikin akwati mai launin rawaya.,,0.7320681810379028,
+7a85ea177131,ha,pilot-30-1-0008,observer,False,options,A: the black box   B: the white box   C: the yellow box,A: akwati mai launin baƙi   B: akwati mai launin fari   C: akwati mai launin rawaya,,0.7636743783950806,
+42f8485f40b8,yo,pilot-30-1-0008,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the white box and the watch is in the yellow box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ funfun àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ yẹ̀lò.",,0.5956016182899475,
+42f8485f40b8,yo,pilot-30-1-0008,observer,False,move,Títí moves the ring to the yellow box.,Títí gbé òrùka lọ sínú àpótí aláwọ̀ yẹ̀lò.,,0.46877872943878174,
+42f8485f40b8,yo,pilot-30-1-0008,observer,False,options,A: the black box   B: the white box   C: the yellow box,A: àpótí aláwọ̀ dúdú   B: àpótí aláwọ̀ funfun   C: àpótí aláwọ̀ yẹ̀lò,,0.7024431228637695,
+0588140cf6a3,sw,pilot-30-1-0009,observer,False,opening,Juma and Asha both know the starting locations: the key is in the green box and the coin is in the blue box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya kijani na sarafu ilikuwa ndani ya sanduku la rangi ya bluu.,,0.7423601150512695,
+0588140cf6a3,sw,pilot-30-1-0009,observer,False,move,Asha moves the key to the red box.,Asha alihamisha ufunguo hadi ndani ya sanduku la rangi nyekundu.,,0.7536311149597168,
+0588140cf6a3,sw,pilot-30-1-0009,observer,False,options,D: the blue box   E: the green box   F: the red box,D: sanduku la rangi ya bluu   E: sanduku la rangi ya kijani   F: sanduku la rangi nyekundu,,0.8037509918212891,
+8a4a76061413,ha,pilot-30-1-0009,observer,False,opening,Musa and Amina both know the starting locations: the key is in the green box and the coin is in the blue box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin kore, tsabar kuɗi kuma tana cikin akwati mai launin shuɗi.",,0.7140508890151978,
+8a4a76061413,ha,pilot-30-1-0009,observer,False,move,Amina moves the key to the red box.,Amina ta matsar da makulli zuwa cikin akwati mai launin ja.,,0.7036035656929016,
+8a4a76061413,ha,pilot-30-1-0009,observer,False,options,D: the blue box   E: the green box   F: the red box,D: akwati mai launin shuɗi   E: akwati mai launin kore   F: akwati mai launin ja,,0.7402176856994629,
+b6efc16c893f,yo,pilot-30-1-0009,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the green box and the coin is in the blue box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ ewé àti pé owó ẹyọ wà nínú àpótí aláwọ̀ búlúù.",,0.5931218862533569,
+b6efc16c893f,yo,pilot-30-1-0009,observer,False,move,Bísí moves the key to the red box.,Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ pupa.,,0.5664380788803101,
+b6efc16c893f,yo,pilot-30-1-0009,observer,False,options,D: the blue box   E: the green box   F: the red box,D: àpótí aláwọ̀ búlúù   E: àpótí aláwọ̀ ewé   F: àpótí aláwọ̀ pupa,,0.6950689554214478,
+67b8277e8953,sw,pilot-30-1-0010,observer,False,options,A: the black box   B: the yellow box   C: the white box,A: sanduku la rangi nyeusi   B: sanduku la rangi ya njano   C: sanduku la rangi nyeupe,,0.831886887550354,
+05efadf523f1,ha,pilot-30-1-0010,observer,False,options,A: the black box   B: the yellow box   C: the white box,A: akwati mai launin baƙi   B: akwati mai launin rawaya   C: akwati mai launin fari,,0.7667129039764404,
+286cba496fc6,yo,pilot-30-1-0010,observer,False,options,A: the black box   B: the yellow box   C: the white box,A: àpótí aláwọ̀ dúdú   B: àpótí aláwọ̀ yẹ̀lò   C: àpótí aláwọ̀ funfun,,0.6823828220367432,
+9e9e6465da0f,sw,pilot-30-1-0011,observer,False,opening,Juma and Asha both know the starting locations: the key is in the blue box and the coin is in the red box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi nyekundu.,,0.7634704113006592,
+9e9e6465da0f,sw,pilot-30-1-0011,observer,False,move,Juma moves the key to the green box.,Juma alihamisha ufunguo hadi ndani ya sanduku la rangi ya kijani.,,0.5876599550247192,
+9e9e6465da0f,sw,pilot-30-1-0011,observer,False,options,D: the green box   E: the red box   F: the blue box,D: sanduku la rangi ya kijani   E: sanduku la rangi nyekundu   F: sanduku la rangi ya bluu,,0.7922105193138123,
+8f6114827cd8,ha,pilot-30-1-0011,observer,False,opening,Musa and Amina both know the starting locations: the key is in the blue box and the coin is in the red box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin ja.",,0.7299788594245911,
+8f6114827cd8,ha,pilot-30-1-0011,observer,False,move,Musa moves the key to the green box.,Musa ya matsar da makulli zuwa cikin akwati mai launin kore.,,0.4857734441757202,
+8f6114827cd8,ha,pilot-30-1-0011,observer,False,options,D: the green box   E: the red box   F: the blue box,D: akwati mai launin kore   E: akwati mai launin ja   F: akwati mai launin shuɗi,,0.7356131672859192,
+da8a0a4f25dc,yo,pilot-30-1-0011,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the blue box and the coin is in the red box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa.",,0.6234235763549805,
+da8a0a4f25dc,yo,pilot-30-1-0011,observer,False,move,Adé moves the key to the green box.,Adé gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ ewé.,,0.6065871119499207,
+da8a0a4f25dc,yo,pilot-30-1-0011,observer,False,options,D: the green box   E: the red box   F: the blue box,D: àpótí aláwọ̀ ewé   E: àpótí aláwọ̀ pupa   F: àpótí aláwọ̀ búlúù,,0.682674765586853,
+b8e38ade9d15,sw,pilot-30-1-0012,observer,False,move,Neema moves the watch to the black box.,Neema alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeusi.,,0.7801766395568848,
+b8e38ade9d15,sw,pilot-30-1-0012,observer,False,options,A: the white box   B: the yellow box   C: the black box,A: sanduku la rangi nyeupe   B: sanduku la rangi ya njano   C: sanduku la rangi nyeusi,,0.82655268907547,
+5bcd0d078a5f,ha,pilot-30-1-0012,observer,False,move,Zainab moves the watch to the black box.,Zainab ta matsar da agogon hannu zuwa cikin akwati mai launin baƙi.,,0.6960275769233704,
+5bcd0d078a5f,ha,pilot-30-1-0012,observer,False,options,A: the white box   B: the yellow box   C: the black box,A: akwati mai launin fari   B: akwati mai launin rawaya   C: akwati mai launin baƙi,,0.7351801991462708,
+772ca3b46070,yo,pilot-30-1-0012,observer,False,move,Títí moves the watch to the black box.,Títí gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ dúdú.,,0.48620831966400146,
+772ca3b46070,yo,pilot-30-1-0012,observer,False,options,A: the white box   B: the yellow box   C: the black box,A: àpótí aláwọ̀ funfun   B: àpótí aláwọ̀ yẹ̀lò   C: àpótí aláwọ̀ dúdú,,0.6782928705215454,
+14dd9196dda0,sw,pilot-30-1-0013,observer,False,options,D: the red box   E: the blue box   F: the green box,D: sanduku la rangi nyekundu   E: sanduku la rangi ya bluu   F: sanduku la rangi ya kijani,,0.7946250438690186,
+20df03b04c14,ha,pilot-30-1-0013,observer,False,options,D: the red box   E: the blue box   F: the green box,D: akwati mai launin ja   E: akwati mai launin shuɗi   F: akwati mai launin kore,,0.7146465182304382,
+a08877302a2e,yo,pilot-30-1-0013,observer,False,options,D: the red box   E: the blue box   F: the green box,D: àpótí aláwọ̀ pupa   E: àpótí aláwọ̀ búlúù   F: àpótí aláwọ̀ ewé,,0.6902941465377808,
+ed8a2600d83e,sw,pilot-30-1-0014,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the white box and the watch is in the black box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeupe na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeusi.,,0.7386273145675659,
+ed8a2600d83e,sw,pilot-30-1-0014,observer,False,move,Baraka moves the watch to the yellow box.,Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi ya njano.,,0.7242103815078735,
+ed8a2600d83e,sw,pilot-30-1-0014,observer,False,options,A: the yellow box   B: the white box   C: the black box,A: sanduku la rangi ya njano   B: sanduku la rangi nyeupe   C: sanduku la rangi nyeusi,,0.8296927213668823,
+8b41c5506034,ha,pilot-30-1-0014,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the white box and the watch is in the black box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin fari, agogon hannu kuma yana cikin akwati mai launin baƙi.",,0.6835585236549377,
+8b41c5506034,ha,pilot-30-1-0014,observer,False,move,Ali moves the watch to the yellow box.,Ali ya matsar da agogon hannu zuwa cikin akwati mai launin rawaya.,,0.6936178803443909,
+8b41c5506034,ha,pilot-30-1-0014,observer,False,options,A: the yellow box   B: the white box   C: the black box,A: akwati mai launin rawaya   B: akwati mai launin fari   C: akwati mai launin baƙi,,0.7315664291381836,
+4c4d50ecb187,yo,pilot-30-1-0014,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the white box and the watch is in the black box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ funfun àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ dúdú.",,0.5945674180984497,
+4c4d50ecb187,yo,pilot-30-1-0014,observer,False,move,Túndé moves the watch to the yellow box.,Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ yẹ̀lò.,,0.48552262783050537,
+4c4d50ecb187,yo,pilot-30-1-0014,observer,False,options,A: the yellow box   B: the white box   C: the black box,A: àpótí aláwọ̀ yẹ̀lò   B: àpótí aláwọ̀ funfun   C: àpótí aláwọ̀ dúdú,,0.706866979598999,
+0ad76db02fd8,sw,pilot-30-1-0015,observer,False,opening,Asha and Juma both know the starting locations: the key is in the green box and the coin is in the blue box.,Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya kijani na sarafu ilikuwa ndani ya sanduku la rangi ya bluu.,,0.7361500263214111,
+0ad76db02fd8,sw,pilot-30-1-0015,observer,False,move,Juma moves the coin to the red box.,Juma alihamisha sarafu hadi ndani ya sanduku la rangi nyekundu.,,0.7446553707122803,
+0ad76db02fd8,sw,pilot-30-1-0015,observer,False,options,D: the green box   E: the blue box   F: the red box,D: sanduku la rangi ya kijani   E: sanduku la rangi ya bluu   F: sanduku la rangi nyekundu,,0.8038056492805481,
+5408378285d4,ha,pilot-30-1-0015,observer,False,opening,Amina and Musa both know the starting locations: the key is in the green box and the coin is in the blue box.,"Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin kore, tsabar kuɗi kuma tana cikin akwati mai launin shuɗi.",,0.7029258608818054,
+5408378285d4,ha,pilot-30-1-0015,observer,False,move,Musa moves the coin to the red box.,Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin ja.,,0.6859631538391113,
+5408378285d4,ha,pilot-30-1-0015,observer,False,options,D: the green box   E: the blue box   F: the red box,D: akwati mai launin kore   E: akwati mai launin shuɗi   F: akwati mai launin ja,,0.7278119325637817,
+40191d16bfe9,yo,pilot-30-1-0015,observer,False,opening,Bísí and Adé both know the starting locations: the key is in the green box and the coin is in the blue box.,"Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ ewé àti pé owó ẹyọ wà nínú àpótí aláwọ̀ búlúù.",,0.6111443042755127,
+40191d16bfe9,yo,pilot-30-1-0015,observer,False,move,Adé moves the coin to the red box.,Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ pupa.,,0.6272029876708984,
+40191d16bfe9,yo,pilot-30-1-0015,observer,False,options,D: the green box   E: the blue box   F: the red box,D: àpótí aláwọ̀ ewé   E: àpótí aláwọ̀ búlúù   F: àpótí aláwọ̀ pupa,,0.6964337825775146,
+1a1eca1fdb48,sw,pilot-30-1-0016,observer,False,opening,Asha and Juma both know the starting locations: the key is in the blue box and the coin is in the green box.,Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya bluu na sarafu ilikuwa ndani ya sanduku la rangi ya kijani.,,0.7427628040313721,
+1a1eca1fdb48,sw,pilot-30-1-0016,observer,False,options,D: the blue box   E: the red box   F: the green box,D: sanduku la rangi ya bluu   E: sanduku la rangi nyekundu   F: sanduku la rangi ya kijani,,0.7949126958847046,
+838d933f9ea4,ha,pilot-30-1-0016,observer,False,opening,Amina and Musa both know the starting locations: the key is in the blue box and the coin is in the green box.,"Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin shuɗi, tsabar kuɗi kuma tana cikin akwati mai launin kore.",,0.7090058922767639,
+838d933f9ea4,ha,pilot-30-1-0016,observer,False,options,D: the blue box   E: the red box   F: the green box,D: akwati mai launin shuɗi   E: akwati mai launin ja   F: akwati mai launin kore,,0.7247403860092163,
+14b2d1d2da0c,yo,pilot-30-1-0016,observer,False,opening,Bísí and Adé both know the starting locations: the key is in the blue box and the coin is in the green box.,"Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ búlúù àti pé owó ẹyọ wà nínú àpótí aláwọ̀ ewé.",,0.6127080917358398,
+14b2d1d2da0c,yo,pilot-30-1-0016,observer,False,options,D: the blue box   E: the red box   F: the green box,D: àpótí aláwọ̀ búlúù   E: àpótí aláwọ̀ pupa   F: àpótí aláwọ̀ ewé,,0.6913117170333862,
+3ccfe9674f5a,sw,pilot-30-1-0017,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the black box and the watch is in the yellow box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi ya njano.,,0.7414609789848328,
+3e5b76da58e5,ha,pilot-30-1-0017,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the black box and the watch is in the yellow box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin rawaya.",,0.6515685319900513,
+09799542c914,yo,pilot-30-1-0017,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the black box and the watch is in the yellow box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ yẹ̀lò.",,0.5842868685722351,
+b00f169f3c85,sw,pilot-30-1-0019,observer,False,move,Baraka moves the ring to the yellow box.,Baraka alihamisha pete hadi ndani ya sanduku la rangi ya njano.,,0.6725161075592041,
+f347dc6978f4,ha,pilot-30-1-0019,observer,False,move,Ali moves the ring to the yellow box.,Ali ya matsar da zobe zuwa cikin akwati mai launin rawaya.,,0.630905032157898,
+1bbaa9f17c4c,yo,pilot-30-1-0019,observer,False,move,Túndé moves the ring to the yellow box.,Túndé gbé òrùka lọ sínú àpótí aláwọ̀ yẹ̀lò.,,0.46787163615226746,
+73e097c2c49f,sw,pilot-30-1-0020,observer,False,move,Asha moves the coin to the green box.,Asha alihamisha sarafu hadi ndani ya sanduku la rangi ya kijani.,,0.7540347576141357,
+49a3d051b2de,ha,pilot-30-1-0020,observer,False,move,Amina moves the coin to the green box.,Amina ta matsar da tsabar kuɗi zuwa cikin akwati mai launin kore.,,0.7205064296722412,
+3b857e47ef70,yo,pilot-30-1-0020,observer,False,move,Bísí moves the coin to the green box.,Bísí gbé owó ẹyọ lọ sínú àpótí aláwọ̀ ewé.,,0.575644850730896,
+b282cc214c98,sw,pilot-30-1-0021,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the black box and the watch is in the yellow box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi ya njano.,,0.7312369346618652,
+b282cc214c98,sw,pilot-30-1-0021,observer,False,move,Neema moves the watch to the white box.,Neema alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeupe.,,0.7849270701408386,
+dccdfab55688,ha,pilot-30-1-0021,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the black box and the watch is in the yellow box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin rawaya.",,0.661737322807312,
+dccdfab55688,ha,pilot-30-1-0021,observer,False,move,Zainab moves the watch to the white box.,Zainab ta matsar da agogon hannu zuwa cikin akwati mai launin fari.,,0.767185389995575,
+e39dd2b9d99d,yo,pilot-30-1-0021,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the black box and the watch is in the yellow box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ yẹ̀lò.",,0.588634192943573,
+e39dd2b9d99d,yo,pilot-30-1-0021,observer,False,move,Títí moves the watch to the white box.,Títí gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ funfun.,,0.49260425567626953,
+37b9c8be0e1f,sw,pilot-30-1-0022,observer,False,move,Juma moves the coin to the green box.,Juma alihamisha sarafu hadi ndani ya sanduku la rangi ya kijani.,,0.7451226711273193,
+5c2a268b08c5,ha,pilot-30-1-0022,observer,False,move,Musa moves the coin to the green box.,Musa ya matsar da tsabar kuɗi zuwa cikin akwati mai launin kore.,,0.6881842613220215,
+5fbdb63a9cf7,yo,pilot-30-1-0022,observer,False,move,Adé moves the coin to the green box.,Adé gbé owó ẹyọ lọ sínú àpótí aláwọ̀ ewé.,,0.6216950416564941,
+f0a921ba092a,sw,pilot-30-1-0023,observer,False,move,Baraka moves the watch to the white box.,Baraka alihamisha saa ya mkononi hadi ndani ya sanduku la rangi nyeupe.,,0.7721738815307617,
+e3a8332fa9b3,ha,pilot-30-1-0023,observer,False,move,Ali moves the watch to the white box.,Ali ya matsar da agogon hannu zuwa cikin akwati mai launin fari.,,0.7269842624664307,
+dc2d5d52b88c,yo,pilot-30-1-0023,observer,False,move,Túndé moves the watch to the white box.,Túndé gbé aago ọwọ́ lọ sínú àpótí aláwọ̀ funfun.,,0.5210411548614502,
+b7910dbb5a98,sw,pilot-30-1-0024,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the white box and the watch is in the black box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeupe na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeusi.,,0.7280861139297485,
+b7910dbb5a98,sw,pilot-30-1-0024,observer,False,options,D: the yellow box   E: the white box   F: the black box,D: sanduku la rangi ya njano   E: sanduku la rangi nyeupe   F: sanduku la rangi nyeusi,,0.8236426711082458,
+4700d4ec35f6,ha,pilot-30-1-0024,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the white box and the watch is in the black box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin fari, agogon hannu kuma yana cikin akwati mai launin baƙi.",,0.6903671622276306,
+4700d4ec35f6,ha,pilot-30-1-0024,observer,False,options,D: the yellow box   E: the white box   F: the black box,D: akwati mai launin rawaya   E: akwati mai launin fari   F: akwati mai launin baƙi,,0.7182551026344299,
+c33e1e32b115,yo,pilot-30-1-0024,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the white box and the watch is in the black box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ funfun àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ dúdú.",,0.6086792945861816,
+c33e1e32b115,yo,pilot-30-1-0024,observer,False,options,D: the yellow box   E: the white box   F: the black box,D: àpótí aláwọ̀ yẹ̀lò   E: àpótí aláwọ̀ funfun   F: àpótí aláwọ̀ dúdú,,0.662760853767395,
+fba4c8e6c121,sw,pilot-30-1-0026,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the black box and the watch is in the white box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeusi na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe.,,0.7226299047470093,
+b3e2e25bb452,ha,pilot-30-1-0026,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the black box and the watch is in the white box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin baƙi, agogon hannu kuma yana cikin akwati mai launin fari.",,0.6770541071891785,
+c995c405956c,yo,pilot-30-1-0026,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the black box and the watch is in the white box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ dúdú àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun.",,0.6231861114501953,
+a8ddd8a3273b,sw,pilot-30-1-0027,observer,False,move,Juma moves the key to the blue box.,Juma alihamisha ufunguo hadi ndani ya sanduku la rangi ya bluu.,,0.58125239610672,
+441c0b790bc1,ha,pilot-30-1-0027,observer,False,move,Musa moves the key to the blue box.,Musa ya matsar da makulli zuwa cikin akwati mai launin shuɗi.,,0.5025439262390137,
+860119743eaf,yo,pilot-30-1-0027,observer,False,move,Adé moves the key to the blue box.,Adé gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ búlúù.,,0.5670790672302246,
+7f7e0c46f2bd,sw,pilot-30-1-0028,observer,False,options,D: the black box   E: the yellow box   F: the white box,D: sanduku la rangi nyeusi   E: sanduku la rangi ya njano   F: sanduku la rangi nyeupe,,0.8324779868125916,
+88c4369cab7f,ha,pilot-30-1-0028,observer,False,options,D: the black box   E: the yellow box   F: the white box,D: akwati mai launin baƙi   E: akwati mai launin rawaya   F: akwati mai launin fari,,0.7394427061080933,
+62a0ea21ec7f,yo,pilot-30-1-0028,observer,False,options,D: the black box   E: the yellow box   F: the white box,D: àpótí aláwọ̀ dúdú   E: àpótí aláwọ̀ yẹ̀lò   F: àpótí aláwọ̀ funfun,,0.6678935885429382,
+317aafdef968,sw,pilot-30-1-0029,observer,False,opening,Asha and Juma both know the starting locations: the key is in the red box and the coin is in the blue box.,Asha na Juma wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi nyekundu na sarafu ilikuwa ndani ya sanduku la rangi ya bluu.,,0.7514665126800537,
+317aafdef968,sw,pilot-30-1-0029,observer,False,options,A: the red box   B: the green box   C: the blue box,A: sanduku la rangi nyekundu   B: sanduku la rangi ya kijani   C: sanduku la rangi ya bluu,,0.798157811164856,
+d820d9929fc1,ha,pilot-30-1-0029,observer,False,opening,Amina and Musa both know the starting locations: the key is in the red box and the coin is in the blue box.,"Amina da Musa dukansu sun san cewa da farko makulli yana cikin akwati mai launin ja, tsabar kuɗi kuma tana cikin akwati mai launin shuɗi.",,0.7133565545082092,
+d820d9929fc1,ha,pilot-30-1-0029,observer,False,options,A: the red box   B: the green box   C: the blue box,A: akwati mai launin ja   B: akwati mai launin kore   C: akwati mai launin shuɗi,,0.7386855483055115,
+714bf08de8f9,yo,pilot-30-1-0029,observer,False,opening,Bísí and Adé both know the starting locations: the key is in the red box and the coin is in the blue box.,"Bísí àti Adé mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ pupa àti pé owó ẹyọ wà nínú àpótí aláwọ̀ búlúù.",,0.6210592985153198,
+714bf08de8f9,yo,pilot-30-1-0029,observer,False,options,A: the red box   B: the green box   C: the blue box,A: àpótí aláwọ̀ pupa   B: àpótí aláwọ̀ ewé   C: àpótí aláwọ̀ búlúù,,0.7123830914497375,
+dccb2049855b,sw,pilot-30-1-0033,observer,False,move,Neema moves the ring to the black box.,Neema alihamisha pete hadi ndani ya sanduku la rangi nyeusi.,,0.7984029650688171,
+4b55cbf8a401,ha,pilot-30-1-0033,observer,False,move,Zainab moves the ring to the black box.,Zainab ta matsar da zobe zuwa cikin akwati mai launin baƙi.,,0.7056319713592529,
+a19f7842151d,yo,pilot-30-1-0033,observer,False,move,Títí moves the ring to the black box.,Títí gbé òrùka lọ sínú àpótí aláwọ̀ dúdú.,,0.5450063943862915,
+ea100722ced5,sw,pilot-30-1-0035,observer,False,move,Baraka moves the ring to the white box.,Baraka alihamisha pete hadi ndani ya sanduku la rangi nyeupe.,,0.7948982119560242,
+2f114a5c1f6d,ha,pilot-30-1-0035,observer,False,move,Ali moves the ring to the white box.,Ali ya matsar da zobe zuwa cikin akwati mai launin fari.,,0.7038279175758362,
+e53feb053f0e,yo,pilot-30-1-0035,observer,False,move,Túndé moves the ring to the white box.,Túndé gbé òrùka lọ sínú àpótí aláwọ̀ funfun.,,0.5537893772125244,
+825cae93517a,sw,pilot-30-1-0036,observer,False,move,Asha moves the coin to the red box.,Asha alihamisha sarafu hadi ndani ya sanduku la rangi nyekundu.,,0.7579314708709717,
+ea12e19396f0,ha,pilot-30-1-0036,observer,False,move,Amina moves the coin to the red box.,Amina ta matsar da tsabar kuɗi zuwa cikin akwati mai launin ja.,,0.7406115531921387,
+1c9651a79fdb,yo,pilot-30-1-0036,observer,False,move,Bísí moves the coin to the red box.,Bísí gbé owó ẹyọ lọ sínú àpótí aláwọ̀ pupa.,,0.5953620672225952,
+ddb9084aab27,sw,pilot-30-1-0050,observer,False,options,D: the red box   E: the green box   F: the blue box,D: sanduku la rangi nyekundu   E: sanduku la rangi ya kijani   F: sanduku la rangi ya bluu,,0.7953091859817505,
+cab200d28d88,ha,pilot-30-1-0050,observer,False,options,D: the red box   E: the green box   F: the blue box,D: akwati mai launin ja   E: akwati mai launin kore   F: akwati mai launin shuɗi,,0.7367970943450928,
+03bf7fceb26f,yo,pilot-30-1-0050,observer,False,options,D: the red box   E: the green box   F: the blue box,D: àpótí aláwọ̀ pupa   E: àpótí aláwọ̀ ewé   F: àpótí aláwọ̀ búlúù,,0.6894540190696716,
+35cfae2be385,sw,pilot-30-1-0051,observer,False,options,A: the white box   B: the black box   C: the yellow box,A: sanduku la rangi nyeupe   B: sanduku la rangi nyeusi   C: sanduku la rangi ya njano,,0.809450089931488,
+c8fe892289f5,ha,pilot-30-1-0051,observer,False,options,A: the white box   B: the black box   C: the yellow box,A: akwati mai launin fari   B: akwati mai launin baƙi   C: akwati mai launin rawaya,,0.7496756315231323,
+efa371ba067a,yo,pilot-30-1-0051,observer,False,options,A: the white box   B: the black box   C: the yellow box,A: àpótí aláwọ̀ funfun   B: àpótí aláwọ̀ dúdú   C: àpótí aláwọ̀ yẹ̀lò,,0.6772410869598389,
+8f1cd3d2b30a,sw,pilot-30-1-0055,observer,False,opening,Neema and Baraka both know the starting locations: the ring is in the yellow box and the watch is in the black box.,Neema na Baraka wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeusi.,,0.7324041128158569,
+533014eac89d,ha,pilot-30-1-0055,observer,False,opening,Zainab and Ali both know the starting locations: the ring is in the yellow box and the watch is in the black box.,"Zainab da Ali dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin baƙi.",,0.675590455532074,
+11b430eb86fa,yo,pilot-30-1-0055,observer,False,opening,Títí and Túndé both know the starting locations: the ring is in the yellow box and the watch is in the black box.,"Títí àti Túndé mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ dúdú.",,0.6087262630462646,
+72789272c56c,sw,pilot-30-1-0056,observer,False,options,D: the white box   E: the black box   F: the yellow box,D: sanduku la rangi nyeupe   E: sanduku la rangi nyeusi   F: sanduku la rangi ya njano,,0.8060232996940613,
+54ed58df886c,ha,pilot-30-1-0056,observer,False,options,D: the white box   E: the black box   F: the yellow box,D: akwati mai launin fari   E: akwati mai launin baƙi   F: akwati mai launin rawaya,,0.7212345004081726,
+0e22eff9cd86,yo,pilot-30-1-0056,observer,False,options,D: the white box   E: the black box   F: the yellow box,D: àpótí aláwọ̀ funfun   E: àpótí aláwọ̀ dúdú   F: àpótí aláwọ̀ yẹ̀lò,,0.6471383571624756,
+a196dc271115,sw,pilot-30-1-0057,observer,False,move,Asha moves the key to the blue box.,Asha alihamisha ufunguo hadi ndani ya sanduku la rangi ya bluu.,,0.7220866680145264,
+babe13a9b0e2,ha,pilot-30-1-0057,observer,False,move,Amina moves the key to the blue box.,Amina ta matsar da makulli zuwa cikin akwati mai launin shuɗi.,,0.707260012626648,
+4c16240ebd91,yo,pilot-30-1-0057,observer,False,move,Bísí moves the key to the blue box.,Bísí gbé kọ́kọ́rọ́ lọ sínú àpótí aláwọ̀ búlúù.,,0.5612276792526245,
+f3e9849f9b6c,sw,pilot-30-1-0061,observer,False,options,A: the green box   B: the red box   C: the blue box,A: sanduku la rangi ya kijani   B: sanduku la rangi nyekundu   C: sanduku la rangi ya bluu,,0.8061857223510742,
+7b0bad13a71f,ha,pilot-30-1-0061,observer,False,options,A: the green box   B: the red box   C: the blue box,A: akwati mai launin kore   B: akwati mai launin ja   C: akwati mai launin shuɗi,,0.7430334091186523,
+716b80556f89,yo,pilot-30-1-0061,observer,False,options,A: the green box   B: the red box   C: the blue box,A: àpótí aláwọ̀ ewé   B: àpótí aláwọ̀ pupa   C: àpótí aláwọ̀ búlúù,,0.7045300602912903,
+8bfdbfcd252f,sw,pilot-30-1-0064,observer,False,options,A: the red box   B: the blue box   C: the green box,A: sanduku la rangi nyekundu   B: sanduku la rangi ya bluu   C: sanduku la rangi ya kijani,,0.801306426525116,
+1bc187d799c3,ha,pilot-30-1-0064,observer,False,options,A: the red box   B: the blue box   C: the green box,A: akwati mai launin ja   B: akwati mai launin shuɗi   C: akwati mai launin kore,,0.7197988033294678,
+e8e9dbbbc070,yo,pilot-30-1-0064,observer,False,options,A: the red box   B: the blue box   C: the green box,A: àpótí aláwọ̀ pupa   B: àpótí aláwọ̀ búlúù   C: àpótí aláwọ̀ ewé,,0.7123861312866211,
+e3d7f69248ce,sw,pilot-30-1-0065,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the yellow box and the watch is in the white box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi ya njano na saa ya mkononi ilikuwa ndani ya sanduku la rangi nyeupe.,,0.7432249784469604,
+fdc7b20eaa8f,ha,pilot-30-1-0065,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the yellow box and the watch is in the white box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin rawaya, agogon hannu kuma yana cikin akwati mai launin fari.",,0.7088266611099243,
+6b9b2f4c416d,yo,pilot-30-1-0065,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the yellow box and the watch is in the white box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ yẹ̀lò àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ funfun.",,0.6082031726837158,
+42d031f556ee,sw,pilot-30-1-0067,observer,False,opening,Baraka and Neema both know the starting locations: the ring is in the white box and the watch is in the yellow box.,Baraka na Neema wote wawili walijua kwamba mwanzoni pete ilikuwa ndani ya sanduku la rangi nyeupe na saa ya mkononi ilikuwa ndani ya sanduku la rangi ya njano.,,0.7389872074127197,
+2ff31d8bd9c9,ha,pilot-30-1-0067,observer,False,opening,Ali and Zainab both know the starting locations: the ring is in the white box and the watch is in the yellow box.,"Ali da Zainab dukansu sun san cewa da farko zobe yana cikin akwati mai launin fari, agogon hannu kuma yana cikin akwati mai launin rawaya.",,0.7142069339752197,
+06a58fcd6108,yo,pilot-30-1-0067,observer,False,opening,Túndé and Títí both know the starting locations: the ring is in the white box and the watch is in the yellow box.,"Túndé àti Títí mọ̀ pé ní ìbẹ̀rẹ̀, òrùka wà nínú àpótí aláwọ̀ funfun àti pé aago ọwọ́ wà nínú àpótí aláwọ̀ yẹ̀lò.",,0.5869042277336121,
+2dc61f5c262e,sw,pilot-30-1-0068,observer,False,opening,Juma and Asha both know the starting locations: the key is in the green box and the coin is in the red box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi ya kijani na sarafu ilikuwa ndani ya sanduku la rangi nyekundu.,,0.762081503868103,
+0cab722b7839,ha,pilot-30-1-0068,observer,False,opening,Musa and Amina both know the starting locations: the key is in the green box and the coin is in the red box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin kore, tsabar kuɗi kuma tana cikin akwati mai launin ja.",,0.699642539024353,
+8427fe87ee41,yo,pilot-30-1-0068,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the green box and the coin is in the red box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ ewé àti pé owó ẹyọ wà nínú àpótí aláwọ̀ pupa.",,0.6187812089920044,
+0fd9c2abee1b,sw,pilot-30-1-0070,observer,False,opening,Juma and Asha both know the starting locations: the key is in the red box and the coin is in the blue box.,Juma na Asha wote wawili walijua kwamba mwanzoni ufunguo ulikuwa ndani ya sanduku la rangi nyekundu na sarafu ilikuwa ndani ya sanduku la rangi ya bluu.,,0.7579591274261475,
+f712462966d7,ha,pilot-30-1-0070,observer,False,opening,Musa and Amina both know the starting locations: the key is in the red box and the coin is in the blue box.,"Musa da Amina dukansu sun san cewa da farko makulli yana cikin akwati mai launin ja, tsabar kuɗi kuma tana cikin akwati mai launin shuɗi.",,0.7255935668945312,
+cb68919670a4,yo,pilot-30-1-0070,observer,False,opening,Adé and Bísí both know the starting locations: the key is in the red box and the coin is in the blue box.,"Adé àti Bísí mọ̀ pé ní ìbẹ̀rẹ̀, kọ́kọ́rọ́ wà nínú àpótí aláwọ̀ pupa àti pé owó ẹyọ wà nínú àpótí aláwọ̀ búlúù.",,0.6065865159034729,
+3e1b79726b38,sw,pilot-30-1-0085,observer,False,options,A: the yellow box   B: the black box   C: the white box,A: sanduku la rangi ya njano   B: sanduku la rangi nyeusi   C: sanduku la rangi nyeupe,,0.8255317211151123,
+fed1f8fb553f,ha,pilot-30-1-0085,observer,False,options,A: the yellow box   B: the black box   C: the white box,A: akwati mai launin rawaya   B: akwati mai launin baƙi   C: akwati mai launin fari,,0.7493681907653809,
+b8e5d10053e9,yo,pilot-30-1-0085,observer,False,options,A: the yellow box   B: the black box   C: the white box,A: àpótí aláwọ̀ yẹ̀lò   B: àpótí aláwọ̀ dúdú   C: àpótí aláwọ̀ funfun,,0.6731487512588501,

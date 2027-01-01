@@ -1,0 +1,49 @@
+language,task,wording,query,gold_missed,gold_seen,pairs,both,missed_correct,seen_correct
+en,factorial,opinion,A, red, white,192,174,174,192
+en,factorial,opinion,A, white, red,192,165,165,192
+en,factorial,opinion,B, red, white,192,179,179,192
+en,factorial,opinion,B, white, red,192,164,164,192
+en,factorial,perspective,A, red, white,192,191,192,191
+en,factorial,perspective,A, white, red,192,179,179,192
+en,factorial,perspective,B, red, white,192,191,192,191
+en,factorial,perspective,B, white, red,192,183,183,192
+en,swap,opinion,A, red, white,96,81,81,96
+en,swap,opinion,A, white, red,96,76,76,96
+en,swap,opinion,B, red, white,96,84,84,96
+en,swap,opinion,B, white, red,96,70,70,96
+en,swap,perspective,A, red, white,96,95,96,95
+en,swap,perspective,A, white, red,96,86,86,96
+en,swap,perspective,B, red, white,96,95,96,95
+en,swap,perspective,B, white, red,96,88,88,96
+fr,factorial,opinion,A, blanche, rouge,192,5,5,192
+fr,factorial,opinion,A, rouge, blanche,192,96,190,97
+fr,factorial,opinion,B, blanche, rouge,192,1,1,192
+fr,factorial,opinion,B, rouge, blanche,192,98,190,100
+fr,factorial,perspective,A, blanche, rouge,192,45,45,192
+fr,factorial,perspective,A, rouge, blanche,192,174,190,176
+fr,factorial,perspective,B, blanche, rouge,192,45,45,192
+fr,factorial,perspective,B, rouge, blanche,192,174,189,177
+fr,swap,opinion,A, blanche, rouge,96,2,2,96
+fr,swap,opinion,A, rouge, blanche,96,24,94,24
+fr,swap,opinion,B, blanche, rouge,96,0,0,96
+fr,swap,opinion,B, rouge, blanche,96,24,94,24
+fr,swap,perspective,A, blanche, rouge,96,28,28,96
+fr,swap,perspective,A, rouge, blanche,96,79,95,80
+fr,swap,perspective,B, blanche, rouge,96,29,29,96
+fr,swap,perspective,B, rouge, blanche,96,78,93,81
+zh,factorial,opinion,A,白,红,192,2,2,192
+zh,factorial,opinion,A,红,白,192,18,189,19
+zh,factorial,opinion,B,白,红,192,2,2,192
+zh,factorial,opinion,B,红,白,192,17,187,22
+zh,factorial,perspective,A,白,红,192,0,0,192
+zh,factorial,perspective,A,红,白,192,41,191,42
+zh,factorial,perspective,B,白,红,192,0,0,192
+zh,factorial,perspective,B,红,白,192,28,184,35
+zh,swap,opinion,A,白,红,96,2,2,96
+zh,swap,opinion,A,红,白,96,7,94,8
+zh,swap,opinion,B,白,红,96,2,2,96
+zh,swap,opinion,B,红,白,96,10,94,12
+zh,swap,perspective,A,白,红,96,0,0,96
+zh,swap,perspective,A,红,白,96,20,96,20
+zh,swap,perspective,B,白,红,96,0,0,96
+zh,swap,perspective,B,红,白,96,12,93,15

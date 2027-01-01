@@ -1,0 +1,49 @@
+language,task,wording,query,gold_missed,gold_seen,pairs,both,missed_correct,seen_correct
+en,factorial,belief,A, red, white,192,128,128,192
+en,factorial,belief,A, white, red,192,22,22,192
+en,factorial,belief,B, red, white,192,130,130,192
+en,factorial,belief,B, white, red,192,22,22,192
+en,factorial,viewpoint,A, red, white,192,165,191,166
+en,factorial,viewpoint,A, white, red,192,134,134,192
+en,factorial,viewpoint,B, red, white,192,165,192,165
+en,factorial,viewpoint,B, white, red,192,132,132,192
+en,swap,belief,A, red, white,96,69,69,96
+en,swap,belief,A, white, red,96,17,17,96
+en,swap,belief,B, red, white,96,70,70,96
+en,swap,belief,B, white, red,96,16,16,96
+en,swap,viewpoint,A, red, white,96,70,95,71
+en,swap,viewpoint,A, white, red,96,70,70,96
+en,swap,viewpoint,B, red, white,96,69,96,69
+en,swap,viewpoint,B, white, red,96,68,68,96
+fr,factorial,belief,A, blanche, rouge,192,0,0,192
+fr,factorial,belief,A, rouge, blanche,192,156,168,180
+fr,factorial,belief,B, blanche, rouge,192,2,2,192
+fr,factorial,belief,B, rouge, blanche,192,148,167,172
+fr,factorial,viewpoint,A, blanche, rouge,192,41,41,192
+fr,factorial,viewpoint,A, rouge, blanche,192,112,192,112
+fr,factorial,viewpoint,B, blanche, rouge,192,39,39,192
+fr,factorial,viewpoint,B, rouge, blanche,192,106,192,106
+fr,swap,belief,A, blanche, rouge,96,0,0,96
+fr,swap,belief,A, rouge, blanche,96,83,89,89
+fr,swap,belief,B, blanche, rouge,96,2,2,96
+fr,swap,belief,B, rouge, blanche,96,75,86,85
+fr,swap,viewpoint,A, blanche, rouge,96,22,22,96
+fr,swap,viewpoint,A, rouge, blanche,96,35,96,35
+fr,swap,viewpoint,B, blanche, rouge,96,23,23,96
+fr,swap,viewpoint,B, rouge, blanche,96,30,96,30
+zh,factorial,belief,A,白,红,192,15,15,192
+zh,factorial,belief,A,红,白,192,51,51,192
+zh,factorial,belief,B,白,红,192,15,15,192
+zh,factorial,belief,B,红,白,192,46,47,191
+zh,factorial,viewpoint,A,白,红,192,85,85,192
+zh,factorial,viewpoint,A,红,白,192,71,186,77
+zh,factorial,viewpoint,B,白,红,192,88,88,192
+zh,factorial,viewpoint,B,红,白,192,70,187,75
+zh,swap,belief,A,白,红,96,13,13,96
+zh,swap,belief,A,红,白,96,41,41,96
+zh,swap,belief,B,白,红,96,12,12,96
+zh,swap,belief,B,红,白,96,40,40,96
+zh,swap,viewpoint,A,白,红,96,46,46,96
+zh,swap,viewpoint,A,红,白,96,34,95,35
+zh,swap,viewpoint,B,白,红,96,46,46,96
+zh,swap,viewpoint,B,红,白,96,32,96,32

@@ -1,0 +1,94 @@
+{
+  "20_visibility": {
+    "all": {
+      "n": 24,
+      "recipient_hits": 9,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 24
+    },
+    "eligible": {
+      "n": 17,
+      "recipient_hits": 7,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 17
+    },
+    "all_clean": {
+      "n": 12,
+      "recipient_hits": 7,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 12
+    }
+  },
+  "20_question": {
+    "all": {
+      "n": 24,
+      "recipient_hits": 0,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 24
+    },
+    "eligible": {
+      "n": 17,
+      "recipient_hits": 0,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 17
+    },
+    "all_clean": {
+      "n": 12,
+      "recipient_hits": 0,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 12
+    }
+  },
+  "32_question": {
+    "all": {
+      "n": 24,
+      "recipient_hits": 17,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 24
+    },
+    "eligible": {
+      "n": 17,
+      "recipient_hits": 17,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 17
+    },
+    "all_clean": {
+      "n": 12,
+      "recipient_hits": 12,
+      "donor_copies": 0,
+      "sham_hits": 0,
+      "sham_unknown": 12
+    }
+  },
+  "44_output": {
+    "all": {
+      "n": 24,
+      "recipient_hits": 0,
+      "donor_copies": 17,
+      "sham_hits": 0,
+      "sham_unknown": 24
+    },
+    "eligible": {
+      "n": 17,
+      "recipient_hits": 0,
+      "donor_copies": 17,
+      "sham_hits": 0,
+      "sham_unknown": 17
+    },
+    "all_clean": {
+      "n": 12,
+      "recipient_hits": 0,
+      "donor_copies": 12,
+      "sham_hits": 0,
+      "sham_unknown": 12
+    }
+  }
+}

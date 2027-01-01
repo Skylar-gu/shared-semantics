@@ -1,0 +1,33 @@
+language,id,answer,mover,observer,visible,item,origin,destination,perspective
+sw,a85f682a9cbf,C,Juma,Asha,1,ufunguo,kijani,nyekundu,physical
+sw,5978baf563b3,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha
+sw,900e8e430c09,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha
+sw,70e97e4a31b0,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha
+sw,3a34b1bdeaab,E,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,physical
+sw,3a150d38f0c2,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka
+sw,f9a80b5e56d2,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka
+sw,938819ddef87,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka
+sw,05a9ea4fe622,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha
+sw,01d2642adacf,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka
+sw,ee82389f16bf,C,Juma,Asha,1,ufunguo,kijani,nyekundu,Asha
+sw,8436f6494d9b,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,Baraka
+sw,280ce997be64,D,Neema,Baraka,0,saa ya mkononi,nyeupe,njano,Baraka
+sw,201b1a9b7171,C,Juma,Asha,0,ufunguo,kijani,nyekundu,physical
+sw,e21f926bf446,E,Neema,Baraka,1,saa ya mkononi,nyeupe,njano,physical
+sw,c4b65f7ef0be,A,Juma,Asha,0,ufunguo,kijani,nyekundu,Asha
+ha,7148e3af60b0,D,Zainab,Ali,0,agogon hannu,fari,rawaya,Ali
+ha,fe88755fdf41,E,Zainab,Ali,0,agogon hannu,fari,rawaya,physical
+ha,056d59b04615,C,Musa,Amina,1,makulli,kore,ja,Amina
+ha,6d6a4a368a26,C,Musa,Amina,0,makulli,kore,ja,physical
+ha,b795099b5b3f,E,Zainab,Ali,1,agogon hannu,fari,rawaya,Ali
+ha,b38a92fa7450,E,Zainab,Ali,1,agogon hannu,fari,rawaya,physical
+ha,b99e6f4935f4,C,Musa,Amina,1,makulli,kore,ja,physical
+ha,272a6e2197a8,A,Musa,Amina,0,makulli,kore,ja,Amina
+yo,84d1213484c8,D,Títí,Túndé,0,aago ọwọ́,funfun,yẹ̀lò,Túndé
+yo,be26a9afe42c,E,Títí,Túndé,0,aago ọwọ́,funfun,yẹ̀lò,physical
+yo,c9143e32f1d2,C,Adé,Bísí,1,kọ́kọ́rọ́,ewé,pupa,Bísí
+yo,28ea73ea2b1c,C,Adé,Bísí,0,kọ́kọ́rọ́,ewé,pupa,physical
+yo,3292419806e2,E,Títí,Túndé,1,aago ọwọ́,funfun,yẹ̀lò,Túndé
+yo,1b5a5b2aace3,E,Títí,Túndé,1,aago ọwọ́,funfun,yẹ̀lò,physical
+yo,1989f86167d0,C,Adé,Bísí,1,kọ́kọ́rọ́,ewé,pupa,physical
+yo,2a16bf5118a4,A,Adé,Bísí,0,kọ́kọ́rọ́,ewé,pupa,Bísí

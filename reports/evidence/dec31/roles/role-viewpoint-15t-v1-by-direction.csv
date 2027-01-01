@@ -1,0 +1,49 @@
+language,task,wording,query,gold_missed,gold_seen,pairs,both,missed_correct,seen_correct
+en,factorial,knowledge,A, red, white,192,112,192,112
+en,factorial,knowledge,A, white, red,192,155,192,155
+en,factorial,knowledge,B, red, white,192,125,192,125
+en,factorial,knowledge,B, white, red,192,156,192,156
+en,factorial,view,A, red, white,192,187,191,188
+en,factorial,view,A, white, red,192,187,187,192
+en,factorial,view,B, red, white,192,189,192,189
+en,factorial,view,B, white, red,192,188,188,192
+en,swap,knowledge,A, red, white,96,19,96,19
+en,swap,knowledge,A, white, red,96,60,96,60
+en,swap,knowledge,B, red, white,96,31,96,31
+en,swap,knowledge,B, white, red,96,60,96,60
+en,swap,view,A, red, white,96,91,95,92
+en,swap,view,A, white, red,96,91,91,96
+en,swap,view,B, red, white,96,93,96,93
+en,swap,view,B, white, red,96,92,92,96
+fr,factorial,knowledge,A, blanche, rouge,192,0,0,192
+fr,factorial,knowledge,A, rouge, blanche,192,86,192,86
+fr,factorial,knowledge,B, blanche, rouge,192,0,0,192
+fr,factorial,knowledge,B, rouge, blanche,192,81,192,81
+fr,factorial,view,A, blanche, rouge,192,9,9,192
+fr,factorial,view,A, rouge, blanche,192,134,191,134
+fr,factorial,view,B, blanche, rouge,192,13,13,192
+fr,factorial,view,B, rouge, blanche,192,131,190,131
+fr,swap,knowledge,A, blanche, rouge,96,0,0,96
+fr,swap,knowledge,A, rouge, blanche,96,26,96,26
+fr,swap,knowledge,B, blanche, rouge,96,0,0,96
+fr,swap,knowledge,B, rouge, blanche,96,22,96,22
+fr,swap,view,A, blanche, rouge,96,4,4,96
+fr,swap,view,A, rouge, blanche,96,45,96,45
+fr,swap,view,B, blanche, rouge,96,7,7,96
+fr,swap,view,B, rouge, blanche,96,45,96,45
+zh,factorial,knowledge,A,白,红,192,21,21,192
+zh,factorial,knowledge,A,红,白,192,58,137,113
+zh,factorial,knowledge,B,白,红,192,28,28,192
+zh,factorial,knowledge,B,红,白,192,54,136,109
+zh,factorial,view,A,白,红,192,2,2,192
+zh,factorial,view,A,红,白,192,54,186,60
+zh,factorial,view,B,白,红,192,3,3,192
+zh,factorial,view,B,红,白,192,39,177,53
+zh,swap,knowledge,A,白,红,96,15,15,96
+zh,swap,knowledge,A,红,白,96,45,78,63
+zh,swap,knowledge,B,白,红,96,18,18,96
+zh,swap,knowledge,B,红,白,96,36,77,53
+zh,swap,view,A,白,红,96,2,2,96
+zh,swap,view,A,红,白,96,31,93,34
+zh,swap,view,B,白,红,96,3,3,96
+zh,swap,view,B,红,白,96,25,90,31

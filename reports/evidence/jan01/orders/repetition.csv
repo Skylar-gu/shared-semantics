@@ -1,0 +1,13 @@
+arm,language,shared,0,1,2,3,4,5,6
+common,en,False,87,6,3,0,0,0,0
+common,en,True,47,34,8,5,1,1,0
+common,fr,False,62,28,6,0,0,0,0
+common,fr,True,31,33,21,6,5,0,0
+common,zh,False,88,7,1,0,0,0,0
+common,zh,True,62,20,9,4,1,0,0
+local,en,False,89,4,3,0,0,0,0
+local,en,True,46,34,9,3,3,1,0
+local,fr,False,63,28,5,0,0,0,0
+local,fr,True,30,38,18,7,3,0,0
+local,zh,False,88,7,1,0,0,0,0
+local,zh,True,62,18,12,3,1,0,0
